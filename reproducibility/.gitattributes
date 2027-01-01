@@ -1,3 +1,3 @@
-data/*.csv text eol=lf
-data/*.json text eol=lf
-sha256.json text eol=lf
+# Preserve all input bytes across checkouts and archives, including line endings.
+data/** -text
+sha256.json -text

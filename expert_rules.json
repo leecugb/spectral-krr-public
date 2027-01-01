@@ -1,0 +1,343 @@
+{
+  "schema": "expert-spectral-rules/1.0",
+  "rules": [
+    {
+      "id": "data_first",
+      "title": "数据优先，语料提供待验证假设",
+      "status": "expert_given",
+      "source": "LEARNED_SPECTRAL_KNOWLEDGE.md §0",
+      "required_evidence": ["official_spectrum", "record_axis", "computed_geometry"],
+      "forbidden_inference": "expert_text_alone_proves_mineral_or_mechanism",
+      "implementation": "source_proposition_and_measured_observation_are_separate",
+      "writeback_eligible": false
+    },
+    {
+      "id": "layered_transmission_goethite",
+      "title": "Goethite 涂层—透射边—下伏渐进模型",
+      "status": "expert_given",
+      "source": "LEARNED_SPECTRAL_KNOWLEDGE.md §3; PARSING_METHODOLOGY.md §1",
+      "region_rules": [
+        {"region": "<1.5_um", "dominant": "goethite_coating"},
+        {"region": ">1.5_um", "dominant": "underlying_muscovite_and_jarosite"},
+        {"region": "about_1.5_um", "dominant": "gradual_transmission_transition"}
+      ],
+      "progressive": true,
+      "pretransition_evidence_allowed": "1.4_um_OH_feature_may_already_be_detectable",
+      "behavior_anchor": "transmission_edge_is_coating_behavior_not_underlying_band",
+      "candidate_features": [{"uid": "F009", "wavelength_um": 2.265, "depth": 0.010, "source_typo_um": 2.65}],
+      "required_evidence": ["region", "phase", "transmission_edge", "fingerprint", "negative_statement"],
+      "forbidden_inference": "goethite_absorption_at_1um_is_direct_contradiction_of_jarosite_absence",
+      "implementation": "phase_unattributed_detection_and_masking_guard_implemented; full_region_phase_evaluator_pending",
+      "literature_support": {
+        "source": "Clark 1999, sections 6.1, 6.3 and 6.5.3",
+        "supported_claims": [
+          "coating_optical_thickness_varies_with_wavelength",
+          "reflectance_continuum_is_removed_by_division",
+          "sloping_continuum_shifts_apparent_reflectance_minimum",
+          "jarosite_has_weak_OH_FeOH_combination_band_near_2.27_um_that_may_be_masked"
+        ],
+        "not_established_by_this_source": [
+          "exact_1.5um_transition_for_this_sample",
+          "unique_jarosite_attribution_of_F009"
+        ]
+      },
+      "writeback_eligible": false
+    },
+    {
+      "id": "superposition_region_plywood",
+      "title": "多组分吸收主导与非单调下倾",
+      "status": "expert_given_and_measured",
+      "source": "LEARNED_SPECTRAL_KNOWLEDGE.md §1",
+      "measured_start_um": 0.96,
+      "delta_reflectance": -0.536,
+      "nonmonotonic": true,
+      "required_evidence": ["region_statistics", "local_bands", "source_sentence"],
+      "forbidden_inference": "overall_decline_requires_monotonicity_or_single_band",
+      "implementation": "region_observation_plus_independent_bands_and_noise_aware_nonmonotonic_structure_v2",
+      "writeback_eligible": false
+    },
+    {
+      "id": "saturation_region_renyolds",
+      "title": "饱和带用区域表达，转折部不作独立窄峰",
+      "status": "expert_given",
+      "source": "LEARNED_SPECTRAL_KNOWLEDGE.md §2; EXPERT_SPECTRAL_INFERENCE_KNOWLEDGE.md §3.3 and §4.1; expert_adjudications.json Renyolds_Tnl_Sludge SM93-15-r558",
+      "turning_points_um": [0.4954, 0.9556],
+      "water_bands_um": [1.42, 1.94],
+      "required_evidence": ["feature_region", "edge_anchor", "version_history"],
+      "forbidden_inference": "turning_point_is_independent_narrow_peak_or_saturation_alone_proves_a_reflectance_peak_mechanism",
+      "implementation": "typed_region_and_edge_anchor_execution; reflectance_peak_mechanism_remains_unresolved",
+      "execution_scope": {
+        "edge_anchor_wavelengths_um": [0.4954, 0.9556],
+        "edge_anchor_routing_tolerance_um": 0.002,
+        "single_band_depth_allowed": false,
+        "source_feature_type_rewrite_allowed": false,
+        "saturation_caused_reflectance_peak_expert_adjudicated": false
+      },
+      "writeback_eligible": false
+    },
+    {
+      "id": "red_edge_hematite",
+      "title": "红边与吸收边使用过渡量和最大斜率位置",
+      "status": "expert_given",
+      "source": "LEARNED_SPECTRAL_KNOWLEDGE.md §4; EXPERT_SPECTRAL_INFERENCE_KNOWLEDGE.md §3.6",
+      "required_evidence": ["edge_interval", "outside_plateaus", "delta_reflectance", "max_slope_position"],
+      "forbidden_inference": "red_edge_or_absorption_edge_is_a_discrete_absorption_band_depth",
+      "implementation": "typed_edge_transition_execution_with_noise_and_position_controls",
+      "writeback_eligible": false
+    },
+    {
+      "id": "alunite_na_k_position_temperature_depth",
+      "title": "明矾石带位约束 Na/K 成分，带深或然推测相对结晶温度",
+      "status": "expert_given",
+      "source": "sample_parse_library.json Alunite0.73K+.27Na CU91-217D S06; K-Alunite CU98-5C Intermd. Temp? S02; K-Alunite CU91-217G1 High Temp? S02; Swayze 1997 as cited by the corpus",
+      "required_evidence": ["same_band_identity", "composition_series_calibration", "instrument_matching", "raw_and_CR_positions", "same_geometry_depth_comparison", "Al_deficiency", "phase_composition", "grain_size_and_saturation"],
+      "forbidden_inference": "single_band_position_uniquely_determines_K_Na_ratio_or_band_depth_directly_measures_absolute_crystallization_temperature",
+      "implementation": "calibration_aware_series_candidates_and_matched_record_relative_depth_temperature_guards; no_automatic_ratio_or_temperature_writeback",
+      "composition_rule": "calibrated_same_series_interpolation_only; labels_are_not_spectral_predictions; extrapolation_disabled",
+      "temperature_rule": "relative_crystallization_temperature_candidate_only; G1_high_temperature_inference_requires_Al_deficiency",
+      "writeback_eligible": false
+    },
+    {
+      "id": "alunite_synthetic_temperature_series",
+      "title": "合成明矾石按 Na/K 端元分层检验带深—温度关系",
+      "status": "expert_given",
+      "source": "sample_parse_library.json GDS95/GDS96/GDS97/RES-2/RES-3/RES-4 S02; reports/reasoning-corpus-sentence-audit-v5",
+      "required_evidence": ["endmember_stratification", "same_band_identity", "same_instrument", "common_continuum", "temperature_labels", "noise_and_endpoint_sensitivity", "independent_holdout"],
+      "forbidden_inference": "Na_and_K_series_are_pooled_or_depth_monotonicity_is_an_absolute_temperature_calibration",
+      "implementation": "controlled_intersection_and_union_upper_hull_sensitivity; observation_only_no_temperature_prediction",
+      "writeback_eligible": false
+    },
+    {
+      "id": "water_rare_earth_competition",
+      "title": "稀土电子带与水／羟基 1.4/1.9 µm 归属竞争",
+      "status": "expert_given",
+      "source": "sample_parse_library.json Praseodymium_Oxide GDS35 S09",
+      "required_evidence": ["same_record_1.4um", "same_record_1.9um", "rare_earth_electronic_band_review", "noise_floor", "independent_phase_evidence"],
+      "forbidden_inference": "1.4_or_1.9um_band_uniquely_proves_water_or_hydroxyl_in_rare_earth_materials",
+      "implementation": "typed_competing_explanation_guard; water_pair_support_does_not_resolve_H",
+      "writeback_eligible": false
+    },
+    {
+      "id": "resolution_limited_identifiability",
+      "title": "分辨率不足时物相不可识别而非物理不存在",
+      "status": "expert_given",
+      "source": "sample_parse_library.json Illite CU00-5B Hi-Al+Quartz S02; Cerium_Oxide 5-9s SPEX 11781 S01; Gadolinium_Oxide A-5 SPEX S04",
+      "required_evidence": ["FWHM", "spectral_sampling", "SNR", "reference_phase_separability", "independent_structural_evidence"],
+      "forbidden_inference": "resolution_limited_non_identifiability_equals_phase_absence_or_unique_phase_identification",
+      "implementation": "sample_level_identifiability_guard_and_absence_unresolved_state",
+      "writeback_eligible": false
+    },
+    {
+      "id": "opaque_reflectance_grain_size",
+      "title": "不透明矿物反射率—粒度关系与 CR 带深分轨",
+      "status": "expert_given",
+      "source": "sample_parse_library.json Magnetite HS195 S02; Pyrite GDS483 S03; Pyrite HS35 S02; L-Cysteine SA-W326305 S01",
+      "required_evidence": ["grain_size_series", "reflectance_measurement_geometry", "instrument_matching", "composition_control"],
+      "forbidden_inference": "reflectance_level_is_equivalent_to_CR_band_depth_or_unique_grain_size_abundance_measurement",
+      "implementation": "reflectance_level_scope_guard_not_a_band_depth_rule",
+      "writeback_eligible": false
+    },
+    {
+      "id": "instrument_band_position_calibration",
+      "title": "跨仪器带位先校准，不直接解释为成分或机理漂移",
+      "status": "expert_given",
+      "source": "sample_parse_library.json Jarosite GDS98 K 90C Syn S01; Xenotime (Hussakite) WS384 S02",
+      "required_evidence": ["known_calibration_band", "instrument_axis_provenance", "spectral_sampling", "FWHM", "raw_and_CR_positions"],
+      "forbidden_inference": "cross_instrument_band_offset_is_directly_a_composition_or_mechanism_shift",
+      "implementation": "instrument_calibration_guard_and_dual_track_position_requirement",
+      "writeback_eligible": false
+    },
+    {
+      "id": "chalcedony_opal_overlap_shoulder",
+      "title": "Chalcedony 与 opal 共存时 OH 倍频带叠加形成长波弱肩",
+      "status": "expert_given",
+      "source": "sample_parse_library.json Chalcedony CU91-6A S02; Opalized Tuff CU00-15E S02-S03; Hydrated Volcanic Glass CU01-4A S02-S03; user expert clarification on 2026-12-20",
+      "required_evidence": ["parent_band", "OH_band_position_order", "long_side_shoulder_geometry", "noise_floor", "reference_controls", "window_sensitivity", "detection_limit_calibration", "independent_phase_evidence"],
+      "forbidden_inference": "parent_Chalcedony_band_is_absent_or_weak_shoulder_proves_physical_opal_absence_or_absolute_content",
+      "implementation": "parent_relative_anchored_shoulder_v1_with_reference_controls_and_window_sensitivity",
+      "band_order": "opal_OH_first_overtone_longer_than_Chalcedony_1.4211um",
+      "coexistence_rule": "opal_longer_OH_overtone_overlaps_Chalcedony_parent_and_forms_long_wavelength_shoulder",
+      "weak_shoulder_rule": "low_opal_content_or_below_reliable_detection_candidate_not_physical_absence",
+      "cristobalite_scope": "not_evaluated_unless_explicitly_declared; shoulder_is_not_unique_to_opal",
+      "writeback_eligible": false
+    },
+    {
+      "id": "jarosite_hydronium_fe_defect_coupling",
+      "title": "黄钾铁矾 H2O/H3O+ 重叠带与 Fe 位缺陷—质子补偿分轨",
+      "status": "expert_given_and_system_formalized",
+      "source": "sample_parse_library.json Jarosite GDS732 K 200CSyn6hr S01; source typographic OH 2 normalized to H2O only in derived semantics; user-requested system formalization on 2026-12-20",
+      "required_evidence": ["qualified_1.93um_H2O_band", "parent_relative_1.97um_shoulder", "relative_band_order", "noise_floor", "window_sensitivity", "controlled_drying", "matched_A_site_and_Fe_site_synthesis_series", "independent_Fe_site_chemistry", "independent_A_site_H3O_evidence", "measurement_metadata"],
+      "forbidden_inference": "1.93_or_1.97um_band_uniquely_proves_Fe_deficiency_H3O_occupancy_or_abundance_and_isovalent_H3O_for_K_substitution_is_not_Fe_vacancy_charge_compensation",
+      "implementation": "parent_relative_H2O_H3O_shoulder_v1_with_respectively_mapping_and_separate_B_H_states; no_automatic_defect_inference_or_writeback",
+      "respectively_mapping": {
+        "F001_1.93um": "H2O_absorption_candidate_for_Fe_deficiency_with_charge_compensating_protonated_OH",
+        "F002_1.97um": "weak_long_side_shoulder_candidate_for_minor_H3O_in_alkali_site"
+      },
+      "charge_boundary": "H3O+_for_K+_is_isovalent_A_site_substitution_not_direct_Fe3+_vacancy_compensation",
+      "ordinary_phase_mixture_model_implied": false,
+      "weak_shoulder_rule": "unresolved_or_below_threshold_is_not_physical_absence_and_does_not_estimate_H3O_content",
+      "writeback_eligible": false
+    },
+    {
+      "id": "mica_octahedral_Al_band_position",
+      "title": "白云母族八面体 Al 含量与 Al–OH 合频带位负相关",
+      "status": "expert_given_and_system_formalized",
+      "source": "sample_parse_library.json MedHi Al-muscovite +others CU91-252D S04-S05; Medlow Al-muscovite CU91-250A S01; Muscovite CU98-8H low-Al + quartz S01; Illite CU00-5B Hi-Al+Quartz S03; Swayze et al. 2014 Figure 9 as cited by the corpus; user expert clarification on 2026-12-20",
+      "required_evidence": ["same_AlOH_band_identity", "octahedral_Al_not_bulk_Al2O3", "quantitative_octahedral_Al_measurements", "matched_instrument_and_geometry_calibration", "raw_and_CR_positions", "overlap_component_review", "Swayze_2014_Figure_9_equation"],
+      "forbidden_inference": "single_2.2um_band_position_gives_unvalidated_absolute_Al_content_or_is_a_universal_hard_Fe_rich_threshold_across_instruments_and_overlap_geometries",
+      "implementation": "ordinal_negative_direction_replay_and_scoped_guards; cited_quantitative_equation_not_transcribed; no_absolute_Al_prediction_or_IMt1_calibration_extrapolation",
+      "relation_direction": "higher_octahedral_Al_shorter_AlOH_combination_band_wavelength",
+      "Al_variable": "octahedral_Al_not_bulk_Al2O3",
+      "IMt1_in_quantitative_calibration": false,
+      "writeback_eligible": false
+    },
+    {
+      "id": "illite_imt1_fe_rich_model",
+      "title": "IMt-1 富 Fe 伊利石的主带长移—FeOH 肩—Fe2+ 带—边峰联合模型",
+      "status": "expert_given_and_system_formalized",
+      "source": "user expert clarification for Illite IMt-1 on 2026-12-20; current card F001/F002/F003/F004/F006 and official full-record candidate reanalysis",
+      "required_evidence": ["F006_2.21um_parent", "F003_2.26um_FeOH_nested_long_side_shoulder", "strong_0.73um_Fe2_band", "strong_1.10um_Fe2_band_raw_CR_dual_track", "0.56_to_0.35um_edge", "0.56um_reflectance_peak", "matched_Fe_Al_composition_series", "independent_Fe_valence_and_site_occupancy", "independent_saturation_measurement"],
+      "forbidden_inference": "nested_shoulder_is_a_duplicate_error_or_single_band_peak_proves_Fe_valence_FeOH_abundance_saturation_or_general_Fe_rich_classification",
+      "implementation": "stored_parent_nested_FeOH_shoulder_v1_plus_edge_and_lower_hull_peak_observations; expert_H_separate_from_measured_B; no_writeback",
+      "parent_uid": "F006",
+      "shoulder_uid": "F003",
+      "Fe2_band_uids": ["F001", "F002"],
+      "peak_uid": "F004",
+      "edge_interval_um": [0.35, 0.56],
+      "nested_overlap_is_expected": true,
+      "saturation_proven_by_peak_alone": false,
+      "writeback_eligible": false
+    },
+    {
+      "id": "implicit_relation_counterfactual_protocol",
+      "title": "观察—解释命题的隐含链路与反事实核验协议",
+      "status": "system_formalization",
+      "source": "Chalcedony CU91-6A audit and user-requested workflow correction on 2026-12-20; system method D, not an expert scientific rule",
+      "required_evidence": ["parent_feature", "relative_band_order", "coexistence_overlap_model", "detection_limit_calibration", "competing_explanations", "reference_controls", "independent_phase_evidence"],
+      "forbidden_inference": "text_pattern_counterfactual_or_reference_control_automatically_becomes_expert_truth_or_writeback",
+      "implementation": "implicit_reasoning.py deterministic candidate and counterfactual queue; per-feature coverage in spectral_proposition_engine",
+      "writeback_eligible": false
+    },
+    {
+      "id": "center_tolerance_management",
+      "title": "中心容差是工作参数而非物理常数",
+      "status": "replay_supported",
+      "source": "FEATURE_EXTRACTION_OPTIMIZATION.md §1; VERSIONED_VERDICT_IO.md",
+      "default_tolerance_um": 0.02,
+      "sample_specific_tolerance_allowed": true,
+      "required_evidence": ["before_after_center", "sample_specific_justification", "provenance"],
+      "forbidden_inference": "global_tolerance_is_relaxed_to_hide_large_offsets_or_0.07_um_applies_globally",
+      "implementation": "default_tolerance_with_explicit_sample_override",
+      "writeback_eligible": false
+    },
+    {
+      "id": "overlap_separation_cobalt",
+      "title": "重叠带先分离，宽窗为主，收窄备选",
+      "status": "expert_given_and_replay_revised",
+      "source": "LEARNED_SPECTRAL_KNOWLEDGE.md §6; FEATURE_EXTRACTION_OPTIMIZATION.md §6–8",
+      "wide_window_iou_median": 0.548,
+      "half_depth_iou_median": 0.360,
+      "narrowing_priority_withdrawn": true,
+      "subband_split_default": "off",
+      "required_evidence": ["shape_anchors", "separate_intervals", "position_compatibility"],
+      "forbidden_inference": "narrowing_or_CR_minima_splitting_is_universally_better",
+      "implementation": "wide_window_primary_with_compatible_alternatives",
+      "writeback_eligible": false
+    },
+    {
+      "id": "microcline_dual_track",
+      "title": "补充语料与 raw/CR 双轨带位",
+      "status": "expert_given",
+      "source": "LEARNED_SPECTRAL_KNOWLEDGE.md §7",
+      "historical_center_um": 1.3,
+      "cr_center_um": 1.412,
+      "required_evidence": ["source_section", "sentence_anchor", "raw_and_cr_centers"],
+      "forbidden_inference": "historical_and_measured_centers_must_be_normalized_to_one_value",
+      "implementation": "append_sentences_without_rewrite_and_preserve_dual_positions",
+      "writeback_eligible": false
+    },
+    {
+      "id": "phlogopite_reliability",
+      "title": "可靠性声明前置与跨粒度证据强度",
+      "status": "expert_given",
+      "source": "LEARNED_SPECTRAL_KNOWLEDGE.md §11; reports/audit_343_Phlogopite_HS23.md",
+      "reliability_before_bands": true,
+      "weak_candidate_depth_max": 0.0006,
+      "selective_expert_list_not_exhaustive": true,
+      "required_evidence": ["sample_reliability", "grain_size_trajectories", "negative_evidence"],
+      "forbidden_inference": "tentative_sentence_must_be_instantiated_as_band_and_important_features_is_exhaustive",
+      "implementation": "sample_context_and_evidence_strength_modulate_all_features",
+      "writeback_eligible": false
+    },
+    {
+      "id": "mica_oh_structure",
+      "title": "云母 OH 合频结构候选与干涉伪影",
+      "status": "expert_given_and_literature_supported",
+      "source": "LEARNED_SPECTRAL_KNOWLEDGE.md §12",
+      "aloh_windows_um": [2.2],
+      "mgoh_windows_um": [2.325, 2.385],
+      "dual_hit_is_review_only": true,
+      "ringing_is_artifact": true,
+      "required_evidence": ["same_record_phase", "window_hits", "ringing_review", "independent_structure_evidence"],
+      "forbidden_inference": "dual_window_hit_proves_dioctahedral_trioctahedral_or_mixed_structure",
+      "implementation": "preserve_all_window_hits_and_review_required",
+      "writeback_eligible": false
+    },
+    {
+      "id": "negative_evidence",
+      "title": "否定与未决使用独立证据状态",
+      "status": "expert_given_and_implemented",
+      "source": "LEARNED_SPECTRAL_KNOWLEDGE.md §6 and §11; SEMANTIC_PARADIGM_20261219.md",
+      "states": [
+        "absence_contradicted_by_detected_band",
+        "absence_not_detected_above_threshold",
+        "absence_unresolved_no_usable_record",
+        "absence_unresolved_phase_attribution_required",
+        "absence_unresolved_non_band_typed_evaluator_required"
+      ],
+      "required_evidence": ["coverage", "position_compatibility", "geometry_status_before_noise", "target_phase"],
+      "forbidden_inference": "no_qualified_record_equals_qualified_negative_or_physical_absence",
+      "implementation": "type_specific_absence_evaluator",
+      "writeback_eligible": false
+    },
+    {
+      "id": "same_record_ratio",
+      "title": "比值必须由同记录的两个可用组成带计算",
+      "status": "implemented",
+      "source": "SEMANTIC_PARADIGM_20261219.md §9.2; spectral_proposition_engine.py",
+      "required_evidence": ["same_record", "usable_depth_a", "usable_depth_b", "geometry_method", "independent_continuum_geometry", "position_compatibility"],
+      "forbidden_inference": "ratio_components_can_be_taken_from_different_records_or_geometry_methods_directly_compared",
+      "implementation": "evaluate_ratio_in_spectral_proposition_engine",
+      "writeback_eligible": false
+    },
+    {
+      "id": "versioned_adjudication",
+      "title": "原文不可变与候选不得自动写回",
+      "status": "expert_given_and_implemented",
+      "source": "MODEL.md; LEARNED_SPECTRAL_KNOWLEDGE.md §9–10",
+      "required_evidence": ["baseline", "before_after", "human_adjudication", "hash_chain"],
+      "forbidden_inference": "computed_or_agent_output_automatically_becomes_library_fact_or_first_round_incomplete_due_to_unresolved",
+      "implementation": "append_only_feedback_and_transactional_confirmed_writeback",
+      "writeback_eligible": false
+    },
+    {
+      "id": "diagnostic_decision_chain",
+      "title": "诊断特征、必需／可选证据、NOT 否决与无可支持指派",
+      "status": "literature_supported_system_formalization",
+      "source": "Clark et al. 2003 Tetracorder JGR 108(E12), 5131; PDF p.2/journal 5-2 §2.1 [9]-[10]; p.11 §2.7 [43]-[44]; Table 1 and §2.6; p.4 [15] and p.10 [36]",
+      "required_evidence": ["declared_diagnostic_regions", "required_observations", "optional_observations", "NOT_feature_review", "competing_explanations", "independent_validation"],
+      "forbidden_inference": "whole_spectrum_or_weighted_vote_overrides_required_failure_or_produces_posterior_probability_or_forced_assignment",
+      "implementation": "diagnostic_decision.py and diagnostic_case_replay.py; ordered traces, candidate_supported_not_confirmed, contradicted, unresolved and no_assignment_supported",
+      "writeback_eligible": false
+    }
+  ],
+  "non_claims": [
+    "expert_rules_prove_attribution_accuracy",
+    "all_replay_supported_rules_are_independent_scientific_truth",
+    "layered_model_is_an_absolute_binary_boundary",
+    "all_expert_given_rules_are_fully_implemented",
+    "shape_observation_proves_saturation_reflection_or_other_mechanism",
+    "rule_execution_counts_are_accuracy_estimates",
+    "diagnostic_rule_fit_is_posterior_probability_or_tetracorder_equivalence"
+  ]
+}

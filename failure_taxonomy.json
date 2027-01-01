@@ -1,0 +1,65 @@
+{
+  "schema": "spectral-failure-taxonomy/1.0",
+  "failure_modes": [
+    {
+      "code": "source_sentence_or_routing_mismatch",
+      "required_evidence": ["immutable_source_sentence", "confirmed_execution_type", "feature_identity"],
+      "forbidden_inference": "Do not repair a target silently through regex routing or wavelength substitution."
+    },
+    {
+      "code": "no_usable_record",
+      "required_evidence": ["record_with_coverage", "qualified_geometry", "position_compatible_observation"],
+      "forbidden_inference": "Missing or unusable coverage is not physical absence."
+    },
+    {
+      "code": "atmospheric_or_calibration_unusable",
+      "required_evidence": ["observing_conditions", "reference_standard", "wavelength_calibration"],
+      "forbidden_inference": "Do not interpret an atmospherically or instrumentally unusable interval as a qualified negative."
+    },
+    {
+      "code": "continuum_overlap_or_degenerate_geometry",
+      "required_evidence": ["independent_component_continua", "nondegenerate_endpoints", "raw_continuum_sanity"],
+      "forbidden_inference": "Do not compute an accepted ratio or band state from overlapping or degenerate geometry."
+    },
+    {
+      "code": "cross_instrument_or_mixed_measurement_mode",
+      "required_evidence": ["instrument_axis_provenance", "measurement_mode", "calibrated_common_window"],
+      "forbidden_inference": "Do not treat an uncalibrated cross-instrument difference as composition or mechanism change."
+    },
+    {
+      "code": "qualified_absence_unreachable",
+      "required_evidence": ["decoupled_record_usability_threshold", "position_compatible_non_detection", "noise_assessment"],
+      "forbidden_inference": "A shared weak-signal floor must not make qualified non-detection mathematically unreachable."
+    },
+    {
+      "code": "required_evidence_missing",
+      "required_evidence": ["rule_specific_required_observation"],
+      "forbidden_inference": "Optional support cannot rescue a missing required observation."
+    },
+    {
+      "code": "optional_competing_evidence",
+      "required_evidence": ["competing_observation", "phase_or_mechanism_discriminator"],
+      "forbidden_inference": "Do not erase optional conflicts by majority vote or score averaging."
+    },
+    {
+      "code": "trajectory_disagreement",
+      "required_evidence": ["all_trajectory_states", "parameter_and_trajectory_provenance"],
+      "forbidden_inference": "Trajectory counts are not independent evidence and cannot promote a state by voting."
+    },
+    {
+      "code": "human_candidate_triage",
+      "required_evidence": ["selection_actor", "selection_reason", "inclusion_exclusion_record"],
+      "forbidden_inference": "Do not attribute a human-filtered hit rate to autonomous system ranking alone."
+    },
+    {
+      "code": "model_generated_unverified",
+      "required_evidence": ["independent_human_review", "typed_deterministic_evaluation"],
+      "forbidden_inference": "Generated, ranked or evolved objects remain candidates and never become gold labels automatically."
+    },
+    {
+      "code": "external_validation_missing",
+      "required_evidence": ["independent_output_review", "external_holdout_or_orthogonal_evidence"],
+      "forbidden_inference": "Internal replay, role separation and trajectory consistency are not external validation."
+    }
+  ]
+}

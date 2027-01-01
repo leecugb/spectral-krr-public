@@ -1,0 +1,252 @@
+{
+  "schema": "hunt-physical-origin-rules/1.0",
+  "source": {
+    "citation": "Hunt G R. Spectral Signatures of Particulate Minerals in the Visible and Near Infrared. Geophysics, 1977, 42(3): 501-513.",
+    "framework_document": "HUNT1977_SPECTRAL_FRAMEWORK.md",
+    "corrected_text_reference": "external digitized text; not required at runtime",
+    "central_question": "What is responsible for the presence of a feature at a specific wavelength in the spectrum of a particulate mineral?"
+  },
+  "evaluation_contract": {
+    "observation_layer": "B: deterministic measured band/edge/group evidence on the same record",
+    "hypothesis_layer": "H: carrier-process-site candidates, never automatically promoted to mineral identity",
+    "continuum_mode": "CR for band components; outside-plateau transition for edge components",
+    "default_half_window_um": 0.025,
+    "default_center_tolerance_um": 0.02,
+    "trigger_tolerance_um": 0.06,
+    "guard_precedence": ["violated", "evidence_missing", "satisfied", "not_applicable"],
+    "partial_group_is_complete_diagnosis": false,
+    "missing_member_is_physical_absence": false,
+    "writeback_eligible": false
+  },
+  "process_classes": [
+    {"id": "crystal_field", "family": "electronic", "source": "Hunt 1977 pp.503-506", "controls": ["valence", "coordination", "site_symmetry", "ligand", "distortion", "metal_ligand_distance", "spin_selection"]},
+    {"id": "charge_transfer", "family": "electronic", "source": "Hunt 1977 p.506", "controls": ["electron_migration_between_ions_or_ligands", "localized_final_state", "UV_minimum_vs_conduction_edge_competition"]},
+    {"id": "color_center", "family": "electronic", "source": "Hunt 1977 p.507", "controls": ["lattice_defect", "trapped_electron", "defect_identity_not_chemistry_alone"]},
+    {"id": "conduction_band", "family": "electronic", "source": "Hunt 1977 pp.507-508", "controls": ["valence_band", "conduction_band", "forbidden_gap", "absorption_edge"]},
+    {"id": "vibrational_overtone_combination", "family": "vibrational", "source": "Hunt 1977 pp.508-512", "controls": ["high_frequency_anionic_group", "overtone", "combination", "sharpness", "group_completeness"]}
+  ],
+  "global_guards": [
+    {"id": "position_not_unique_composition", "source": "Hunt 1977 pp.503-505", "state": "band_position_requires_valence_site_ligand_context", "forbidden_inference": "band_position_uniquely_determines_mineral_or_stoichiometry"},
+    {"id": "intensity_not_abundance", "source": "Hunt 1977 pp.502-504", "state": "abundance_not_evaluated", "forbidden_inference": "band_intensity_directly_quantifies_mineral_abundance"},
+    {"id": "missing_member_not_absence", "source": "Hunt 1977 p.512", "state": "physical_absence_proven=False", "forbidden_inference": "missing_group_member_proves_physical_absence"},
+    {"id": "coverage_not_absence", "source": "Hunt 1977 pp.501 and 511; correction item 11", "state": "no_spectrum_coverage_is_not_qualified_negative", "forbidden_inference": "outside_measurement_range_proves_physical_absence"}
+  ],
+  "rules": [
+    {
+      "id": "molecular_water_H2O",
+      "carrier": "H2O",
+      "process": "vibrational_overtone_combination",
+      "source": "Hunt 1977 pp.508-509, Water",
+      "trigger": {"wavelengths": [1.4, 1.9]},
+      "components": [
+        {"id": "OH_first_overtone_1p4", "type": "presence", "center_um": 1.4},
+        {"id": "water_combination_1p9", "type": "presence", "center_um": 1.9}
+      ],
+      "competing_explanations": ["OH_only_without_molecular_water", "overlapping_combination_band"],
+      "forbidden_inference": "1.4um_band_alone_proves_molecular_water",
+      "writeback_eligible": false
+    },
+    {
+      "id": "hydroxyl_only_without_qualified_water",
+      "carrier": "OH",
+      "process": "vibrational_overtone_combination",
+      "source": "Hunt 1977 p.509; project Clark water-pair guard",
+      "trigger": {"wavelengths": [1.4, 1.9]},
+      "components": [
+        {"id": "OH_first_overtone_1p4", "type": "presence", "center_um": 1.4},
+        {"id": "water_1p9_qualified_non_detection", "type": "qualified_non_detection", "center_um": 1.9}
+      ],
+      "competing_explanations": ["molecular_water", "unresolved_1p9_coverage_or_geometry"],
+      "forbidden_inference": "noise_or_missing_coverage_proves_physical_absence_of_water",
+      "writeback_eligible": false
+    },
+    {
+      "id": "AlOH_combination_pair",
+      "carrier": "Al-OH",
+      "process": "vibrational_overtone_combination",
+      "source": "Hunt 1977 p.509, Hydroxyl",
+      "trigger": {"wavelengths": [2.2, 2.3, 2.4]},
+      "components": [
+        {"id": "AlOH_primary_near_2p2", "type": "presence", "center_um": 2.2, "half_window_um": 0.04, "center_tolerance_um": 0.04},
+        {"id": "companion_near_2p3_or_2p4", "type": "presence", "alternatives": [
+          {"center_um": 2.3, "half_window_um": 0.04, "center_tolerance_um": 0.04},
+          {"center_um": 2.4, "half_window_um": 0.04, "center_tolerance_um": 0.04}
+        ]}
+      ],
+      "competing_explanations": ["MgOH", "other_XOH_combination", "carbonate_group"],
+      "forbidden_inference": "single_2p2um_band_uniquely_proves_muscovite_or_Al_content",
+      "writeback_eligible": false
+    },
+    {
+      "id": "MgOH_combination_pair",
+      "carrier": "Mg-OH",
+      "process": "vibrational_overtone_combination",
+      "source": "Hunt 1977 p.509, Hydroxyl",
+      "trigger": {"wavelengths": [2.2, 2.3, 2.4]},
+      "components": [
+        {"id": "MgOH_primary_near_2p3", "type": "presence", "center_um": 2.3, "half_window_um": 0.04, "center_tolerance_um": 0.04},
+        {"id": "companion_near_2p2_or_2p4", "type": "presence", "alternatives": [
+          {"center_um": 2.2, "half_window_um": 0.04, "center_tolerance_um": 0.04},
+          {"center_um": 2.4, "half_window_um": 0.04, "center_tolerance_um": 0.04}
+        ]}
+      ],
+      "competing_explanations": ["AlOH", "other_XOH_combination", "carbonate_group"],
+      "forbidden_inference": "single_2p3um_band_uniquely_proves_phlogopite_or_Mg_content",
+      "writeback_eligible": false
+    },
+    {
+      "id": "carbonate_CO3_five_band_group",
+      "carrier": "CO3_2-",
+      "process": "vibrational_overtone_combination",
+      "source": "Hunt 1977 pp.511-512, Carbonate borate and phosphate",
+      "trigger": {"wavelengths": [1.9, 2.0, 2.16, 2.35, 2.55]},
+      "components": [
+        {"id": "carbonate_1p90", "type": "presence", "center_um": 1.9},
+        {"id": "carbonate_2p00", "type": "presence", "center_um": 2.0},
+        {"id": "carbonate_2p16", "type": "presence", "center_um": 2.16},
+        {"id": "carbonate_2p35", "type": "presence", "center_um": 2.35},
+        {"id": "carbonate_2p55", "type": "presence", "center_um": 2.55}
+      ],
+      "competing_explanations": ["P-O-H_combination", "B-O_combination", "other overlapping groups"],
+      "forbidden_inference": "one_carbonate_like_band_proves_CO3_or_missing_member_proves_absence",
+      "writeback_eligible": false
+    },
+    {
+      "id": "Fe2_distorted_octahedral_pair",
+      "carrier": "Fe2+",
+      "process": "crystal_field",
+      "site": "distorted_octahedral_sixfold",
+      "source": "Hunt 1977 p.504, Ferrous ion",
+      "trigger": {"wavelengths": [1.0, 2.15], "tolerance_um": 0.35},
+      "components": [
+        {"id": "Fe2_near_1p0", "type": "presence", "center_um": 1.0, "half_window_um": 0.1, "center_tolerance_um": 0.1},
+        {"id": "Fe2_longer_than_1p8", "type": "presence", "center_um": 2.15, "half_window_um": 0.35, "center_tolerance_um": 0.35}
+      ],
+      "competing_explanations": ["other_Fe2_sites", "charge_transfer", "overlapping OH or carbonate bands"],
+      "forbidden_inference": "1um_band_alone_proves_pyroxene_or_distorted_octahedral_Fe2",
+      "writeback_eligible": false
+    },
+    {
+      "id": "Fe2_olivine_two_site_shape_model",
+      "carrier": "Fe2+",
+      "process": "crystal_field",
+      "site": "two_nonequivalent_octahedral_sites",
+      "source": "Hunt 1977 p.504, Ferrous ion",
+      "trigger": {"wavelengths": [1.0], "tolerance_um": 0.1},
+      "components": [
+        {"id": "olivine_broad_band_near_1p0", "type": "presence", "center_um": 1.0, "half_window_um": 0.15, "center_tolerance_um": 0.15}
+      ],
+      "manual_evidence_required": ["two_nonequivalent_site_assignments", "at_least_three_component_shape_decomposition"],
+      "competing_explanations": ["single distorted site", "multiple overlapping Fe2 or other bands"],
+      "forbidden_inference": "broad_1um_band_alone_proves_two_sites_or_olivine",
+      "writeback_eligible": false
+    },
+    {
+      "id": "Ni2_crystal_field_triplet",
+      "carrier": "Ni2+",
+      "process": "crystal_field",
+      "source": "Hunt 1977 p.504, Nickel Ni2+",
+      "trigger": {"wavelengths": [0.4, 0.74, 1.25]},
+      "components": [
+        {"id": "Ni2_near_0p4", "type": "presence", "center_um": 0.4, "half_window_um": 0.04, "center_tolerance_um": 0.04},
+        {"id": "Ni2_near_0p74", "type": "presence", "center_um": 0.74, "half_window_um": 0.04, "center_tolerance_um": 0.04},
+        {"id": "Ni2_near_1p25", "type": "presence", "center_um": 1.25, "half_window_um": 0.05, "center_tolerance_um": 0.05}
+      ],
+      "competing_explanations": ["other transition metal bands", "charge transfer"],
+      "forbidden_inference": "one_Ni_like_band_uniquely_proves_annabergite",
+      "writeback_eligible": false
+    },
+    {
+      "id": "Cu2_crystal_field_band",
+      "carrier": "Cu2+",
+      "process": "crystal_field",
+      "site": "deformed_octahedral",
+      "source": "Hunt 1977 p.504, Copper Cu2+",
+      "trigger": {"wavelengths": [0.8], "tolerance_um": 0.08},
+      "components": [
+        {"id": "Cu2_near_0p8", "type": "presence", "center_um": 0.8, "half_window_um": 0.08, "center_tolerance_um": 0.08}
+      ],
+      "competing_explanations": ["Fe2 crystal field", "charge transfer", "other transition metal band"],
+      "forbidden_inference": "0p8um_band_uniquely_proves_chrysocolla",
+      "writeback_eligible": false
+    },
+    {
+      "id": "Fe3_weak_spin_forbidden_band",
+      "carrier": "Fe3+",
+      "process": "crystal_field",
+      "source": "Hunt 1977 p.505, Ferric ion Fe3+",
+      "trigger": {"wavelengths": [0.44]},
+      "components": [
+        {"id": "Fe3_near_0p44", "type": "presence", "center_um": 0.44, "half_window_um": 0.04, "center_tolerance_um": 0.04}
+      ],
+      "weak_only": true,
+      "competing_explanations": ["Fe-O charge transfer wing", "other spin-forbidden transition"],
+      "forbidden_inference": "weak_0p44_band_proves_Fe3_or_its_abundance",
+      "writeback_eligible": false
+    },
+    {
+      "id": "Mn2_spin_forbidden_group",
+      "carrier": "Mn2+",
+      "process": "crystal_field",
+      "source": "Hunt 1977 p.505, Manganese Mn2+",
+      "trigger": {"wavelengths": [0.34, 0.37, 0.41, 0.45, 0.55]},
+      "components": [
+        {"id": "Mn2_0p34", "type": "presence", "center_um": 0.34, "half_window_um": 0.02, "center_tolerance_um": 0.02},
+        {"id": "Mn2_0p37", "type": "presence", "center_um": 0.37, "half_window_um": 0.02, "center_tolerance_um": 0.02},
+        {"id": "Mn2_0p41", "type": "presence", "center_um": 0.41, "half_window_um": 0.02, "center_tolerance_um": 0.02},
+        {"id": "Mn2_0p45", "type": "presence", "center_um": 0.45, "half_window_um": 0.02, "center_tolerance_um": 0.02},
+        {"id": "Mn2_0p55", "type": "presence", "center_um": 0.55, "half_window_um": 0.03, "center_tolerance_um": 0.03}
+      ],
+      "weak_only": true,
+      "competing_explanations": ["other spin-forbidden bands", "instrument noise"],
+      "forbidden_inference": "spin_forbidden_intensity_quantifies_Mn_or_one_band_proves_rhodochrosite",
+      "writeback_eligible": false
+    },
+    {
+      "id": "Cr3_crystal_field_pair",
+      "carrier": "Cr3+",
+      "process": "crystal_field",
+      "site": "Al3+_octahedral_site",
+      "source": "Hunt 1977 p.505, Chromium Cr3+",
+      "trigger": {"wavelengths": [0.4, 0.55]},
+      "components": [
+        {"id": "Cr3_near_0p4", "type": "presence", "center_um": 0.4, "half_window_um": 0.04, "center_tolerance_um": 0.04},
+        {"id": "Cr3_near_0p55", "type": "presence", "center_um": 0.55, "half_window_um": 0.04, "center_tolerance_um": 0.04}
+      ],
+      "manual_evidence_required": ["Cr_substitution_or_composition_evidence"],
+      "competing_explanations": ["Fe3+ or Mn2+ spin-forbidden bands", "other transition metal bands"],
+      "forbidden_inference": "0p4_and_0p55_bands_alone_prove_corundum_or_Cr_content",
+      "writeback_eligible": false
+    },
+    {
+      "id": "sulfur_conduction_edge",
+      "carrier": "S",
+      "process": "conduction_band",
+      "source": "Hunt 1977 pp.507-508 and Fig.6",
+      "trigger": {"wavelengths": [0.45]},
+      "components": [
+        {"id": "sulfur_absorption_edge", "type": "edge", "center_um": 0.45, "interval_um": [0.4, 0.6], "center_tolerance_um": 0.05, "expected_direction": "rising"}
+      ],
+      "competing_explanations": ["charge_transfer_wing", "other strong shortwave absorption"],
+      "forbidden_inference": "shortwave_falloff_alone_distinguishes_conduction_edge_from_charge_transfer",
+      "writeback_eligible": false
+    },
+    {
+      "id": "cinnabar_conduction_edge",
+      "carrier": "HgS",
+      "process": "conduction_band",
+      "source": "Hunt 1977 pp.507-508 and Fig.6; Fig.10 label REALGAR discrepancy retained in correction notes",
+      "trigger": {"wavelengths": [0.6]},
+      "components": [
+        {"id": "cinnabar_absorption_edge", "type": "edge", "center_um": 0.6, "interval_um": [0.45, 0.75], "center_tolerance_um": 0.05, "expected_direction": "rising"}
+      ],
+      "competing_explanations": ["charge_transfer_wing", "other strong shortwave absorption"],
+      "forbidden_inference": "0p6um_edge_uniquely_proves_cinnabar_or_realgar",
+      "writeback_eligible": false
+    }
+  ],
+  "candidate_only_processes_requiring_additional_evidence": [
+    {"process": "charge_transfer", "required_evidence": ["UV minimum or independently resolved band", "conduction-edge comparison", "ion/ligand context"], "reason": "Shortwave falloff alone is not unique."},
+    {"process": "color_center", "required_evidence": ["defect identity", "irradiation or independent defect evidence", "sample color/context"], "reason": "Chemistry alone does not identify a color center."}
+  ]
+}

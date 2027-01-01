@@ -1,0 +1,21 @@
+[
+  {"raw_name":"alunite_HS295.4B","canonical_name":"Alunite_HS295.4B","locality":"Utah","sensor":"ASDFR","X_Na_percent":4.82,"evidence_type":"oxide_table_derived_shared_XRF"},
+  {"raw_name":"alunite_HS295.3B","canonical_name":"Alunite_HS295.3B","locality":"Utah","sensor":"ASDFR","X_Na_percent":4.82,"evidence_type":"oxide_table_derived_shared_XRF"},
+  {"raw_name":"alunite_HS295","canonical_name":"Alunite_HS295","locality":"Utah","sensor":"ASDFR","X_Na_percent":4.82,"evidence_type":"oxide_table_derived_shared_XRF"},
+  {"raw_name":"alunite_HS295.1B","canonical_name":"Alunite_HS295.1B","locality":"Utah","sensor":"ASDFR","X_Na_percent":4.82,"evidence_type":"oxide_table_derived_shared_XRF"},
+  {"raw_name":"alunite_HS295.6","canonical_name":"Alunite_HS295.6","locality":"Utah","sensor":"ASDFR","X_Na_percent":4.82,"evidence_type":"oxide_table_derived_shared_XRF"},
+  {"raw_name":"alunite_GDS96_K_Syn_(250C)","canonical_name":"Alunite_GDS96_K_Syn_(250C)","locality":"Not available","sensor":"NIC4","X_Na_percent":0,"evidence_type":"synthetic_preparation_label"},
+  {"raw_name":"alunite_HS295.3B","canonical_name":"Alunite_HS295.3B","locality":"Utah","sensor":"NIC4","X_Na_percent":4.82,"evidence_type":"oxide_table_derived_shared_XRF"},
+  {"raw_name":"alunite_GDS84_Na03","canonical_name":"Alunite_GDS84_Na03","locality":"Marysvale, Utah, USA","sensor":"NIC4","X_Na_percent":3,"evidence_type":"atomic_absorption_measured"},
+  {"raw_name":"alunite_GDS84_Na03","canonical_name":"Alunite_GDS84_Na03","locality":"Marysvale, Utah, USA","sensor":"NIC4","X_Na_percent":3,"evidence_type":"atomic_absorption_measured"},
+  {"raw_name":"alunite_HS295.3B","canonical_name":"Alunite_HS295.3B","locality":"Utah","sensor":"ASDNG","X_Na_percent":4.82,"evidence_type":"oxide_table_derived_shared_XRF"},
+  {"raw_name":"alunite_RES - 2_K_Syn_(450C)","canonical_name":"Alunite_RES-2_K_Syn_(450C)","locality":"Not available","sensor":"NIC4","X_Na_percent":0,"evidence_type":"synthetic_preparation_label"},
+  {"raw_name":"alunite_RES - 9_Summitv_(400C)","canonical_name":"Alunite_RES-9_Summitv_(400C)","locality":"Summitville, Colorado, USA","sensor":"NIC4","X_Na_percent":40,"evidence_type":"atomic_absorption_measured"},
+  {"raw_name":"alunite_RES - 9_Summitv_(400C)","canonical_name":"Alunite_RES-9_Summitv_(400C)","locality":"Summitville, Colorado, USA","sensor":"ASDNG","X_Na_percent":40,"evidence_type":"atomic_absorption_measured"},
+  {"raw_name":"alunite_RES10_NA56%_Syn_450C","canonical_name":"Alunite_RES10_NA56%_Syn_450C","locality":"Not available","sensor":"NIC4","X_Na_percent":56,"evidence_type":"synthetic_preparation_label"},
+  {"raw_name":"alunite_GDS83_Na63","canonical_name":"Alunite_GDS83_Na63","locality":"Komatsuga, Japan","sensor":"NIC4","X_Na_percent":63,"evidence_type":"atomic_absorption_measured"},
+  {"raw_name":"alunite_RES12_NA78%_Syn_450C","canonical_name":"Alunite_RES12_NA78%_Syn_450C","locality":"Not available","sensor":"NIC4","X_Na_percent":78,"evidence_type":"synthetic_preparation_label"},
+  {"raw_name":"alunite_SUSTDA - 20","canonical_name":"Alunite_SUSTDA-20","locality":"Sulfur, NV","sensor":"NIC4","X_Na_percent":100,"evidence_type":"endmember_assignment_not_measured"},
+  {"raw_name":"alunite_RES - 3_Na_Syn_(450C)","canonical_name":"Alunite_RES-3_Na_Syn_(450C)","locality":"Not available","sensor":"NIC4","X_Na_percent":100,"evidence_type":"synthetic_preparation_label"},
+  {"raw_name":"alunite_RES - 4_Na_Syn_(300C)","canonical_name":"Alunite_RES-4_Na_Syn_(300C)","locality":"Not available","sensor":"NIC4","X_Na_percent":100,"evidence_type":"synthetic_preparation_label"}
+]

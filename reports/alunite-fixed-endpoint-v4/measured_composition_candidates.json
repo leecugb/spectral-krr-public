@@ -1,0 +1,5440 @@
+[
+  {
+    "model_id": "measured_Na_all_OH_1.47_raw_center_nm",
+    "band_key": "OH_1.47",
+    "parameter": "raw_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "all_textual_measured_Na",
+    "n": 13,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D",
+      "Alunite_K-Na_CU91-217H1_LowT"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_BECKb_AREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_ASDFRb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt",
+      "splib07a_Alunite_K-Na_CU91-217H1_LowT_ASDFRb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS82",
+      "GDS83",
+      "GDS83",
+      "GDS84",
+      "GDS84",
+      "RES-9",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D",
+      "CU91-217H_shared_bulk_specimen"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDFR",
+      "ASDNG",
+      "BECK",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 7,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.82,
+      0.63,
+      0.63,
+      0.03,
+      0.03,
+      0.4,
+      0.64,
+      0.64,
+      0.176,
+      0.281,
+      0.64
+    ],
+    "predictor_values": [
+      1491.7690231116223,
+      1483.3766739828368,
+      1488.7317968998586,
+      1491.065426350393,
+      1489.991348272544,
+      1478.368658109644,
+      1477.4383339650367,
+      1483.7463070282543,
+      1479.1779994380443,
+      1493.9619900330385,
+      1477.8975250784758,
+      1478.2726436776582,
+      1479.1779994380443
+    ],
+    "fit": {
+      "n_samples": 13,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.03225104991388971,
+        -47.39090177745145
+      ],
+      "predictions": [
+        0.7202154469159794,
+        0.4495533762687245,
+        0.6222617127606114,
+        0.697523712650316,
+        0.6628835669501996,
+        0.2880396063728341,
+        0.2580356759490101,
+        0.4614744300663105,
+        0.31414171395244495,
+        0.7909409325580796,
+        0.2728450714685451,
+        0.28494304013440797,
+        0.31414171395244495
+      ],
+      "residuals": [
+        0.09978455308402057,
+        -0.04955337626872447,
+        0.19773828723938858,
+        -0.06752371265031598,
+        -0.03288356695019956,
+        -0.2580396063728341,
+        -0.2280356759490101,
+        -0.06147443006631048,
+        0.32585828604755507,
+        -0.1509409325580796,
+        -0.0968450714685451,
+        -0.003943040134407938,
+        0.32585828604755507
+      ],
+      "rmse": 0.18061059777250152,
+      "r2": 0.5298647334926729,
+      "condition_number": 370466.0655573171
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.21277663947834913,
+      "complete_folds": 13,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.1256341413013825
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.053744625748022634
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.2257586181387975
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.08267546702434003
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": -0.038828090071897914
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.3027885370806527
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.27566505083382364
+        },
+        {
+          "left_out": 7,
+          "state": "identified",
+          "residual": -0.0666142728161162
+        },
+        {
+          "left_out": 8,
+          "state": "identified",
+          "residual": 0.3741682365709019
+        },
+        {
+          "left_out": 9,
+          "state": "identified",
+          "residual": -0.2124905401188789
+        },
+        {
+          "left_out": 10,
+          "state": "identified",
+          "residual": -0.11528821169404518
+        },
+        {
+          "left_out": 11,
+          "state": "identified",
+          "residual": -0.00463993084606662
+        },
+        {
+          "left_out": 12,
+          "state": "identified",
+          "residual": 0.3741682365708806
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.25582791430083746,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.11528821169404518
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.00463993084606662
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.44882296114774023,
+            -0.24843700696891402,
+            0.44882296114774023
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.1757228926293234,
+            0.25683455980307424
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.09441486630633988,
+            -0.05743765824818581
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.36756969522489524,
+            -0.34646797052522627
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.05975930057238654,
+            -0.07162783948226659
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        0.014566147553840806,
+        -72.39822824344431
+      ],
+      "upper": [
+        0.04906761339094528,
+        -21.049425433596074
+      ],
+      "median": [
+        0.03228063502339841,
+        -47.44104749910595
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_one_per_specimen_OH_1.47_raw_center_nm",
+    "band_key": "OH_1.47",
+    "parameter": "raw_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "one_record_per_specimen_high_resolution_priority",
+    "n": 7,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS83",
+      "GDS84",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDNG",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 4,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.63,
+      0.03,
+      0.64,
+      0.176,
+      0.281
+    ],
+    "predictor_values": [
+      1488.7317968998586,
+      1483.7463070282543,
+      1489.991348272544,
+      1477.4383339650367,
+      1493.9619900330385,
+      1477.8975250784758,
+      1478.2726436776582
+    ],
+    "fit": {
+      "n_samples": 7,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.03769402020291185,
+        -55.52362508488426
+      ],
+      "predictions": [
+        0.5926613441762711,
+        0.40473818823460306,
+        0.6401388990648798,
+        0.16696532415025445,
+        0.7898083498034865,
+        0.18427408325722894,
+        0.19841381131329427
+      ],
+      "residuals": [
+        0.2273386558237288,
+        -0.004738188234603036,
+        -0.010138899064879747,
+        -0.13696532415025445,
+        -0.14980834980348645,
+        -0.008274083257228948,
+        0.08258618868670575
+      ],
+      "rmse": 0.11946254215067102,
+      "r2": 0.7934524298644738,
+      "condition_number": 354679.80600303743
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.17873511528428043,
+      "complete_folds": 7,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.28991990007237656
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.005534990559189601
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": -0.0137596908279346
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.20045836790142005
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": -0.2932270759390724
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.011723285050189769
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": 0.11422375252897277
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.17873511528428043,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.011723285050189769
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.11422375252897277
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.2932270759390724
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.28991990007237656
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.0137596908279346
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.20045836790142005
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.005534990559189601
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        0.023960667837438516,
+        -91.36179928340908
+      ],
+      "upper": [
+        0.06192327845743428,
+        -35.108927674737686
+      ],
+      "median": [
+        0.03725892750555185,
+        -54.88031243728725
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true,
+    "record_selection_rule": "qualified_ASDNG_then_NIC4_then_ASDFR_then_BECK; deterministic quality/file tie-break"
+  },
+  {
+    "model_id": "measured_Na_all_OH_1.47_CR_center_nm",
+    "band_key": "OH_1.47",
+    "parameter": "CR_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "all_textual_measured_Na",
+    "n": 13,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D",
+      "Alunite_K-Na_CU91-217H1_LowT"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_BECKb_AREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_ASDFRb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt",
+      "splib07a_Alunite_K-Na_CU91-217H1_LowT_ASDFRb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS82",
+      "GDS83",
+      "GDS83",
+      "GDS84",
+      "GDS84",
+      "RES-9",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D",
+      "CU91-217H_shared_bulk_specimen"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDFR",
+      "ASDNG",
+      "BECK",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 7,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.82,
+      0.63,
+      0.63,
+      0.03,
+      0.03,
+      0.4,
+      0.64,
+      0.64,
+      0.176,
+      0.281,
+      0.64
+    ],
+    "predictor_values": [
+      1493.1055171685555,
+      1483.5190679844725,
+      1488.7443802342002,
+      1491.2127708222445,
+      1490.003068906629,
+      1478.5613806392798,
+      1477.4635445474412,
+      1484.195013124913,
+      1492.7162644849861,
+      1494.0551901724175,
+      1477.926380573039,
+      1478.4152077842457,
+      1492.7162644849861
+    ],
+    "fit": {
+      "n_samples": 13,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.038255516980056366,
+        -56.38925807958995
+      ],
+      "predictions": [
+        0.7302653854675683,
+        0.3635308159274331,
+        0.5634278374229851,
+        0.6578573954773219,
+        0.6115796233036974,
+        0.17387192351160508,
+        0.13187363625895188,
+        0.38938944672514,
+        0.7153743228217451,
+        0.7665956171923085,
+        0.1495796676951926,
+        0.16828000537382337,
+        0.7153743228217451
+      ],
+      "residuals": [
+        0.0897346145324317,
+        0.03646918407256694,
+        0.2565721625770149,
+        -0.02785739547732191,
+        0.018420376696302587,
+        -0.14387192351160508,
+        -0.10187363625895188,
+        0.010610553274860046,
+        -0.07537432282174505,
+        -0.1265956171923085,
+        0.026420332304807392,
+        0.11271999462617666,
+        -0.07537432282174505
+      ],
+      "rmse": 0.10681030355945145,
+      "r2": 0.8355769617196276,
+      "condition_number": 351012.8124618244
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.12550794970369028,
+      "complete_folds": 13,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.10751417952893372
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.040188900537104666
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.28132765639027435
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.03175416778926887
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.020529677958717518
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.17870305946613144
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.13238681196801963
+        },
+        {
+          "left_out": 7,
+          "state": "identified",
+          "residual": 0.01160885339133133
+        },
+        {
+          "left_out": 8,
+          "state": "identified",
+          "residual": -0.08924911276678016
+        },
+        {
+          "left_out": 9,
+          "state": "identified",
+          "residual": -0.1566800076135385
+        },
+        {
+          "left_out": 10,
+          "state": "identified",
+          "residual": 0.03365289761302198
+        },
+        {
+          "left_out": 11,
+          "state": "identified",
+          "residual": 0.1407903817521129
+        },
+        {
+          "left_out": 12,
+          "state": "identified",
+          "residual": -0.08924911276680858
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.16001182993527702,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.03365289761302198
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.1407903817521129
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            -0.1661481684388525,
+            -0.2274157377276259,
+            -0.1661481684388525
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.14624054188184454,
+            0.29868027795813357
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.0296155159390733,
+            0.0168557058499178
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.23010491428765192,
+            -0.19563907429022123
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.04172226549200675,
+            0.015663817533132396
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        0.02844745820310348,
+        -70.09107848722833
+      ],
+      "upper": [
+        0.04750903017117079,
+        -41.73086151426925
+      ],
+      "median": [
+        0.03810623721894095,
+        -56.17074638264474
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_one_per_specimen_OH_1.47_CR_center_nm",
+    "band_key": "OH_1.47",
+    "parameter": "CR_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "one_record_per_specimen_high_resolution_priority",
+    "n": 7,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS83",
+      "GDS84",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDNG",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 4,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.63,
+      0.03,
+      0.64,
+      0.176,
+      0.281
+    ],
+    "predictor_values": [
+      1488.7443802342002,
+      1484.195013124913,
+      1490.003068906629,
+      1477.4635445474412,
+      1494.0551901724175,
+      1477.926380573039,
+      1478.4152077842457
+    ],
+    "fit": {
+      "n_samples": 7,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.0377146335596599,
+        -55.558331348557175
+      ],
+      "predictions": [
+        0.5891174159786701,
+        0.4175397025235341,
+        0.6365883980250189,
+        0.1636648318058178,
+        0.7894126667035337,
+        0.18112052290945257,
+        0.1995564620540975
+      ],
+      "residuals": [
+        0.23088258402132988,
+        -0.017539702523534095,
+        -0.006588398025018871,
+        -0.1336648318058178,
+        -0.1494126667035337,
+        -0.005120522909452585,
+        0.08144353794590253
+      ],
+      "rmse": 0.1198257768706999,
+      "r2": 0.7921944738997849,
+      "condition_number": 355207.5489092447
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.1786919563231708,
+      "complete_folds": 7,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.2933367608886851
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.02046672547314754
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": -0.008895869973737258
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.19699880432067943
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": -0.29233662524436055
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.007298888020232208
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": 0.11246654173572901
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.1786919563231708,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.007298888020232208
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.11246654173572901
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.29233662524436055
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.2933367608886851
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.008895869973737258
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.19699880432067943
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.02046672547314754
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        0.024086168895503114,
+        -91.67147930948228
+      ],
+      "upper": [
+        0.06210935201013497,
+        -35.30026392085593
+      ],
+      "median": [
+        0.03721010840588822,
+        -54.81139550980387
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true,
+    "record_selection_rule": "qualified_ASDNG_then_NIC4_then_ASDFR_then_BECK; deterministic quality/file tie-break"
+  },
+  {
+    "model_id": "measured_Na_atomic_absorption_OH_1.47_raw_center_nm",
+    "band_key": "OH_1.47",
+    "parameter": "raw_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "atomic_absorption_only",
+    "n": 8,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_BECKb_AREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS82",
+      "GDS83",
+      "GDS83",
+      "GDS84",
+      "GDS84",
+      "RES-9"
+    ],
+    "measurement_methods": [
+      "atomic_absorption_analysis"
+    ],
+    "sensors": [
+      "ASDNG",
+      "BECK",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 2,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.82,
+      0.63,
+      0.63,
+      0.03,
+      0.03,
+      0.4
+    ],
+    "predictor_values": [
+      1491.7690231116223,
+      1483.3766739828368,
+      1488.7317968998586,
+      1491.065426350393,
+      1489.991348272544,
+      1478.368658109644,
+      1477.4383339650367,
+      1483.7463070282543
+    ],
+    "fit": {
+      "n_samples": 8,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.05301429283562992,
+        -78.28596301456516
+      ],
+      "predictions": [
+        0.7991168197959695,
+        0.35420236550368145,
+        0.6381004199974711,
+        0.7618161350579555,
+        0.7048746453105394,
+        0.08870594547676092,
+        0.03938546884249661,
+        0.37379820001517317
+      ],
+      "residuals": [
+        0.02088318020403046,
+        0.04579763449631857,
+        0.18189958000252882,
+        -0.13181613505795553,
+        -0.07487464531053944,
+        -0.05870594547676092,
+        -0.009385468842496608,
+        0.026201799984826857
+      ],
+      "rmse": 0.08861694469748986,
+      "r2": 0.909371461194253,
+      "condition_number": 416797.10162714147
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.11293596455414773,
+      "complete_folds": 8,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.029698643817489434
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.05364426528428512
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.21911039727736858
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.17815124424911744
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": -0.09508048007550485
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.09110628680213154
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.01615832545978549
+        },
+        {
+          "left_out": 7,
+          "state": "identified",
+          "residual": 0.03045592528945351
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.15812399918200143,
+      "folds": [
+        {
+          "group": "GDS82",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.10406709002236136,
+            0.24578168084889962
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.22972419419636025,
+            -0.16326346417434479
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.16711451444150185,
+            -0.1270602647783943
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.06040808936010367,
+            0.040473767501390534
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        0.037911324725200216,
+        -98.17771076081954
+      ],
+      "upper": [
+        0.06644868799782004,
+        -55.826819345696286
+      ],
+      "median": [
+        0.052297983957770855,
+        -77.21092840409689
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_AREF_OH_1.47_CR_depth",
+    "band_key": "OH_1.47",
+    "parameter": "CR_depth",
+    "response": "measured_Na_mole_fraction",
+    "subset": "mtype_AREF_only",
+    "n": 6,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite_K-Na_CU91-217H1_LowT"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_ASDFRb_AREF.txt",
+      "splib07a_Alunite_K-Na_CU91-217H1_LowT_ASDFRb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "GDS83",
+      "GDS84",
+      "RES-9",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217H_shared_bulk_specimen"
+    ],
+    "measurement_methods": [
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDFR",
+      "ASDNG",
+      "BECK"
+    ],
+    "measurement_types": [
+      "AREF"
+    ],
+    "multiphase_record_count": 3,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.63,
+      0.03,
+      0.4,
+      0.64,
+      0.64
+    ],
+    "predictor_values": [
+      0.04040758426368396,
+      0.17135715077212088,
+      0.34741287561815126,
+      0.08150429519508484,
+      0.15473756209330347,
+      0.15473756209330347
+    ],
+    "fit": {
+      "n_samples": 6,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        -2.1206542288290926,
+        0.8624924206327981
+      ],
+      "predictions": [
+        0.7768019061872488,
+        0.4991031542077955,
+        0.12574983680349006,
+        0.6896499923596067,
+        0.5343475552209298,
+        0.5343475552209298
+      ],
+      "residuals": [
+        0.04319809381275119,
+        0.1308968457922045,
+        -0.09574983680349006,
+        -0.28964999235960665,
+        0.10565244477907021,
+        0.10565244477907021
+      ],
+      "rmse": 0.1496607758926876,
+      "r2": 0.6510556853605481,
+      "condition_number": 10.636159213394345
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.27957648345839414,
+      "complete_folds": 6,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.07399409300400539
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.15764942462413772
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": -0.4979141681778404
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.3982023220160228
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.12681873994560167
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": 0.12681873994560167
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.2849309967753869,
+      "folds": [
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.15859060899924543,
+            0.15859060899924543
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.07399409300400539
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.15764942462413772
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.4979141681778404
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.3982023220160228
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4993,
+      "rejected_rank": 7,
+      "lower": [
+        -3.2326359216470504,
+        0.16222159175336515
+      ],
+      "upper": [
+        2.976126536616001,
+        1.1559203676979242
+      ],
+      "median": [
+        -2.0318746581908673,
+        0.854639328204805
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_RREF_OH_1.47_CR_depth",
+    "band_key": "OH_1.47",
+    "parameter": "CR_depth",
+    "response": "measured_Na_mole_fraction",
+    "subset": "mtype_RREF_only",
+    "n": 7,
+    "entries": [
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D"
+    ],
+    "record_files": [
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt"
+    ],
+    "specimen_groups": [
+      "RES-9",
+      "GDS82",
+      "GDS83",
+      "GDS84",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "NIC4"
+    ],
+    "measurement_types": [
+      "RREF"
+    ],
+    "multiphase_record_count": 4,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.4,
+      0.82,
+      0.63,
+      0.03,
+      0.64,
+      0.176,
+      0.281
+    ],
+    "predictor_values": [
+      0.07980028796467953,
+      0.03215198868565006,
+      0.13194479677931026,
+      0.357508924470466,
+      0.1961990204006827,
+      0.15013672519044874,
+      0.09009788845138322
+    ],
+    "fit": {
+      "n_samples": 7,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        -1.6484278331179159,
+        0.669686247943867
+      ],
+      "predictions": [
+        0.5381412321720647,
+        0.6166860149043492,
+        0.4521847724977648,
+        0.08035858625870007,
+        0.34626632188491185,
+        0.4221966913667556,
+        0.5211663809154536
+      ],
+      "residuals": [
+        -0.13814123217206464,
+        0.2033139850956508,
+        0.17781522750223522,
+        -0.05035858625870007,
+        0.29373367811508816,
+        -0.2461966913667556,
+        -0.24016638091545361
+      ],
+      "rmse": 0.20672479771222413,
+      "r2": 0.3814971046839616,
+      "condition_number": 10.378516575146731
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.2735985009220194,
+      "complete_folds": 7,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": -0.17528014553798488
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.3087059519946407
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.2084045432596382
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.23715194354808447
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.35677490437196185
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.28724680377966844
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.29748601156953436
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.2735985009220194,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.28724680377966844
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.29748601156953436
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.35677490437196185
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.3087059519946407
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.2084045432596382
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.23715194354808447
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.17528014553798488
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        -4.224700701995755,
+        0.11286610490813087
+      ],
+      "upper": [
+        2.6845792961055666,
+        0.9295704287611266
+      ],
+      "median": [
+        -1.6334777285270108,
+        0.6578775078393566
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_all_alunite_1.77_raw_center_nm",
+    "band_key": "alunite_1.77",
+    "parameter": "raw_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "all_textual_measured_Na",
+    "n": 16,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D",
+      "Alunite_K-Na_CU91-217H1_LowT"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_BECKb_AREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4bc_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4aa_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_ASDFRb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt",
+      "splib07a_Alunite_K-Na_CU91-217H1_LowT_ASDFRb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS82",
+      "GDS82",
+      "GDS83",
+      "GDS83",
+      "GDS83",
+      "GDS84",
+      "GDS84",
+      "GDS84",
+      "RES-9",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D",
+      "CU91-217H_shared_bulk_specimen"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDFR",
+      "ASDNG",
+      "BECK",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 7,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.82,
+      0.82,
+      0.63,
+      0.63,
+      0.63,
+      0.03,
+      0.03,
+      0.03,
+      0.4,
+      0.64,
+      0.64,
+      0.176,
+      0.281,
+      0.64
+    ],
+    "predictor_values": [
+      1766.360704886707,
+      1764.6185388586805,
+      1759.1294500000001,
+      1770.4913931231029,
+      1764.584617540798,
+      1766.2015462378392,
+      1766.345098470582,
+      1765.2502632847588,
+      1767.1582054094965,
+      1766.341157575127,
+      1765.2998573958496,
+      1765.1295451973629,
+      1767.4259611135697,
+      1768.631908950268,
+      1767.5441181434442,
+      1765.1295451973629
+    ],
+    "fit": {
+      "n_samples": 16,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        -0.024690027568688464,
+        44.078098610192725
+      ],
+      "predictions": [
+        0.4666041102919394,
+        0.5096182375531484,
+        0.6451439928009464,
+        0.36461730385767055,
+        0.5104557558268326,
+        0.4705337417202813,
+        0.4669894331363196,
+        0.49402094405746055,
+        0.44691380039822093,
+        0.46708673395374234,
+        0.49279646408738387,
+        0.4970014769633053,
+        0.44030290468298716,
+        0.41052801934849725,
+        0.4373856043579494,
+        0.4970014769633053
+      ],
+      "residuals": [
+        0.3533958897080606,
+        -0.10961823755314837,
+        0.1748560071990536,
+        0.4553826961423294,
+        0.11954424417316745,
+        0.15946625827971872,
+        0.16301056686368043,
+        -0.4640209440574605,
+        -0.4169138003982209,
+        -0.4370867339537423,
+        -0.09279646408738385,
+        0.1429985230366947,
+        0.19969709531701285,
+        -0.23452801934849726,
+        -0.15638560435794935,
+        0.1429985230366947
+      ],
+      "rmse": 0.27273729109041667,
+      "r2": 0.0426320644603313,
+      "condition_number": 1337887.4994487513
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.32846789878767213,
+      "complete_folds": 16,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.3776355539705417
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.1196373258558111
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.43924647571383313
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.6476280064599603
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.13062364710447583
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": 0.17020205072904304
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": 0.1741664972708793
+        },
+        {
+          "left_out": 7,
+          "state": "identified",
+          "residual": -0.49818933135568355
+        },
+        {
+          "left_out": 8,
+          "state": "identified",
+          "residual": -0.45244494186596396
+        },
+        {
+          "left_out": 9,
+          "state": "identified",
+          "residual": -0.46698304216290976
+        },
+        {
+          "left_out": 10,
+          "state": "identified",
+          "residual": -0.09954391015280917
+        },
+        {
+          "left_out": 11,
+          "state": "identified",
+          "residual": 0.15388970451058215
+        },
+        {
+          "left_out": 12,
+          "state": "identified",
+          "residual": 0.21863716334511396
+        },
+        {
+          "left_out": 13,
+          "state": "identified",
+          "residual": -0.2738326127313632
+        },
+        {
+          "left_out": 14,
+          "state": "identified",
+          "residual": -0.17198937079226673
+        },
+        {
+          "left_out": 15,
+          "state": "identified",
+          "residual": 0.15388970451058925
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.3496799232123571,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.2738326127313632
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.17198937079226673
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.17997049525231945,
+            0.23769955280571453,
+            0.17997049525231945
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.4393076374505466,
+            -0.057290283841475165,
+            0.722977792055438
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.15523054578851714,
+            0.1932799553212351,
+            0.1966580125620726
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            -0.5623021120029688,
+            -0.5241100952652229,
+            -0.54046525832871
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.12838157687058638,
+            -0.10961029142006706
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        -0.09410415362833985,
+        -110.49253101507763
+      ],
+      "upper": [
+        0.0628332898499146,
+        166.57924292849006
+      ],
+      "median": [
+        -0.025043752025570534,
+        44.743551791469656
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_one_per_specimen_alunite_1.77_raw_center_nm",
+    "band_key": "alunite_1.77",
+    "parameter": "raw_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "one_record_per_specimen_high_resolution_priority",
+    "n": 7,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS83",
+      "GDS84",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDNG",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 4,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.63,
+      0.03,
+      0.64,
+      0.176,
+      0.281
+    ],
+    "predictor_values": [
+      1770.4913931231029,
+      1765.2998573958496,
+      1766.345098470582,
+      1766.341157575127,
+      1767.4259611135697,
+      1768.631908950268,
+      1767.5441181434442
+    ],
+    "fit": {
+      "n_samples": 7,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.06506767957146088,
+        -114.57792917120892
+      ],
+      "predictions": [
+        0.6238374805545135,
+        0.2860362973698045,
+        0.35404770869541835,
+        0.35379128377273616,
+        0.42437693281010525,
+        0.5028451602283042,
+        0.4320651365690935
+      ],
+      "residuals": [
+        0.19616251944548646,
+        0.11396370263019551,
+        0.27595229130458165,
+        -0.32379128377273614,
+        0.21562306718989477,
+        -0.3268451602283042,
+        -0.15106513656909348
+      ],
+      "rmse": 0.2416016980284204,
+      "r2": 0.1551948547181511,
+      "condition_number": 1962884.5993103117
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.3678787195719921,
+      "complete_folds": 7,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.5909613283914933
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.19031476402678893
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.349512944547688
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.41035781495270496
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.25156347425176706
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.42064872343327603
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.1763686489540307
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.3678787195719921,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.42064872343327603
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.1763686489540307
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.25156347425176706
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.5909613283914933
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.349512944547688
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.41035781495270496
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.19031476402678893
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        -0.11176952511791731,
+        -308.3499331102524
+      ],
+      "upper": [
+        0.17466539819063923,
+        197.9660061144827
+      ],
+      "median": [
+        0.06427563238474698,
+        -113.05334720262121
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true,
+    "record_selection_rule": "qualified_ASDNG_then_NIC4_then_ASDFR_then_BECK; deterministic quality/file tie-break"
+  },
+  {
+    "model_id": "measured_Na_all_alunite_1.77_CR_center_nm",
+    "band_key": "alunite_1.77",
+    "parameter": "CR_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "all_textual_measured_Na",
+    "n": 16,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D",
+      "Alunite_K-Na_CU91-217H1_LowT"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_BECKb_AREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4bc_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4aa_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_ASDFRb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt",
+      "splib07a_Alunite_K-Na_CU91-217H1_LowT_ASDFRb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS82",
+      "GDS82",
+      "GDS83",
+      "GDS83",
+      "GDS83",
+      "GDS84",
+      "GDS84",
+      "GDS84",
+      "RES-9",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D",
+      "CU91-217H_shared_bulk_specimen"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDFR",
+      "ASDNG",
+      "BECK",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 7,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.82,
+      0.82,
+      0.63,
+      0.63,
+      0.63,
+      0.03,
+      0.03,
+      0.03,
+      0.4,
+      0.64,
+      0.64,
+      0.176,
+      0.281,
+      0.64
+    ],
+    "predictor_values": [
+      1764.3905577341125,
+      1765.8271950058133,
+      1765.5889182448934,
+      1753.8318582214513,
+      1764.2378235615865,
+      1766.2574851054226,
+      1766.347680561456,
+      1764.7787400996276,
+      1767.093559051942,
+      1766.3356194411813,
+      1765.2083191187985,
+      1764.4014548952177,
+      1767.2955516266059,
+      1768.5530035533807,
+      1767.5465559273582,
+      1764.4014548952177
+    ],
+    "fit": {
+      "n_samples": 16,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        -0.04005868667049381,
+        71.18489160316777
+      ],
+      "predictions": [
+        0.50572308651914,
+        0.4481732841929187,
+        0.45771833829947184,
+        0.9286907219447329,
+        0.5118414168802303,
+        0.4309364279152561,
+        0.4273233164029193,
+        0.49017301076796116,
+        0.3974444036582696,
+        0.42780646904090247,
+        0.47296463943877143,
+        0.5052865605568257,
+        0.389352846400044,
+        0.3389809736621743,
+        0.3792979437632624,
+        0.5052865605568257
+      ],
+      "residuals": [
+        0.31427691348085995,
+        -0.048173284192918664,
+        0.3622816617005281,
+        -0.10869072194473295,
+        0.11815858311976968,
+        0.1990635720847439,
+        0.2026766835970807,
+        -0.46017301076796113,
+        -0.3674444036582696,
+        -0.39780646904090244,
+        -0.0729646394387714,
+        0.13471343944317427,
+        0.25064715359995604,
+        -0.1629809736621743,
+        -0.0982979437632624,
+        0.13471343944317427
+      ],
+      "rmse": 0.24805632291017332,
+      "r2": 0.20806336156427763,
+      "condition_number": 981633.2015004399
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.32514350541182674,
+      "complete_folds": 16,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.33644933226913276
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.05155018708729242
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.3869707756767792
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.7473179745752748
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.126704704878141
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": 0.21413268933841778
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": 0.21832724886237032
+        },
+        {
+          "left_out": 7,
+          "state": "identified",
+          "residual": -0.4912545735383713
+        },
+        {
+          "left_out": 8,
+          "state": "identified",
+          "residual": -0.40219205758538945
+        },
+        {
+          "left_out": 9,
+          "state": "identified",
+          "residual": -0.4284412140008709
+        },
+        {
+          "left_out": 10,
+          "state": "identified",
+          "residual": -0.0778320289781419
+        },
+        {
+          "left_out": 11,
+          "state": "identified",
+          "residual": 0.1442022094239087
+        },
+        {
+          "left_out": 12,
+          "state": "identified",
+          "residual": 0.27591172769501726
+        },
+        {
+          "left_out": 13,
+          "state": "identified",
+          "residual": -0.18844986159622062
+        },
+        {
+          "left_out": 14,
+          "state": "identified",
+          "residual": -0.10906238565578141
+        },
+        {
+          "left_out": 15,
+          "state": "identified",
+          "residual": 0.1442022094239087
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.31299256287438315,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.18844986159622062
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.10906238565578141
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.17309306798941237,
+            0.29599592182717005,
+            0.17309306798941237
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.31031678949597785,
+            0.39331928427129237,
+            -0.42101438609720565
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.15604984218952211,
+            0.24238357877850547,
+            0.2462391310944173
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            -0.5532961299370822,
+            -0.48001691203300934,
+            -0.5040106770052273
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.057040571147928154,
+            -0.08165520789372349
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        -0.15166050032314,
+        35.14854472783666
+      ],
+      "upper": [
+        -0.019580086339582692,
+        268.32628796710645
+      ],
+      "median": [
+        -0.04191560443724015,
+        74.4216955393947
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_one_per_specimen_alunite_1.77_CR_center_nm",
+    "band_key": "alunite_1.77",
+    "parameter": "CR_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "one_record_per_specimen_high_resolution_priority",
+    "n": 7,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS83",
+      "GDS84",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDNG",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 4,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.63,
+      0.03,
+      0.64,
+      0.176,
+      0.281
+    ],
+    "predictor_values": [
+      1753.8318582214513,
+      1765.2083191187985,
+      1766.347680561456,
+      1766.3356194411813,
+      1767.2955516266059,
+      1768.5530035533807,
+      1767.5465559273582
+    ],
+    "fit": {
+      "n_samples": 7,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        -0.035521501970774486,
+        63.12133846982675
+      ],
+      "predictions": [
+        0.82259666160639,
+        0.4184876834208353,
+        0.37801585369005153,
+        0.37844428279765907,
+        0.3443460497812936,
+        0.29967946868620743,
+        0.33543000001744616
+      ],
+      "residuals": [
+        -0.0025966616063900494,
+        -0.018487683420835288,
+        0.2519841463099485,
+        -0.34844428279765904,
+        0.29565395021870644,
+        -0.12367946868620744,
+        -0.054430000017446134
+      ],
+      "rmse": 0.20386566285950686,
+      "r2": 0.39848736685220787,
+      "condition_number": 666903.9241991944
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.245696981299941,
+      "complete_folds": 7,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": -0.06814853171548696
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.021574999415668095
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.2980123262890447
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.411990228148569
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.3591731315056558
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.15952798219757564
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.06676475982758368
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.24569698129994097,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.15952798219757564
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.06676475982758368
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.3591731315056558
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.06814853171548696
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.2980123262890447
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.411990228148569
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.021574999415668095
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        -0.11659977897674953,
+        -159.76890848719745
+      ],
+      "upper": [
+        0.09065035627559463,
+        206.38294497475215
+      ],
+      "median": [
+        -0.03597970471666419,
+        63.91420163252356
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true,
+    "record_selection_rule": "qualified_ASDNG_then_NIC4_then_ASDFR_then_BECK; deterministic quality/file tie-break"
+  },
+  {
+    "model_id": "measured_Na_atomic_absorption_alunite_1.77_raw_center_nm",
+    "band_key": "alunite_1.77",
+    "parameter": "raw_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "atomic_absorption_only",
+    "n": 11,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_BECKb_AREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4bc_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4aa_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS82",
+      "GDS82",
+      "GDS83",
+      "GDS83",
+      "GDS83",
+      "GDS84",
+      "GDS84",
+      "GDS84",
+      "RES-9"
+    ],
+    "measurement_methods": [
+      "atomic_absorption_analysis"
+    ],
+    "sensors": [
+      "ASDNG",
+      "BECK",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 2,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.82,
+      0.82,
+      0.63,
+      0.63,
+      0.63,
+      0.03,
+      0.03,
+      0.03,
+      0.4
+    ],
+    "predictor_values": [
+      1766.360704886707,
+      1764.6185388586805,
+      1759.1294500000001,
+      1770.4913931231029,
+      1764.584617540798,
+      1766.2015462378392,
+      1766.345098470582,
+      1765.2502632847588,
+      1767.1582054094965,
+      1766.341157575127,
+      1765.2998573958496
+    ],
+    "fit": {
+      "n_samples": 11,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        -0.013836400148726087,
+        24.906139200294863
+      ],
+      "predictions": [
+        0.46606568049651287,
+        0.49017098678580595,
+        0.5661202166864214,
+        0.4089118251681043,
+        0.4906403357136,
+        0.46826786324937686,
+        0.4662816171149089,
+        0.4814301948428614,
+        0.4550311441443782,
+        0.46633614492136743,
+        0.480743990876789
+      ],
+      "residuals": [
+        0.3539343195034871,
+        -0.09017098678580593,
+        0.2538797833135785,
+        0.41108817483189564,
+        0.1393596642864,
+        0.16173213675062315,
+        0.1637183828850911,
+        -0.4514301948428614,
+        -0.42503114414437815,
+        -0.4363361449213674,
+        -0.08074399087678896
+      ],
+      "rmse": 0.30459815076750724,
+      "r2": 0.013412070694332479,
+      "condition_number": 1214533.833617506
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.43445716500991527,
+      "complete_folds": 11,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.39262893593327386
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.10071031479832937
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.7730190168565582
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.7073558231667146
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.15581357643079585
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": 0.17883464575573627
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": 0.18155335741621415
+        },
+        {
+          "left_out": 7,
+          "state": "identified",
+          "residual": -0.49758591158471543
+        },
+        {
+          "left_out": 8,
+          "state": "identified",
+          "residual": -0.48503438382503394
+        },
+        {
+          "left_out": 9,
+          "state": "identified",
+          "residual": -0.4838268514880373
+        },
+        {
+          "left_out": 10,
+          "state": "identified",
+          "residual": -0.08895371184825362
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.47771280687894285,
+      "folds": [
+        {
+          "group": "GDS82",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.5355569974403874,
+            -0.18162657593691056,
+            0.9452316384673406
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.19623839990389513,
+            0.2205944142706865,
+            0.2227567608537281
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            -0.6134449521850367,
+            -0.6179693983460834,
+            -0.6160318715785393
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.11141958247768924,
+            -0.10064773688593787
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        -0.10771828034963574,
+        -182.416765097616
+      ],
+      "upper": [
+        0.10350318435486908,
+        190.53567126538013
+      ],
+      "median": [
+        -0.013770670702592216,
+        24.83218653140091
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_AREF_alunite_1.77_CR_depth",
+    "band_key": "alunite_1.77",
+    "parameter": "CR_depth",
+    "response": "measured_Na_mole_fraction",
+    "subset": "mtype_AREF_only",
+    "n": 6,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite_K-Na_CU91-217H1_LowT"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_ASDFRb_AREF.txt",
+      "splib07a_Alunite_K-Na_CU91-217H1_LowT_ASDFRb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "GDS83",
+      "GDS84",
+      "RES-9",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217H_shared_bulk_specimen"
+    ],
+    "measurement_methods": [
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDFR",
+      "ASDNG",
+      "BECK"
+    ],
+    "measurement_types": [
+      "AREF"
+    ],
+    "multiphase_record_count": 3,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.63,
+      0.03,
+      0.4,
+      0.64,
+      0.64
+    ],
+    "predictor_values": [
+      0.07894030058548351,
+      0.22190558436476215,
+      0.19918288556801322,
+      0.08647863435208292,
+      0.32696938160751954,
+      0.32696938160751954
+    ],
+    "fit": {
+      "n_samples": 6,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.17198151096435105,
+        0.49111103229045583
+      ],
+      "predictions": [
+        0.5046873044611273,
+        0.5292746899809349,
+        0.5253668059086822,
+        0.5059837584924607,
+        0.5473437205783965,
+        0.5473437205783965
+      ],
+      "residuals": [
+        0.31531269553887264,
+        0.10072531001906515,
+        -0.4953668059086822,
+        -0.10598375849246067,
+        0.09265627942160348,
+        0.09265627942160348
+      ],
+      "rmse": 0.25277093904010317,
+      "r2": 0.004607359167491665,
+      "condition_number": 10.43217469137771
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.35722910407558073,
+      "complete_folds": 6,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.5619706767993786
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.12142892343225764
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": -0.5951201788301165
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.17894984801526603
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.15641083147932439
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": 0.15641083147932439
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.4508563550000799,
+      "folds": [
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.5014387383718989,
+            0.5014387383718989
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.5619706767993786
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.12142892343225764
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.5951201788301165
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.17894984801526603
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4993,
+      "rejected_rank": 7,
+      "lower": [
+        -2.733308338601601,
+        -0.571093796269979
+      ],
+      "upper": [
+        3.7700724849405285,
+        0.880034939376352
+      ],
+      "median": [
+        0.10288331338335778,
+        0.49111103229045683
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_RREF_alunite_1.77_CR_depth",
+    "band_key": "alunite_1.77",
+    "parameter": "CR_depth",
+    "response": "measured_Na_mole_fraction",
+    "subset": "mtype_RREF_only",
+    "n": 10,
+    "entries": [
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D"
+    ],
+    "record_files": [
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4bc_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4aa_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt"
+    ],
+    "specimen_groups": [
+      "RES-9",
+      "GDS82",
+      "GDS82",
+      "GDS83",
+      "GDS83",
+      "GDS84",
+      "GDS84",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "NIC4"
+    ],
+    "measurement_types": [
+      "RREF"
+    ],
+    "multiphase_record_count": 4,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.4,
+      0.82,
+      0.82,
+      0.63,
+      0.63,
+      0.03,
+      0.03,
+      0.64,
+      0.176,
+      0.281
+    ],
+    "predictor_values": [
+      0.06554231281964729,
+      0.04006328253984992,
+      0.0535583807825174,
+      0.1348734986029676,
+      0.13358125031571988,
+      0.1293428245156073,
+      0.17031879948572315,
+      0.27460109779082087,
+      0.13772897583910193,
+      0.07841665580175827
+    ],
+    "fit": {
+      "n_samples": 10,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        -0.9307875928581223,
+        0.5590724492427176
+      ],
+      "predictions": [
+        0.498066477662964,
+        0.5217820429254558,
+        0.5092209729167795,
+        0.43353387013770806,
+        0.43473667881037037,
+        0.438681752958365,
+        0.40054182385091613,
+        0.3034771544338016,
+        0.43087602735462543,
+        0.4860831989490151
+      ],
+      "residuals": [
+        -0.098066477662964,
+        0.2982179570745441,
+        0.31077902708322047,
+        0.19646612986229195,
+        0.19526332118962964,
+        -0.40868175295836495,
+        -0.37054182385091616,
+        0.33652284556619844,
+        -0.25487602735462545,
+        -0.20508319894901506
+      ],
+      "rmse": 0.28221478420626617,
+      "r2": 0.04439397987491578,
+      "condition_number": 15.529979173944561
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.43241775458253423,
+      "complete_folds": 10,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": -0.11874098005477718
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.40107007042094783
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.3929191612007248
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.21927032478616337
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.217745178881242
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.4547634967153309
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.43857060592257224
+        },
+        {
+          "left_out": 7,
+          "state": "identified",
+          "residual": 0.9524618571971286
+        },
+        {
+          "left_out": 8,
+          "state": "identified",
+          "residual": -0.2850768245746373
+        },
+        {
+          "left_out": 9,
+          "state": "identified",
+          "residual": -0.2396042944202612
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.4845272054185667,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.2850768245746373
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.2396042944202612
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.9524618571971286
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.5749256113933008,
+            0.5605490965384723
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.24775815589505867,
+            0.24636955401718674
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.5157522198218909,
+            -0.5048434835242337
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.11874098005477718
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        -6.2232872570477085,
+        0.1205691501733624
+      ],
+      "upper": [
+        1.5577755923834091,
+        1.0695023706713853
+      ],
+      "median": [
+        -0.9982189785255164,
+        0.6029039477364949
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_all_alunite_2.32_raw_center_nm",
+    "band_key": "alunite_2.32",
+    "parameter": "raw_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "all_textual_measured_Na",
+    "n": 14,
+    "entries": [
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D",
+      "Alunite_K-Na_CU91-217H1_LowT"
+    ],
+    "record_files": [
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4aa_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_ASDFRb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt",
+      "splib07a_Alunite_K-Na_CU91-217H1_LowT_ASDFRb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "RES-9",
+      "GDS82",
+      "GDS83",
+      "GDS83",
+      "GDS83",
+      "GDS84",
+      "GDS84",
+      "GDS84",
+      "RES-9",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D",
+      "CU91-217H_shared_bulk_specimen"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDFR",
+      "ASDNG",
+      "BECK",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 7,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.4,
+      0.82,
+      0.63,
+      0.63,
+      0.63,
+      0.03,
+      0.03,
+      0.03,
+      0.4,
+      0.64,
+      0.64,
+      0.176,
+      0.281,
+      0.64
+    ],
+    "predictor_values": [
+      2322.754352661074,
+      2333.8034584834822,
+      2324.7496278388526,
+      2324.003816045069,
+      2323.8263660034163,
+      2320.943896662501,
+      2319.9359246427475,
+      2321.1393856832156,
+      2322.3170266732327,
+      2323.341949913171,
+      2321.0898500000003,
+      2321.3871051361157,
+      2320.3977056158315,
+      2323.341949913171
+    ],
+    "fit": {
+      "n_samples": 14,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.05446638784999195,
+        -126.10250697057565
+      ],
+      "predictions": [
+        0.4095324817193813,
+        1.0113373648382833,
+        0.5182079134197437,
+        0.47758623899642316,
+        0.4679211762037738,
+        0.3109234831157721,
+        0.2560228881459352,
+        0.3215710639384213,
+        0.38571291484875303,
+        0.4415367815516902,
+        0.31887303420400315,
+        0.3350634477380652,
+        0.28117442972767037,
+        0.4415367815516902
+      ],
+      "residuals": [
+        -0.009532481719381258,
+        -0.19133736483828334,
+        0.1117920865802563,
+        0.15241376100357684,
+        0.16207882379622618,
+        -0.2809234831157721,
+        -0.2260228881459352,
+        -0.29157106393842125,
+        0.014287085151246992,
+        0.19846321844830983,
+        0.32112696579599687,
+        -0.1590634477380652,
+        -0.00017442972767034437,
+        0.19846321844830983
+      ],
+      "rmse": 0.1929320787750604,
+      "r2": 0.4643019202077806,
+      "condition_number": 1636480.6850754772
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.3609321398897956,
+      "complete_folds": 14,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": -0.010273162216157039
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -1.109799627830221
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.1228316625670135
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.1651483866161857
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.17524858049258285
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.312561981073203
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.2616300906125997
+        },
+        {
+          "left_out": 7,
+          "state": "identified",
+          "residual": -0.3225360435380662
+        },
+        {
+          "left_out": 8,
+          "state": "identified",
+          "residual": 0.015448664091644582
+        },
+        {
+          "left_out": 9,
+          "state": "identified",
+          "residual": 0.21383842443569223
+        },
+        {
+          "left_out": 10,
+          "state": "identified",
+          "residual": 0.35573245356705685
+        },
+        {
+          "left_out": 11,
+          "state": "identified",
+          "residual": -0.17481674019642152
+        },
+        {
+          "left_out": 12,
+          "state": "identified",
+          "residual": -0.0001978702113293318
+        },
+        {
+          "left_out": 13,
+          "state": "identified",
+          "residual": 0.2138384244356496
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.3903046307396195,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.17481674019642152
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.0001978702113293318
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.2631636938310601,
+            0.39534093397556036,
+            0.2631636938310601
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -1.109799627830221
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.1583798200414509,
+            0.19605222318592042,
+            0.2050155696533028
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            -0.4050358565629193,
+            -0.3687846292462649,
+            -0.41206652486417394
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.009114139632293905,
+            0.014729080811670792
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        0.034514310887067225,
+        -400.73419656347687
+      ],
+      "upper": [
+        0.17271845998112717,
+        -79.66950939116317
+      ],
+      "median": [
+        0.05637786902556015,
+        -130.55432362720944
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_one_per_specimen_alunite_2.32_raw_center_nm",
+    "band_key": "alunite_2.32",
+    "parameter": "raw_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "one_record_per_specimen_high_resolution_priority",
+    "n": 7,
+    "entries": [
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D"
+    ],
+    "record_files": [
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt"
+    ],
+    "specimen_groups": [
+      "RES-9",
+      "GDS82",
+      "GDS83",
+      "GDS84",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDNG",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 4,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.4,
+      0.82,
+      0.63,
+      0.03,
+      0.64,
+      0.176,
+      0.281
+    ],
+    "predictor_values": [
+      2322.3170266732327,
+      2333.8034584834822,
+      2323.8263660034163,
+      2321.1393856832156,
+      2321.0898500000003,
+      2321.3871051361157,
+      2320.3977056158315
+    ],
+    "fit": {
+      "n_samples": 7,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.04172642008384759,
+        -96.52283780576168
+      ],
+      "predictions": [
+        0.3791380170775085,
+        0.8584256960564574,
+        0.44211734401783076,
+        0.32999927442010346,
+        0.3279323276931194,
+        0.34033572037475324,
+        0.29905162036061483
+      ],
+      "residuals": [
+        0.02086198292249153,
+        -0.038425696056457403,
+        0.18788265598216924,
+        -0.29999927442010343,
+        0.3120676723068806,
+        -0.16433572037475325,
+        -0.018051620360614806
+      ],
+      "rmse": 0.1897101306159146,
+      "r2": 0.47912006059224954,
+      "condition_number": 1238013.5967354053
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.382255526012611,
+      "complete_folds": 7,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.024602761928386507
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.8082403653616769
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.21950952016382985
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.3667644167048121
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.3823217782633884
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.19895335335769654
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.022897168506949783
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.382255526012611,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.19895335335769654
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.022897168506949783
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.3823217782633884
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.8082403653616769
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.21950952016382985
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.3667644167048121
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.024602761928386507
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        -0.008434477303413773,
+        -378.71143198779083
+      ],
+      "upper": [
+        0.16322075507327238,
+        19.970489011514953
+      ],
+      "median": [
+        0.043990438999910564,
+        -101.73108313216531
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true,
+    "record_selection_rule": "qualified_ASDNG_then_NIC4_then_ASDFR_then_BECK; deterministic quality/file tie-break"
+  },
+  {
+    "model_id": "measured_Na_all_alunite_2.32_CR_center_nm",
+    "band_key": "alunite_2.32",
+    "parameter": "CR_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "all_textual_measured_Na",
+    "n": 16,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D",
+      "Alunite_K-Na_CU91-217H1_LowT"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_BECKb_AREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4bc_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4aa_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_ASDFRb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt",
+      "splib07a_Alunite_K-Na_CU91-217H1_LowT_ASDFRb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS82",
+      "GDS82",
+      "GDS83",
+      "GDS83",
+      "GDS83",
+      "GDS84",
+      "GDS84",
+      "GDS84",
+      "RES-9",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D",
+      "CU91-217H_shared_bulk_specimen"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDFR",
+      "ASDNG",
+      "BECK",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 7,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.82,
+      0.82,
+      0.63,
+      0.63,
+      0.63,
+      0.03,
+      0.03,
+      0.03,
+      0.4,
+      0.64,
+      0.64,
+      0.176,
+      0.281,
+      0.64
+    ],
+    "predictor_values": [
+      2324.1018614527848,
+      2321.7094580197804,
+      2325.4630425363675,
+      2323.7149198537472,
+      2322.4090916083856,
+      2321.884385629346,
+      2323.360518483002,
+      2319.927802430444,
+      2319.661783028765,
+      2320.6909125726993,
+      2321.323098702585,
+      2320.5805068094037,
+      2320.298158541913,
+      2319.6797475179897,
+      2319.912914578383,
+      2320.5805068094037
+    ],
+    "fit": {
+      "n_samples": 16,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.1215025819558422,
+        -281.6020437883046
+      ],
+      "predictions": [
+        0.782333106587771,
+        0.4916499123976905,
+        0.9477201227525143,
+        0.7353187032385904,
+        0.5766571998362906,
+        0.5129040686152848,
+        0.6922580216443635,
+        0.2751741581372471,
+        0.2428521139829627,
+        0.36789401073798444,
+        0.4447062577957581,
+        0.35447942543476074,
+        0.3201733819238939,
+        0.245034845807254,
+        0.2733652456720961,
+        0.35447942543476074
+      ],
+      "residuals": [
+        0.03766689341222895,
+        -0.09164991239769049,
+        -0.12772012275251432,
+        0.08468129676140956,
+        0.0533428001637094,
+        0.11709593138471519,
+        -0.06225802164436345,
+        -0.2451741581372471,
+        -0.2128521139829627,
+        -0.3378940107379844,
+        -0.0447062577957581,
+        0.28552057456523927,
+        0.31982661807610613,
+        -0.069034845807254,
+        0.007634754327903948,
+        0.28552057456523927
+      ],
+      "rmse": 0.18464144139344876,
+      "r2": 0.5612186134777792,
+      "condition_number": 3136046.2102200445
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.2077907990196218,
+      "complete_folds": 16,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.04690456828763667
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.09779623415616923
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": -0.20645096965613907
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.10067176430567992
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.05779310043761143
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": 0.12516205280059467
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.0715192880566019
+        },
+        {
+          "left_out": 7,
+          "state": "identified",
+          "residual": -0.27871548350086184
+        },
+        {
+          "left_out": 8,
+          "state": "identified",
+          "residual": -0.247632934825931
+        },
+        {
+          "left_out": 9,
+          "state": "identified",
+          "residual": -0.36698500026582903
+        },
+        {
+          "left_out": 10,
+          "state": "identified",
+          "residual": -0.0477584651368147
+        },
+        {
+          "left_out": 11,
+          "state": "identified",
+          "residual": 0.31159745185063004
+        },
+        {
+          "left_out": 12,
+          "state": "identified",
+          "residual": 0.3543122848339658
+        },
+        {
+          "left_out": 13,
+          "state": "identified",
+          "residual": -0.08017991443425582
+        },
+        {
+          "left_out": 14,
+          "state": "identified",
+          "residual": 0.00868957200077014
+        },
+        {
+          "left_out": 15,
+          "state": "identified",
+          "residual": 0.31159745185063004
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.25463263863905894,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.08017991443425582
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.00868957200077014
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.38940376093314855,
+            0.43167466876612026,
+            0.38940376093314855
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            -0.008076721140746534,
+            -0.1928834487912855,
+            0.04445810436670394
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.06149454058470838,
+            0.12533240482668362,
+            -0.05425992398050539
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            -0.378348750273916,
+            -0.3556126833404687,
+            -0.4435700204609543
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.10138700555021385,
+            -0.05445189915932358
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        0.07555820731764365,
+        -399.6028388441654
+      ],
+      "upper": [
+        0.17230742303318988,
+        -174.8475528076808
+      ],
+      "median": [
+        0.1232818845388492,
+        -285.7288336105104
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_one_per_specimen_alunite_2.32_CR_center_nm",
+    "band_key": "alunite_2.32",
+    "parameter": "CR_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "one_record_per_specimen_high_resolution_priority",
+    "n": 7,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "RES-9",
+      "GDS83",
+      "GDS84",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDNG",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 4,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.4,
+      0.63,
+      0.03,
+      0.64,
+      0.176,
+      0.281
+    ],
+    "predictor_values": [
+      2323.7149198537472,
+      2321.323098702585,
+      2323.360518483002,
+      2320.6909125726993,
+      2320.298158541913,
+      2319.6797475179897,
+      2319.912914578383
+    ],
+    "fit": {
+      "n_samples": 7,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.1252586525156856,
+        -290.3354819150737
+      ],
+      "predictions": [
+        0.7299177764010665,
+        0.430321481947999,
+        0.6855259382518284,
+        0.3511346991793971,
+        0.3019388585129832,
+        0.2244775269555248,
+        0.2536837187514607
+      ],
+      "residuals": [
+        0.09008222359893348,
+        -0.030321481947998996,
+        -0.05552593825182839,
+        -0.3211346991793971,
+        0.3380611414870168,
+        -0.04847752695552482,
+        0.027316281248539354
+      ],
+      "rmse": 0.18229740588089116,
+      "r2": 0.5190304713290537,
+      "condition_number": 3564068.2188850455
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.2325323158097481,
+      "complete_folds": 7,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.1847952097209099
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.03537923185215275
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": -0.09453478162867668
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.3844819239305093
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.42441414704815317
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.06960040207717294
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": 0.03692190051804667
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.2325323158097481,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.06960040207717294
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.03692190051804667
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.42441414704815317
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.1847952097209099
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.09453478162867668
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.3844819239305093
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.03537923185215275
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        -0.0012384886781231913,
+        -446.0646710578775
+      ],
+      "upper": [
+        0.1922822422128754,
+        3.1363090112242102
+      ],
+      "median": [
+        0.12195846698853291,
+        -282.7905000191072
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true,
+    "record_selection_rule": "qualified_ASDNG_then_NIC4_then_ASDFR_then_BECK; deterministic quality/file tie-break"
+  },
+  {
+    "model_id": "measured_Na_atomic_absorption_alunite_2.32_raw_center_nm",
+    "band_key": "alunite_2.32",
+    "parameter": "raw_center_nm",
+    "response": "measured_Na_mole_fraction",
+    "subset": "atomic_absorption_only",
+    "n": 9,
+    "entries": [
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)"
+    ],
+    "record_files": [
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4aa_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "RES-9",
+      "GDS82",
+      "GDS83",
+      "GDS83",
+      "GDS83",
+      "GDS84",
+      "GDS84",
+      "GDS84",
+      "RES-9"
+    ],
+    "measurement_methods": [
+      "atomic_absorption_analysis"
+    ],
+    "sensors": [
+      "ASDNG",
+      "BECK",
+      "NIC4"
+    ],
+    "measurement_types": [
+      "AREF",
+      "RREF"
+    ],
+    "multiphase_record_count": 2,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.4,
+      0.82,
+      0.63,
+      0.63,
+      0.63,
+      0.03,
+      0.03,
+      0.03,
+      0.4
+    ],
+    "predictor_values": [
+      2322.754352661074,
+      2333.8034584834822,
+      2324.7496278388526,
+      2324.003816045069,
+      2323.8263660034163,
+      2320.943896662501,
+      2319.9359246427475,
+      2321.1393856832156,
+      2322.3170266732327
+    ],
+    "fit": {
+      "n_samples": 9,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.05909855819210097,
+        -136.92846128895457
+      ],
+      "predictions": [
+        0.3429719877417199,
+        0.9959582111580119,
+        0.46088987394492165,
+        0.4168134722496575,
+        0.40632643063685236,
+        0.2359766485558339,
+        0.17640695549042107,
+        0.24752976782244218,
+        0.31712665240038973
+      ],
+      "residuals": [
+        0.057028012258280136,
+        -0.1759582111580119,
+        0.16911012605507836,
+        0.21318652775034252,
+        0.22367356936314764,
+        -0.2059766485558339,
+        -0.14640695549042107,
+        -0.21752976782244218,
+        0.08287334759961029
+      ],
+      "rmse": 0.17522640916947044,
+      "r2": 0.6294735180559934,
+      "condition_number": 1397226.5745845232
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.4832811289691006,
+      "complete_folds": 9,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.0646604410018995
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -1.329500603589843
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.19195434885583496
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.2399974263275101
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.25165690229659277
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.24769271314112132
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.1871261839189782
+        },
+        {
+          "left_out": 7,
+          "state": "identified",
+          "residual": -0.25915835657915065
+        },
+        {
+          "left_out": 8,
+          "state": "identified",
+          "residual": 0.09479263254288528
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.5350127745617241,
+      "folds": [
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -1.329500603589843
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            0.27394192925962557,
+            0.31576035367371447,
+            0.32571015765373545
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 3,
+          "state": "identified",
+          "residuals": [
+            -0.42056457807241654,
+            -0.3890406192229119,
+            -0.4266784261989056
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.07919274257005215,
+            0.1057692753164986
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        0.036992514719974355,
+        -441.64533321183194
+      ],
+      "upper": [
+        0.19031562756068246,
+        -85.46002215208418
+      ],
+      "median": [
+        0.06024210389340773,
+        -139.5983140452875
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_AREF_alunite_2.32_CR_depth",
+    "band_key": "alunite_2.32",
+    "parameter": "CR_depth",
+    "response": "measured_Na_mole_fraction",
+    "subset": "mtype_AREF_only",
+    "n": 6,
+    "entries": [
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite_K-Na_CU91-217H1_LowT"
+    ],
+    "record_files": [
+      "splib07a_Alunite_GDS82_Na82_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS83_Na63_BECKb_AREF.txt",
+      "splib07a_Alunite_GDS84_Na03_BECKa_AREF.txt",
+      "splib07a_Alunite_RES-9_Summitv_(400C)_ASDNGb_AREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_ASDFRb_AREF.txt",
+      "splib07a_Alunite_K-Na_CU91-217H1_LowT_ASDFRb_AREF.txt"
+    ],
+    "specimen_groups": [
+      "GDS82",
+      "GDS83",
+      "GDS84",
+      "RES-9",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217H_shared_bulk_specimen"
+    ],
+    "measurement_methods": [
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "ASDFR",
+      "ASDNG",
+      "BECK"
+    ],
+    "measurement_types": [
+      "AREF"
+    ],
+    "multiphase_record_count": 3,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.82,
+      0.63,
+      0.03,
+      0.4,
+      0.64,
+      0.64
+    ],
+    "predictor_values": [
+      0.05886780561556959,
+      0.19655972836841784,
+      0.22367057419412062,
+      0.11596758520545225,
+      0.2688911980149238,
+      0.2688911980149238
+    ],
+    "fit": {
+      "n_samples": 6,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        -0.7508812764253311,
+        0.6684390698957895
+      ],
+      "predictions": [
+        0.6242363368748123,
+        0.5208460501646955,
+        0.5004890236461215,
+        0.5813611814927562,
+        0.46653370391080706,
+        0.46653370391080706
+      ],
+      "residuals": [
+        0.19576366312518767,
+        0.10915394983530446,
+        -0.47048902364612144,
+        -0.18136118149275615,
+        0.17346629608919295,
+        0.17346629608919295
+      ],
+      "rmse": 0.24653292810717203,
+      "r2": 0.05313075684634838,
+      "condition_number": 13.318904576875276
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.37756183970342566,
+      "complete_folds": 6,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.5318246510830322
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.1312455031451336
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": -0.5882258400852474
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -0.2639366597720647
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.2641804458039749
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": 0.2641804458039749
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.4706515822546371,
+      "folds": [
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.5537790310050222,
+            0.5537790310050222
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.5318246510830322
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.1312455031451336
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.5882258400852474
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.2639366597720647
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4993,
+      "rejected_rank": 7,
+      "lower": [
+        -3.4791404445685696,
+        -0.6750015386000613
+      ],
+      "upper": [
+        4.591290806269855,
+        0.9983436928500025
+      ],
+      "median": [
+        -0.5555616756561602,
+        0.6684390698957894
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  },
+  {
+    "model_id": "measured_Na_RREF_alunite_2.32_CR_depth",
+    "band_key": "alunite_2.32",
+    "parameter": "CR_depth",
+    "response": "measured_Na_mole_fraction",
+    "subset": "mtype_RREF_only",
+    "n": 10,
+    "entries": [
+      "Alunite_RES-9_Summitv_(400C)",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS82_Na82",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS83_Na63",
+      "Alunite_GDS84_Na03",
+      "Alunite_GDS84_Na03",
+      "Alunite0.35K+.65Na_CU91-217H",
+      "Alunite0.66K+.34Na_CU91-217A",
+      "Alunite0.73K+.27Na_CU91-217D"
+    ],
+    "record_files": [
+      "splib07a_Alunite_RES-9_Summitv_(400C)_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4bc_RREF.txt",
+      "splib07a_Alunite_GDS82_Na82_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4bb_RREF.txt",
+      "splib07a_Alunite_GDS83_Na63_NIC4b_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4aa_RREF.txt",
+      "splib07a_Alunite_GDS84_Na03_NIC4a_RREF.txt",
+      "splib07a_Alunite0.35K+.65Na_CU91-217H_NIC4b_RREF.txt",
+      "splib07a_Alunite0.66K+.34Na_CU91-217A_NIC4b_RREF.txt",
+      "splib07a_Alunite0.73K+.27Na_CU91-217D_NIC4a_RREF.txt"
+    ],
+    "specimen_groups": [
+      "RES-9",
+      "GDS82",
+      "GDS82",
+      "GDS83",
+      "GDS83",
+      "GDS84",
+      "GDS84",
+      "CU91-217H_shared_bulk_specimen",
+      "CU91-217A",
+      "CU91-217D"
+    ],
+    "measurement_methods": [
+      "XRF",
+      "atomic_absorption_analysis",
+      "bulk_compositional_analysis_method_not_specified"
+    ],
+    "sensors": [
+      "NIC4"
+    ],
+    "measurement_types": [
+      "RREF"
+    ],
+    "multiphase_record_count": 4,
+    "textual_measurement_not_preparation_label": true,
+    "independent_external_validation": false,
+    "automatic_composition_inversion_allowed": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false,
+    "state": "identified",
+    "observed_values": [
+      0.4,
+      0.82,
+      0.82,
+      0.63,
+      0.63,
+      0.03,
+      0.03,
+      0.64,
+      0.176,
+      0.281
+    ],
+    "predictor_values": [
+      0.09805050755676115,
+      0.048441290229012446,
+      0.056080957890371375,
+      0.14456876136343522,
+      0.1454125051071944,
+      0.18117493323638034,
+      0.23364819120464386,
+      0.2934763793565691,
+      0.18413003337330214,
+      0.12223742031875207
+    ],
+    "fit": {
+      "n_samples": 10,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        -1.8546568164787747,
+        0.7252377663822508
+      ],
+      "predictions": [
+        0.5433877241829002,
+        0.6353957972599862,
+        0.6212268355562144,
+        0.45711232766966237,
+        0.4555474725839381,
+        0.3892204414803111,
+        0.29190055590662195,
+        0.1809397989330791,
+        0.38373974486799173,
+        0.4985293015592962
+      ],
+      "residuals": [
+        -0.14338772418290013,
+        0.18460420274001377,
+        0.19877316444378557,
+        0.17288767233033764,
+        0.17445252741606193,
+        -0.35922044148031107,
+        -0.261900555906622,
+        0.4590602010669209,
+        -0.20773974486799174,
+        -0.21752930155929617
+      ],
+      "rmse": 0.2556004004660557,
+      "r2": 0.21613294011247863,
+      "condition_number": 14.1340928076974
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.38115615407606646,
+      "complete_folds": 10,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": -0.16928411468257243
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.2636308169951308
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.27267867808460333
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.19225185907175496
+        },
+        {
+          "left_out": 4,
+          "state": "identified",
+          "residual": 0.19395215280818406
+        },
+        {
+          "left_out": 5,
+          "state": "identified",
+          "residual": -0.40714483622639
+        },
+        {
+          "left_out": 6,
+          "state": "identified",
+          "residual": -0.34071159869293943
+        },
+        {
+          "left_out": 7,
+          "state": "identified",
+          "residual": 0.8985994774368865
+        },
+        {
+          "left_out": 8,
+          "state": "identified",
+          "residual": -0.23642038084690747
+        },
+        {
+          "left_out": 9,
+          "state": "identified",
+          "residual": -0.2459329459230747
+        }
+      ]
+    },
+    "leave_groups_out": {
+      "state": "identified",
+      "rmse": 0.431621069326718,
+      "folds": [
+        {
+          "group": "CU91-217A",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.23642038084690747
+          ]
+        },
+        {
+          "group": "CU91-217D",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.2459329459230747
+          ]
+        },
+        {
+          "group": "CU91-217H_shared_bulk_specimen",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            0.8985994774368865
+          ]
+        },
+        {
+          "group": "GDS82",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.44533581154610147,
+            0.4466927640083867
+          ]
+        },
+        {
+          "group": "GDS83",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            0.21666614972209175,
+            0.21819085938093719
+          ]
+        },
+        {
+          "group": "GDS84",
+          "test_count": 2,
+          "state": "identified",
+          "residuals": [
+            -0.47993000640911654,
+            -0.4332540122098917
+          ]
+        },
+        {
+          "group": "RES-9",
+          "test_count": 1,
+          "state": "identified",
+          "residuals": [
+            -0.16928411468257243
+          ]
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 5000,
+      "rejected_rank": 0,
+      "lower": [
+        -5.196249149910534,
+        0.2432843916332808
+      ],
+      "upper": [
+        0.6879093096017854,
+        1.116840480906966
+      ],
+      "median": [
+        -1.8852473356916883,
+        0.7550845517125777
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "validation_grouping": "all_records_of_a_shared_specimen_stay_in_the_same_fold",
+    "record_count_is_not_independent_chemical_sample_size": true
+  }
+]

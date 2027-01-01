@@ -1,0 +1,21 @@
+# 数据许可（光谱指纹库与专家语料）
+
+本项目的光谱指纹库、解析库、语义特征表、验收台账与裁定日志等数据内容，按 **知识共享署名 4.0 国际许可（Creative Commons Attribution 4.0 International, CC BY 4.0）** 提供使用。
+
+许可全文：
+- 法律文本：https://creativecommons.org/licenses/by/4.0/legalcode
+- 中文说明：https://creativecommons.org/licenses/by/4.0/deed.zh-hans
+
+## 署名要求
+
+使用或再分发本数据时，请保留以下署名与出处信息：
+
+> 光谱指纹库与专家语料：李士杰、何海洋、秦昊洋、王思琪、刘小玉、孙旭、左增赟（中国地质调查局西安矿产资源调查中心），及各位社区贡献者（见贡献者记录）。原始光谱与专家诊断文本来源：USGS splib07（Kokaly et al., 2017, USGS Data Series 1035）及其署名专家。
+
+建议注明项目名称 SpectralKRR、数据版本与所用记录，保留以上署名与来源。
+
+## 范围说明
+
+- 本许可适用于本项目产生的数据内容，不改变其中 USGS 原始光谱与专家诊断文本的来源属性（见 NOTICE）。
+- 社区贡献者提交的指纹与裁定，按其提交时接受的贡献者协议以 CC BY 4.0 授权本项目使用与再分发（见 CONTRIBUTING.md）。
+- 代码适用 Apache License 2.0（见 LICENSE），与数据许可分别适用。

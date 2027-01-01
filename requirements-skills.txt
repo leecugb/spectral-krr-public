@@ -1,0 +1,5 @@
+# Optional dependencies for the four project-local spectral skills.
+# Python 3.11+; the core SpectralKRR workbench still uses requirements.txt alone.
+-r requirements.txt
+pandas>=2.0,<3
+matplotlib>=3.7,<4

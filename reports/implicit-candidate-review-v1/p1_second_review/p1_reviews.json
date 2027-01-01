@@ -1,0 +1,360 @@
+[
+ {
+  "candidate_id": "IRC_b9839d1397bd7595",
+  "second_disposition": "controlled_experiment_candidate",
+  "residual_priority": "P1",
+  "scientific_assessment": "0.35–1.35 µm 电子区吸收可提出针铁矿覆层候选，但不能直接套用 Goethite MPCMA2-C 的样本专属分层结论。",
+  "required_next_evidence": [
+   "覆层透射边与光学厚度",
+   "区域主导机制",
+   "独立物相证据",
+   "粒度与饱和控制"
+  ]
+ },
+ {
+  "candidate_id": "IRC_a090a7ad07028cd7",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "该句直接支持既有 mixture_model_required，而不是新建‘绿泥石诊断规则’。暗色组分主导是混合类型约束。",
+  "required_next_evidence": [
+   "独立物相比例",
+   "面积／紧密混合类型",
+   "暗色与亮色端元对照",
+   "粒度和散射条件"
+  ]
+ },
+ {
+  "candidate_id": "IRC_66a5b3e44ca8f806",
+  "second_disposition": "controlled_experiment_candidate",
+  "residual_priority": "P1",
+  "scientific_assessment": "2.3418 相对 2.2532 µm 略深只能作为配方条件相关的方解石线索，不能脱离绿泥石主导背景作为普适判据。",
+  "required_next_evidence": [
+   "同几何配方系列",
+   "绿泥石 2.35 µm 干扰排查",
+   "方解石独立参照",
+   "比值或差值的噪声与端点敏感性"
+  ]
+ },
+ {
+  "candidate_id": "IRC_11c561fc2732c9cc",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "与 Chlorite+Calcite 同属紧密混合物暗色组分主导，应共享 mixture_model_required，不重复立规。",
+  "required_next_evidence": [
+   "绿帘石独立特征",
+   "物相比例",
+   "混合类型与端元光谱",
+   "跨配方敏感性"
+  ]
+ },
+ {
+  "candidate_id": "IRC_39e5a8cf8a61d565",
+  "second_disposition": "controlled_experiment_candidate",
+  "residual_priority": "P1",
+  "scientific_assessment": "‘无磁铁矿诊断带、仅整体反射率降低’应进入反射率／连续统观测，而不是普通带否定。",
+  "required_next_evidence": [
+   "整体反射率与连续统对照",
+   "粒度与表面状态控制",
+   "磁铁矿独立参照",
+   "检测限和独立物相证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_a38612da481188c5",
+  "second_disposition": "controlled_experiment_candidate",
+  "residual_priority": "P1",
+  "scientific_assessment": "与 ML99-12A 共用‘无独立带但整体变暗’模型，应合并复核并分别测量，不重复推断磁铁矿不存在。",
+  "required_next_evidence": [
+   "与 A 卡同几何反射率比较",
+   "粒度和遮蔽控制",
+   "磁铁矿参照与检测限",
+   "独立物相证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_5c6ae52456711d3c",
+  "second_disposition": "controlled_experiment_candidate",
+  "residual_priority": "P1",
+  "scientific_assessment": "2.17 µm 双峰像地开石但因明矾石共存而可能展宽，是高价值重叠带候选；‘更宽’必须有同几何带宽对照。",
+  "required_next_evidence": [
+   "同几何 Dickite 与 Alunite 对照",
+   "双峰分离与带宽定义",
+   "连续统端点敏感性",
+   "独立物相证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_8ad0346dfed89ab7",
+  "second_disposition": "controlled_experiment_candidate",
+  "residual_priority": "P1",
+  "scientific_assessment": "1.40/1.42 µm 比值是角闪石／滑石／蛇纹石的非唯一线索；SEM/EDS 提及是语境证据，不是当前光谱比值已经合格。",
+  "required_next_evidence": [
+   "合格的同记录组成带",
+   "独立连续统与位置相容",
+   "数值阈值和检测限",
+   "SEM/EDS 原表与独立物相证据",
+   "多物相竞争解释"
+  ]
+ },
+ {
+  "candidate_id": "IRC_dd1b4a2e85055e75",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.4/2.2 µm 下伏白云母解释应套用 coating_optical_thickness 与渐进覆层框架，不需要新立规则。",
+  "required_next_evidence": [
+   "覆层透射边",
+   "区域主导机制",
+   "下伏物相独立证据",
+   "弱带与遮蔽竞争解释"
+  ]
+ },
+ {
+  "candidate_id": "IRC_49148eaa5b9e3964",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "该句是既有渐进覆层模型的原文证据之一，保持或然下伏白云母候选，不重复裁定。",
+  "required_next_evidence": [
+   "既有渐进覆层前提",
+   "独立物相证据",
+   "同记录水／OH 与云母竞争解释"
+  ]
+ },
+ {
+  "candidate_id": "IRC_08811f7f56642361",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "弱 jarosite 带与 1 µm 区否定必须留在既有遮蔽模型内。2.265 µm 是正确带位，2.65 µm 是源文笔误，不重新裁定。",
+  "required_next_evidence": [
+   "既有渐进遮蔽前提",
+   "jarosite 独立物相证据",
+   "1 µm 区否定与弱带交叉约束",
+   "弱带窗口敏感性"
+  ]
+ },
+ {
+  "candidate_id": "IRC_426898ab8b05eb33",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "同句包含带位—成分和带深—温度两轴，必须多标签处理。当前可复用既有明矾石规则及共同几何报告。",
+  "required_next_evidence": [
+   "多标签关系记录",
+   "同仪器成分定标",
+   "独立温度留出",
+   "成分与多相控制"
+  ]
+ },
+ {
+  "candidate_id": "IRC_83f575af0c5570e2",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "与 CU91-217H 使用同一双轴规则，不因不同样品名重复立规；成分差异需要在同仪器系列内比较。",
+  "required_next_evidence": [
+   "同仪器 Na/K 系列",
+   "独立留出",
+   "多标签关系与多相控制"
+  ]
+ },
+ {
+  "candidate_id": "IRC_c005fa827796e2be",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "沿用既有双轴规则；0.73K 条目名不是光谱反演结果，两相 OH 结构仍需作为深度解释前提。",
+  "required_next_evidence": [
+   "同仪器定标",
+   "两相 OH 结构控制",
+   "独立温度与成分证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_1a22c064dd9a4ec7",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "强吸收仅在 Al 缺乏等前提下提供较高温度候选；样品名中的 High Temp? 不是独立真值。",
+  "required_next_evidence": [
+   "Al 含量证据",
+   "同几何相对深度比较",
+   "独立温度证据",
+   "粒度与饱和控制"
+  ]
+ },
+ {
+  "candidate_id": "IRC_bf31cf4d8617c342",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "较弱吸收只支持相对 G1 的中温候选，不能直接给出温度或绝对含量。",
+  "required_next_evidence": [
+   "Al 缺乏与成分条件",
+   "同仪器同几何复核",
+   "独立温度证据",
+   "多带一致性"
+  ]
+ },
+ {
+  "candidate_id": "IRC_060c226514cf130a",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "现有 chalcedony_opal_overlap_shoulder 已正确表达母带—长波弱肩—低含量候选，不需要再建普通否定规则。",
+  "required_next_evidence": [
+   "检测限定标",
+   "窗口敏感性",
+   "独立物相证据",
+   "opal/cristobalite 竞争解释"
+  ]
+ },
+ {
+  "candidate_id": "IRC_274e6233bfec35e1",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P2",
+  "scientific_assessment": "3% 乙醇及其光谱纯度 c 是制样污染与测量前提，不是矿物或有机物诊断规则。",
+  "required_next_evidence": [
+   "污染参照谱",
+   "空白与制样记录",
+   "纯度分级依据",
+   "必要时重新测量"
+  ]
+ },
+ {
+  "candidate_id": "IRC_e0217107c3b2e462",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.4 水带与‘推测’1.9 水带必须分开；1.9 受大气窗口影响时不可把不可用记录转成无水。",
+  "required_next_evidence": [
+   "可用的大气校正记录",
+   "同记录几何与噪声",
+   "1.9 不可用语义",
+   "替代诊断窗口"
+  ]
+ },
+ {
+  "candidate_id": "IRC_65365fcc2018ca1c",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P2",
+  "scientific_assessment": "大气吸收导致删段是记录可用性约束，必须先于水带或植被机理归因。",
+  "required_next_evidence": [
+   "删段掩码",
+   "大气校正记录",
+   "仪器与大气元数据",
+   "替代窗口"
+  ]
+ },
+ {
+  "candidate_id": "IRC_a3e32e5e32f078d0",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P1",
+  "scientific_assessment": "缺 0.65 µm 带同时指向 schwertmannite、纳米针铁矿或两者，属于否定证据加多物相竞争，不能唯一归因。",
+  "required_next_evidence": [
+   "0.65 µm 合格否定几何",
+   "噪声和检测限",
+   "schwertmannite/nanogoethite 参照",
+   "独立结构证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_047c3b1e3d605286",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P2",
+  "scientific_assessment": "0.58–0.64 µm 伪影由 glint 影响级次分选滤光片过渡，必须先排除仪器／几何伪影。",
+  "required_next_evidence": [
+   "仪器配置与滤光片过渡记录",
+   "非 glint 对照",
+   "必要时重新测量",
+   "伪影掩码"
+  ]
+ },
+ {
+  "candidate_id": "IRC_bb98aad637e64895",
+  "second_disposition": "source_conflict_adjudication",
+  "residual_priority": "P1",
+  "scientific_assessment": "‘二价镧离子’与 S08/S09 的 Nd3+/Sm3+ 且非 lanthanum 直接冲突，必须按源内更正审查，不能自动覆盖。",
+  "required_next_evidence": [
+   "源内更正关系",
+   "原始文献核对",
+   "独立成分／结构证据",
+   "专家裁定"
+  ]
+ },
+ {
+  "candidate_id": "IRC_1a0521b1d4b955d8",
+  "second_disposition": "source_conflict_adjudication",
+  "residual_priority": "P1",
+  "scientific_assessment": "该句包含对 S02 的明确更正，同时保留 1–2 µm 稀土贡献的或然性；应与 S02 联动，而不是独立作为新规则。",
+  "required_next_evidence": [
+   "与 S02 的更正链接",
+   "稀土与水／OH 竞争审查",
+   "原始文献和独立结构证据",
+   "专家裁定"
+  ]
+ },
+ {
+  "candidate_id": "IRC_2c4d6afef473b3df",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P2",
+  "scientific_assessment": "0.7 µm 峰由荧光灯杂散光造成，不应作为矿物反射峰或机理证据。",
+  "required_next_evidence": [
+   "杂散光对照",
+   "仪器环境与光源记录",
+   "必要时重新测量",
+   "伪影掩码"
+  ]
+ },
+ {
+  "candidate_id": "IRC_2a2fe5d36d38409c",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P2",
+  "scientific_assessment": "干涉带导致难以获得可靠光谱，属于样本级可靠性前置约束，应调制所有后续弱带解释。",
+  "required_next_evidence": [
+   "干涉伪影审查",
+   "跨粒度／配置复现",
+   "弱带噪声门限",
+   "独立结构证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_0940aa0bc7c00f1a",
+  "second_disposition": "controlled_experiment_candidate",
+  "residual_priority": "P1",
+  "scientific_assessment": "黑色颜料遮蔽大部分特征、仅余 2.31 µm C-H 候选，适合研究暗色基质遮蔽与残余弱带，不支持唯一归因或含量反演。",
+  "required_next_evidence": [
+   "黑色颜料遮蔽系列",
+   "C-H 竞争解释",
+   "弱带噪声与端点敏感性",
+   "独立成分证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_d8d49370964b93af",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P1",
+  "scientific_assessment": "水、少量 CO3 和未记录 REE-OH 倍频是同句竞争解释；作者与参照数量不能作为物相证据。",
+  "required_next_evidence": [
+   "水／CO3／REE-OH 竞争模型",
+   "同记录多带约束",
+   "独立结构证据",
+   "检测限和仪器校准"
+  ]
+ },
+ {
+  "candidate_id": "IRC_66021b5d183e6175",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P1",
+  "scientific_assessment": "1.9/2.2 µm 吸收可归为湿度依赖 Si-OH 的替代解释，与水／羟基归属形成竞争，需联合而非单独使用。",
+  "required_next_evidence": [
+   "湿度控制实验",
+   "同记录 1.4/1.9/2.2 几何",
+   "仪器与粒度控制",
+   "Si-OH 与水的独立证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_e23d57f7d6dc2ca6",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P1",
+  "scientific_assessment": "缺 1.4/1.9 µm 带不能独立排除所有水／羟基归属，且必须与 S03 的湿度依赖 Si-OH 解释共同审查。",
+  "required_next_evidence": [
+   "逐记录否定与弱检出状态",
+   "检测限定标",
+   "与 S03 的联合模型",
+   "独立湿度和结构证据"
+  ]
+ }
+]

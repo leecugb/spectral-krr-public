@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "name": "ratio_diagnostic_calibration",
+    "built": "2026-10-23",
+    "source": "semantic_feature_table ratio features",
+    "note": "经验参考，非定版标定"
+  },
+  "groups": [
+    {
+      "attributions": [
+        "amphibole",
+        "serpentine",
+        "talc"
+      ],
+      "mode": "or",
+      "n": 35,
+      "r_min": 0.958,
+      "r_median": 1.119,
+      "r_max": 1.267,
+      "implication": "amphibole 或 serpentine 或 talc 之一存在"
+    },
+    {
+      "attributions": [],
+      "mode": "none",
+      "n": 17,
+      "r_min": 1.026,
+      "r_median": 1.191,
+      "r_max": 1.236,
+      "implication": ""
+    },
+    {
+      "attributions": [
+        "amphibole"
+      ],
+      "mode": "none",
+      "n": 1,
+      "r_min": 1.082,
+      "r_median": 1.082,
+      "r_max": 1.082,
+      "implication": "amphibole 共存"
+    }
+  ]
+}

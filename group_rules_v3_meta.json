@@ -1,0 +1,16 @@
+{
+ "name": "group_rules_v3",
+ "built": "2026-10-27",
+ "source": "semantic_feature_table.json ok band rows",
+ "cluster_tolerance_um": 0.02,
+ "groups": 123,
+ "features": 448,
+ "input_rows": 1082,
+ "spectral_domains": {
+  "uv_vnir": 203,
+  "swir": 865,
+  "mir": 11,
+  "far_ir": 3
+ },
+ "notes": "legacy group_rules.json 未覆盖；v3 需经盲测后再切换默认。"
+}

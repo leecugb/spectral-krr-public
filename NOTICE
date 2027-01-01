@@ -1,0 +1,35 @@
+# NOTICE（来源与署名）
+
+## 本项目
+
+光谱指纹专家协同裁定工作台（spectral expert workbench）。
+作者：李士杰、何海洋、秦昊洋、王思琪、刘小玉、孙旭、左增赟（中国地质调查局西安矿产资源调查中心）。
+年份：2026。
+
+## 第三方内容：USGS splib07
+
+本项目自包含使用美国地质调查局（USGS）splib07 光谱库的官方光谱记录与波长轴文件，以及随附的专家诊断文本（含 USGS 专家署名，如 G. Swayze 等）。
+
+- 来源：Kokaly R F, Clark R N, Swayze G A, et al. USGS Spectral Library Version 7. U.S. Geological Survey Data Series 1035, 2017。
+- 版权属性：USGS 作为美国联邦政府机构，其作品通常属公共领域（public domain）。本包保留原始文件名与作者署名，未修改原始记录内容。
+- 正式发布前请维护者按 USGS 最新使用条款逐条核实再分发条件，并保留本 NOTICE 中的来源与署名信息。
+
+## 专家语料结构化
+
+样本—原句—特征的结构化、句级锚点、几何向量、指纹、裁定日志等派生内容为本项目及社区贡献者的工作成果，按 CC BY 4.0 提供（见 LICENSE-DATA）。
+
+## 可选外部分析数据
+
+RELAB 跨库对照使用 Brown University / NASA PDS Geosciences Node 的 RELAB Spectral Library Bundle（DOI:10.17189/1519032）。原始 RELAB 记录不随本包再分发；相关结果属于外部离线对照，不是核心推理实验的必要输入。发布对应复算包时应另附样本标识、输入摘要、脚本与来源。
+
+ECOSTRESS/ASTER 可选分析使用 NASA JPL ECOSTRESS Spectral Library（https://speclib.jpl.nasa.gov/；Meerdink et al., 2019）及库内记录的仪器、测量与所有者来源。原始 ECOSTRESS 记录不随本包再分发，公开使用或再分发前仍须核实最新条款并保留署名。
+
+项目 `.claude/skills/` 中集成的是四技能的运行代码和必要派生知识资产，不包含三套外部原始光谱库。该集成不改变 USGS、ECOSTRESS、RELAB 原始数据的来源和许可，也不把候选输出自动升级为项目专家裁定。
+
+## 依赖
+
+核心运行时使用 Python 标准库、NumPy 和 SciPy；四技能完整可选依赖见 `requirements-skills.txt`。前端为项目自有实现，无第三方前端框架。
+
+## 发布副本
+
+保留原始第三方署名。本副本移除了工作区修订历史和逐条审阅人标识，使用新的本地修订序列。外部语义服务未随附，部分私有路径已改为相对路径。

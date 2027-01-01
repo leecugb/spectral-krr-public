@@ -1,0 +1,877 @@
+{
+  "schema": "spectral-model-knowledge/1.0",
+  "version": "2026-12-21.candidate-v1",
+  "scientific_status": "candidate_not_promoted",
+  "writeback_eligible": false,
+  "source_audit": {
+    "report": "reports/spectral-model-audit-v3/summary.json",
+    "sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+    "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852"
+  },
+  "protocol_boundary": "shared_absorption_feature_hull_parabola_v1 is not assumed equivalent to anchored_CR_half_depth_v1",
+  "models": [
+    {
+      "model_id": "white_cross_3EM_n12",
+      "mineral_family": "white_mica",
+      "target_band_nm": 2200,
+      "protocol": {
+        "name": "white2200_cr",
+        "window_um": [
+          2.1,
+          2.3
+        ],
+        "valid_um": [
+          2.19,
+          2.23
+        ],
+        "continuum": true,
+        "method": "shared_absorption_feature_hull_parabola_v1"
+      },
+      "equation": {
+        "variables": [
+          "Cel_percent",
+          "FeCel_percent"
+        ],
+        "coefficients": [
+          0.6926150376288802,
+          0.6527525490335785
+        ],
+        "intercept": 2193.0056272464176,
+        "output_unit": "nm"
+      },
+      "role": "archived_and_rebuilt_baseline",
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false,
+      "executable": true,
+      "training": {
+        "record_count": 12,
+        "specimen_count": 12,
+        "source_dataset": "white_cross_n12"
+      },
+      "domain": {
+        "ranges": {
+          "Cel_percent": [
+            0.0,
+            4.029075707456354
+          ],
+          "FeCel_percent": [
+            6.662314046501187,
+            31.887567947872324
+          ]
+        },
+        "closure": {
+          "variables": [
+            "Musc_percent",
+            "Cel_percent",
+            "FeCel_percent"
+          ],
+          "sum": 100.0,
+          "derive": "Musc_percent"
+        },
+        "requires_independent_composition": true,
+        "requires_scope_review": true
+      },
+      "validation": {
+        "R2": 0.879949773808153,
+        "RMSE_nm": 2.2812568306256567,
+        "LOO_nm": 3.281030065886094,
+        "condition_number": 37.884352651075815,
+        "leave_library_out_state": "not_identifiable",
+        "leave_library_out_RMSE_nm": null
+      },
+      "evidence": {
+        "audit_report": "reports/spectral-model-audit-v3/summary.json",
+        "audit_summary_sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+        "input_manifest": "config/spectral_model_records.json",
+        "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+        "audit_membership": "real_three_library_rebuild"
+      },
+      "forbidden_inference": [
+        "single_band_position_uniquely_determines_full_composition",
+        "model_hit_proves_unique_mineral_or_mechanism",
+        "lower_validation_error_automatically_promotes_model"
+      ]
+    },
+    {
+      "model_id": "white_cross_FeCel_n12",
+      "mineral_family": "white_mica",
+      "target_band_nm": 2200,
+      "protocol": {
+        "name": "white2200_cr",
+        "window_um": [
+          2.1,
+          2.3
+        ],
+        "valid_um": [
+          2.19,
+          2.23
+        ],
+        "continuum": true,
+        "method": "shared_absorption_feature_hull_parabola_v1"
+      },
+      "equation": {
+        "variables": [
+          "FeCel_percent"
+        ],
+        "coefficients": [
+          0.7299694580285182
+        ],
+        "intercept": 2192.7666558582364,
+        "output_unit": "nm"
+      },
+      "role": "simplified_forward_candidate",
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false,
+      "executable": true,
+      "training": {
+        "record_count": 12,
+        "specimen_count": 12,
+        "source_dataset": "white_cross_n12"
+      },
+      "domain": {
+        "ranges": {
+          "FeCel_percent": [
+            6.662314046501187,
+            31.887567947872324
+          ]
+        },
+        "closure": null,
+        "requires_independent_composition": true,
+        "requires_scope_review": true
+      },
+      "validation": {
+        "R2": 0.8621043745600104,
+        "RMSE_nm": 2.44493847737882,
+        "LOO_nm": 3.188794415015842,
+        "condition_number": 37.349317718150914,
+        "leave_library_out_state": "identified",
+        "leave_library_out_RMSE_nm": 3.9540570299882987
+      },
+      "evidence": {
+        "audit_report": "reports/spectral-model-audit-v3/summary.json",
+        "audit_summary_sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+        "input_manifest": "config/spectral_model_records.json",
+        "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+        "audit_membership": "real_three_library_rebuild"
+      },
+      "forbidden_inference": [
+        "FeCel_above_32_percent_or_outside_reviewed_range_is_extrapolation",
+        "FeCel_is_total_iron_Tschermak_channel_not_Fe_valence_measurement",
+        "single_band_position_uniquely_determines_full_composition"
+      ]
+    },
+    {
+      "model_id": "white_structure_P3",
+      "mineral_family": "white_mica",
+      "target_band_nm": 2200,
+      "protocol": {
+        "name": "white2200_cr",
+        "window_um": [
+          2.1,
+          2.3
+        ],
+        "valid_um": [
+          2.19,
+          2.23
+        ],
+        "continuum": true,
+        "method": "shared_absorption_feature_hull_parabola_v1"
+      },
+      "equation": {
+        "variables": [
+          "xAl",
+          "xFe",
+          "xMg"
+        ],
+        "coefficients": [
+          2189.387645833699,
+          2303.7649105869586,
+          2279.1584151882776
+        ],
+        "intercept": 0.0,
+        "output_unit": "nm"
+      },
+      "role": "live_rebuilt_structural_candidate",
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false,
+      "executable": true,
+      "training": {
+        "record_count": 12,
+        "specimen_count": 12,
+        "source_dataset": "white_structure_n14"
+      },
+      "domain": {
+        "ranges": {
+          "xAl": [
+            0.7610301614774859,
+            0.9291067502946029
+          ],
+          "xFe": [
+            0.04940068606322316,
+            0.1898644781327546
+          ],
+          "xMg": [
+            0.0066951285200724,
+            0.06881335574671849
+          ]
+        },
+        "closure": {
+          "variables": [
+            "xAl",
+            "xFe",
+            "xMg"
+          ],
+          "sum": 1.0
+        },
+        "requires_independent_composition": true,
+        "requires_scope_review": true
+      },
+      "validation": {
+        "R2": 0.9040021680774128,
+        "RMSE_nm": 2.0399682269724932,
+        "LOO_nm": 2.747629735334253,
+        "condition_number": 56.51573747558691,
+        "leave_library_out_state": "not_identifiable",
+        "leave_library_out_RMSE_nm": null
+      },
+      "evidence": {
+        "audit_report": "reports/spectral-model-audit-v3/summary.json",
+        "audit_summary_sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+        "input_manifest": "config/spectral_model_records.json",
+        "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+        "audit_membership": "real_three_library_rebuild"
+      },
+      "forbidden_inference": [
+        "Fe_valence_or_Fe_and_Mg_endmembers_are_separately_identified",
+        "illite_GDS4_or_IMt1_is_covered_by_universal_white_mica_correction",
+        "single_band_position_uniquely_determines_full_composition"
+      ]
+    },
+    {
+      "model_id": "white_structure_T1",
+      "mineral_family": "white_mica",
+      "target_band_nm": 2200,
+      "protocol": {
+        "name": "white2200_cr",
+        "window_um": [
+          2.1,
+          2.3
+        ],
+        "valid_um": [
+          2.19,
+          2.23
+        ],
+        "continuum": true,
+        "method": "shared_absorption_feature_hull_parabola_v1"
+      },
+      "equation": {
+        "variables": [
+          "xFe",
+          "xMg",
+          "xAltet"
+        ],
+        "coefficients": [
+          93.47944620829344,
+          92.22897541307738,
+          -77.73382672201161
+        ],
+        "intercept": 2209.095020668186,
+        "output_unit": "nm"
+      },
+      "role": "sensitivity_only_not_promoted",
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false,
+      "executable": true,
+      "training": {
+        "record_count": 12,
+        "specimen_count": 12,
+        "source_dataset": "white_structure_n14"
+      },
+      "domain": {
+        "ranges": {
+          "xFe": [
+            0.04940068606322316,
+            0.1898644781327546
+          ],
+          "xMg": [
+            0.0066951285200724,
+            0.06881335574671849
+          ],
+          "xAltet": [
+            0.1856914900500004,
+            0.2472201354626421
+          ]
+        },
+        "closure": {
+          "variables": [
+            "xAl",
+            "xFe",
+            "xMg"
+          ],
+          "sum": 1.0,
+          "derive": "xAl"
+        },
+        "requires_independent_composition": true,
+        "requires_scope_review": true
+      },
+      "validation": {
+        "R2": 0.9293266680715299,
+        "RMSE_nm": 1.7503321673430083,
+        "LOO_nm": 2.8237163110812613,
+        "condition_number": 82.18203868023089,
+        "leave_library_out_state": "not_identifiable",
+        "leave_library_out_RMSE_nm": null
+      },
+      "evidence": {
+        "audit_report": "reports/spectral-model-audit-v3/summary.json",
+        "audit_summary_sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+        "input_manifest": "config/spectral_model_records.json",
+        "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+        "audit_membership": "real_three_library_rebuild"
+      },
+      "forbidden_inference": [
+        "xAltet_is_a_confirmed_independent_predictor",
+        "illite_GDS4_hit_generalizes_to_IMt1_or_other_illites",
+        "single_band_position_uniquely_determines_full_composition"
+      ]
+    },
+    {
+      "model_id": "chlorite_cross_archived_n12",
+      "mineral_family": "chlorite",
+      "target_band_nm": 2250,
+      "protocol": {
+        "name": "chlorite2250_cr",
+        "window_um": [
+          2.2,
+          2.3
+        ],
+        "valid_um": [
+          2.24,
+          2.27
+        ],
+        "continuum": true,
+        "method": "shared_absorption_feature_hull_parabola_v1"
+      },
+      "equation": {
+        "variables": [
+          "Daph_percent",
+          "Ames_percent"
+        ],
+        "coefficients": [
+          0.14442660362729723,
+          0.10375843018858401
+        ],
+        "intercept": 2244.723245107843,
+        "output_unit": "nm"
+      },
+      "role": "legacy_shared_archive_with_known_specimen_issue",
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false,
+      "executable": true,
+      "training": {
+        "record_count": 12,
+        "specimen_count": 12,
+        "source_dataset": "chlorite_cross_n12"
+      },
+      "domain": {
+        "ranges": {
+          "Daph_percent": [
+            0.0,
+            51.0
+          ],
+          "Ames_percent": [
+            0.0,
+            28.0
+          ]
+        },
+        "closure": {
+          "variables": [
+            "Clin_percent",
+            "Daph_percent",
+            "Ames_percent"
+          ],
+          "sum": 100.0,
+          "derive": "Clin_percent"
+        },
+        "requires_independent_composition": true,
+        "requires_scope_review": true
+      },
+      "validation": {
+        "R2": 0.875015221231978,
+        "RMSE_nm": 1.3754546203933475,
+        "LOO_nm": 1.9691133005889805,
+        "condition_number": 65.71731369907462,
+        "leave_library_out_state": "identified",
+        "leave_library_out_RMSE_nm": 2.2067469335451286
+      },
+      "evidence": {
+        "audit_report": "reports/spectral-model-audit-v3/summary.json",
+        "audit_summary_sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+        "input_manifest": "config/spectral_model_records.json",
+        "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+        "audit_membership": "real_three_library_rebuild"
+      },
+      "forbidden_inference": [
+        "known_CCa1_chemistry_shift_and_specimen_duplication_are_ignored",
+        "Daph_Ames_effective_positions_are_physical_constants",
+        "single_band_position_uniquely_determines_full_composition"
+      ]
+    },
+    {
+      "model_id": "chlorite_cross_corrected_unique_n11_candidate",
+      "mineral_family": "chlorite",
+      "target_band_nm": 2250,
+      "protocol": {
+        "name": "chlorite2250_cr",
+        "window_um": [
+          2.2,
+          2.3
+        ],
+        "valid_um": [
+          2.24,
+          2.27
+        ],
+        "continuum": true,
+        "method": "shared_absorption_feature_hull_parabola_v1"
+      },
+      "equation": {
+        "variables": [
+          "Daph_percent",
+          "Ames_percent"
+        ],
+        "coefficients": [
+          0.19867790902945368,
+          0.021355087281974206
+        ],
+        "intercept": 2244.704623512782,
+        "output_unit": "nm"
+      },
+      "role": "corrected_chemistry_deduplicated_candidate",
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false,
+      "executable": true,
+      "training": {
+        "record_count": 11,
+        "specimen_count": 11,
+        "source_dataset": "chlorite_cross_n12"
+      },
+      "domain": {
+        "ranges": {
+          "Daph_percent": [
+            0.0,
+            51.0
+          ],
+          "Ames_percent": [
+            0.0,
+            28.0
+          ]
+        },
+        "closure": {
+          "variables": [
+            "Clin_percent",
+            "Daph_percent",
+            "Ames_percent"
+          ],
+          "sum": 100.0,
+          "derive": "Clin_percent"
+        },
+        "requires_independent_composition": true,
+        "requires_scope_review": true
+      },
+      "validation": {
+        "R2": 0.9531919197959925,
+        "RMSE_nm": 0.8742619152033986,
+        "LOO_nm": 1.2419881284324616,
+        "condition_number": 62.7464479083494,
+        "leave_library_out_state": "identified",
+        "leave_library_out_RMSE_nm": 1.3519568346169355
+      },
+      "evidence": {
+        "audit_report": "reports/spectral-model-audit-v3/summary.json",
+        "audit_summary_sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+        "input_manifest": "config/spectral_model_records.json",
+        "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+        "audit_membership": "real_three_library_rebuild"
+      },
+      "forbidden_inference": [
+        "correction_candidate_automatically_replaces_legacy_or_chl13_M1",
+        "small_Ames_term_is_independently_confirmed",
+        "single_band_position_uniquely_determines_full_composition"
+      ]
+    },
+    {
+      "model_id": "chl13_M1_pos2250",
+      "mineral_family": "chlorite",
+      "target_band_nm": 2250,
+      "protocol": {
+        "name": "chlorite2250_cr",
+        "window_um": [
+          2.2,
+          2.3
+        ],
+        "valid_um": [
+          2.24,
+          2.27
+        ],
+        "continuum": true,
+        "method": "shared_absorption_feature_hull_parabola_v1"
+      },
+      "equation": {
+        "variables": [
+          "xAl",
+          "xFe",
+          "xMg"
+        ],
+        "coefficients": [
+          2220.2793170801456,
+          2279.0968205086224,
+          2249.3687259157005
+        ],
+        "intercept": 0.0,
+        "output_unit": "nm"
+      },
+      "role": "later_chl13_live_rebuilt_candidate",
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false,
+      "executable": true,
+      "training": {
+        "record_count": 13,
+        "specimen_count": 13,
+        "source_dataset": "chlorite_chl13"
+      },
+      "domain": {
+        "ranges": {
+          "xAl": [
+            0.1410604639490018,
+            0.25601374570446733
+          ],
+          "xFe": [
+            0.013662697519734413,
+            0.5532646048109965
+          ],
+          "xMg": [
+            0.19072164948453607,
+            0.8096508287571431
+          ]
+        },
+        "closure": {
+          "variables": [
+            "xAl",
+            "xFe",
+            "xMg"
+          ],
+          "sum": 1.0
+        },
+        "requires_independent_composition": true,
+        "requires_scope_review": true
+      },
+      "validation": {
+        "R2": 0.9745177864970987,
+        "RMSE_nm": 0.708499723903608,
+        "LOO_nm": 0.9322681460123606,
+        "condition_number": 24.187700778166388,
+        "leave_library_out_state": "identified",
+        "leave_library_out_RMSE_nm": 0.930683808486935
+      },
+      "evidence": {
+        "audit_report": "reports/spectral-model-audit-v3/summary.json",
+        "audit_summary_sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+        "input_manifest": "config/spectral_model_records.json",
+        "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+        "audit_membership": "real_three_library_rebuild"
+      },
+      "forbidden_inference": [
+        "second_2350_band_automatically_makes_Fe_Mg_uniquely_identifiable",
+        "cross_preparation_or_cross_grain_comparison_is_allowed",
+        "single_band_position_uniquely_determines_full_composition"
+      ]
+    },
+    {
+      "model_id": "chl13_M2_pos2350",
+      "mineral_family": "chlorite",
+      "target_band_nm": 2350,
+      "protocol": {
+        "name": "chlorite2350_cr",
+        "window_um": [
+          2.3,
+          2.42
+        ],
+        "valid_um": [
+          2.32,
+          2.37
+        ],
+        "continuum": true,
+        "method": "shared_absorption_feature_hull_parabola_v1"
+      },
+      "equation": {
+        "variables": [
+          "xAl",
+          "xFe",
+          "xMg"
+        ],
+        "coefficients": [
+          2271.7921903676483,
+          2403.8066111131093,
+          2339.5998150309015
+        ],
+        "intercept": 0.0,
+        "output_unit": "nm"
+      },
+      "role": "cross_instrument_review_anchor_candidate",
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false,
+      "executable": true,
+      "training": {
+        "record_count": 13,
+        "specimen_count": 13,
+        "source_dataset": "chlorite_chl13"
+      },
+      "domain": {
+        "ranges": {
+          "xAl": [
+            0.1410604639490018,
+            0.25601374570446733
+          ],
+          "xFe": [
+            0.013662697519734413,
+            0.5532646048109965
+          ],
+          "xMg": [
+            0.19072164948453607,
+            0.8096508287571431
+          ]
+        },
+        "closure": {
+          "variables": [
+            "xAl",
+            "xFe",
+            "xMg"
+          ],
+          "sum": 1.0
+        },
+        "requires_independent_composition": true,
+        "requires_scope_review": true
+      },
+      "validation": {
+        "R2": 0.977521789239535,
+        "RMSE_nm": 1.4271466733331446,
+        "LOO_nm": 2.277773921265802,
+        "condition_number": 24.187700778166388,
+        "leave_library_out_state": "identified",
+        "leave_library_out_RMSE_nm": 2.8167296820511796
+      },
+      "evidence": {
+        "audit_report": "reports/spectral-model-audit-v3/summary.json",
+        "audit_summary_sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+        "input_manifest": "config/spectral_model_records.json",
+        "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+        "audit_membership": "real_three_library_rebuild"
+      },
+      "forbidden_inference": [
+        "second_band_is_an_independent_Fe_Mg_equation",
+        "M2_can_be_used_for_dilute_mixtures_without_QC",
+        "single_band_position_uniquely_determines_full_composition"
+      ]
+    },
+    {
+      "model_id": "white_mica_Al2O3_raw_fig6",
+      "mineral_family": "white_mica",
+      "target_band_nm": 2200,
+      "protocol": {
+        "name": "white2200_raw_fig6",
+        "window_um": [
+          2.1,
+          2.3
+        ],
+        "valid_um": [
+          2.19,
+          2.23
+        ],
+        "continuum": false,
+        "method": "shared_absorption_feature_hull_parabola_v1"
+      },
+      "equation": {
+        "variables": [
+          "Al2O3_wt_percent"
+        ],
+        "coefficients": [
+          -3.08
+        ],
+        "intercept": 2308.3,
+        "output_unit": "nm"
+      },
+      "role": "historical_raw_comparator_display_only",
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false,
+      "executable": false,
+      "training": {
+        "record_count": null,
+        "specimen_count": null,
+        "source_dataset": "USGS_fig6_n9"
+      },
+      "domain": {
+        "ranges": {},
+        "closure": null,
+        "requires_independent_composition": true,
+        "requires_scope_review": true
+      },
+      "validation": {
+        "R2": null,
+        "RMSE_nm": null,
+        "LOO_nm": null,
+        "condition_number": null,
+        "leave_library_out_state": null,
+        "leave_library_out_RMSE_nm": null
+      },
+      "evidence": {
+        "audit_report": "reports/spectral-model-audit-v3/summary.json",
+        "audit_summary_sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+        "input_manifest": "config/spectral_model_records.json",
+        "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+        "archived_reference": "my/skill_shared/band-specs.md",
+        "archived_reference_sha256": "c2bd40dec79768d25bac298347c4d8d72c0a42944e853c041408fdc6f32bac37",
+        "audit_membership": "historical_reference_not_recomputed_by_current_model_audit"
+      },
+      "forbidden_inference": [
+        "bulk_Al2O3_is_octahedral_Al",
+        "raw_and_CR_coefficients_are_interchangeable",
+        "single_band_position_gives_unvalidated_absolute_Al_content"
+      ]
+    },
+    {
+      "model_id": "chlorite_FeMg_ratio_raw_n7",
+      "mineral_family": "chlorite",
+      "target_band_nm": 2250,
+      "protocol": {
+        "name": "chlorite2250_raw_archive",
+        "window_um": [
+          2.2,
+          2.3
+        ],
+        "valid_um": [
+          2.24,
+          2.27
+        ],
+        "continuum": false,
+        "method": "shared_absorption_feature_hull_parabola_v1"
+      },
+      "equation": {
+        "variables": [
+          "Fe_over_Fe_plus_Mg"
+        ],
+        "coefficients": [
+          25.0
+        ],
+        "intercept": 2246.3,
+        "output_unit": "nm"
+      },
+      "role": "historical_raw_comparator_display_only",
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false,
+      "executable": false,
+      "training": {
+        "record_count": null,
+        "specimen_count": null,
+        "source_dataset": "USGS_raw_n7"
+      },
+      "domain": {
+        "ranges": {},
+        "closure": null,
+        "requires_independent_composition": true,
+        "requires_scope_review": true
+      },
+      "validation": {
+        "R2": null,
+        "RMSE_nm": null,
+        "LOO_nm": null,
+        "condition_number": null,
+        "leave_library_out_state": null,
+        "leave_library_out_RMSE_nm": null
+      },
+      "evidence": {
+        "audit_report": "reports/spectral-model-audit-v3/summary.json",
+        "audit_summary_sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+        "input_manifest": "config/spectral_model_records.json",
+        "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+        "archived_reference": "my/skill_shared/band-specs.md",
+        "archived_reference_sha256": "c2bd40dec79768d25bac298347c4d8d72c0a42944e853c041408fdc6f32bac37",
+        "audit_membership": "historical_reference_not_recomputed_by_current_model_audit"
+      },
+      "forbidden_inference": [
+        "raw_and_CR_coefficients_are_interchangeable",
+        "Fe_Mg_ratio_ignores_xAl_and_preparation",
+        "single_band_position_uniquely_determines_full_composition"
+      ]
+    },
+    {
+      "model_id": "chlorite_2330_raw_n7",
+      "mineral_family": "chlorite",
+      "target_band_nm": 2330,
+      "protocol": {
+        "name": "chlorite2330_raw_archive",
+        "window_um": [
+          2.2,
+          2.43
+        ],
+        "valid_um": [
+          2.32,
+          2.4
+        ],
+        "continuum": false,
+        "method": "shared_absorption_feature_hull_parabola_v1"
+      },
+      "equation": {
+        "variables": [
+          "Fe_over_Fe_plus_Mg"
+        ],
+        "coefficients": [
+          58.9
+        ],
+        "intercept": 2325.5,
+        "output_unit": "nm"
+      },
+      "role": "historical_raw_2330_comparator_display_only",
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false,
+      "executable": false,
+      "training": {
+        "record_count": null,
+        "specimen_count": null,
+        "source_dataset": "USGS_raw_2330_n7"
+      },
+      "domain": {
+        "ranges": {},
+        "closure": null,
+        "requires_independent_composition": true,
+        "requires_scope_review": true
+      },
+      "validation": {
+        "R2": null,
+        "RMSE_nm": null,
+        "LOO_nm": null,
+        "condition_number": null,
+        "leave_library_out_state": null,
+        "leave_library_out_RMSE_nm": null
+      },
+      "evidence": {
+        "audit_report": "reports/spectral-model-audit-v3/summary.json",
+        "audit_summary_sha256": "2149d0660f71c830fa611fb9bc1fb29adecbf704bba1d905dc0bbc713419ffb4",
+        "input_manifest": "config/spectral_model_records.json",
+        "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+        "archived_reference": "my/skill_shared/band-specs.md",
+        "archived_reference_sha256": "c2bd40dec79768d25bac298347c4d8d72c0a42944e853c041408fdc6f32bac37",
+        "audit_membership": "historical_reference_not_recomputed_by_current_model_audit"
+      },
+      "forbidden_inference": [
+        "chlorite_2330_is_continuum_removed",
+        "chlorite_2330_and_2250_are_the_same_band_identity",
+        "single_band_position_uniquely_determines_full_composition"
+      ]
+    }
+  ],
+  "global_negative_knowledge": [
+    "empirical_forward_calibration_is_not_unique_mineral_or_mechanism_proof",
+    "unresolved_or_protocol_mismatch_is_not_negative_evidence",
+    "independent_external_validation_and_expert_promotion_are_not_completed"
+  ]
+}

@@ -1,0 +1,2 @@
+# Preserve exact input bytes, including instrument records and data hashes.
+* -text

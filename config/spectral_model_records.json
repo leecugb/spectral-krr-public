@@ -1,0 +1,833 @@
+{
+  "schema": "spectral-model-record-manifest/1.0",
+  "version": "2026-12-21.audit-v1",
+  "scientific_status": "candidate_not_promoted",
+  "writeback_eligible": false,
+  "main_library_modified": false,
+  "structural_formula_source": {
+    "path": "my/structural_formula.py",
+    "sha256": "66e097e5dc9d7f044931208182acaa6d2e8fa5dfbea1eefd8a3281f4f358737f"
+  },
+  "protocols": {
+    "white2200_cr": {
+      "window": [
+        2.1,
+        2.3
+      ],
+      "valid": [
+        2.19,
+        2.23
+      ],
+      "continuum": true
+    },
+    "chlorite2250_cr": {
+      "window": [
+        2.2,
+        2.3
+      ],
+      "valid": [
+        2.24,
+        2.27
+      ],
+      "continuum": true
+    },
+    "chlorite2350_cr": {
+      "window": [
+        2.3,
+        2.42
+      ],
+      "valid": [
+        2.32,
+        2.37
+      ],
+      "continuum": true
+    },
+    "chlorite2330_raw_archive": {
+      "window": [
+        2.2,
+        2.43
+      ],
+      "valid": [
+        2.32,
+        2.4
+      ],
+      "continuum": false
+    }
+  },
+  "canonical_tables": {
+    "mica14": "config/modeling/mica14_formula_pos2200.csv",
+    "chl18": "config/modeling/chl18_formula.csv",
+    "chl13_features": "config/modeling/chl13_features.csv"
+  },
+  "record_library": {
+    "mica_GDS108": {
+      "library": "usgs",
+      "record_name": "Muscovite_GDS108",
+      "sensor": "NIC4"
+    },
+    "mica_GDS111": {
+      "library": "usgs",
+      "record_name": "Muscovite_GDS111_Guatemala",
+      "sensor": "NIC4"
+    },
+    "mica_GDS113": {
+      "library": "usgs",
+      "record_name": "Muscovite_GDS113_Ruby",
+      "sensor": "NIC4"
+    },
+    "mica_GDS114": {
+      "library": "usgs",
+      "record_name": "Muscovite_GDS114_Marshall",
+      "sensor": "NIC4"
+    },
+    "mica_GDS116": {
+      "library": "usgs",
+      "record_name": "Muscovite_GDS116_Tanzania",
+      "sensor": "NIC4"
+    },
+    "mica_GDS117": {
+      "library": "usgs",
+      "record_name": "Muscovite_GDS117_Isingles",
+      "sensor": "NIC4"
+    },
+    "mica_GDS118": {
+      "library": "usgs",
+      "record_name": "Muscovite_GDS118_Capitan",
+      "sensor": "NIC4"
+    },
+    "mica_GDS119": {
+      "library": "usgs",
+      "record_name": "Muscovite_GDS119_Mt_Alamo",
+      "sensor": "NIC4"
+    },
+    "mica_GDS120": {
+      "library": "usgs",
+      "record_name": "Muscovite_GDS120_Pegma_M.",
+      "sensor": "NIC4"
+    },
+    "mica_GDS4": {
+      "library": "usgs",
+      "record_name": "Illite_GDS4_Marblehead",
+      "sensor": "NIC4",
+      "quality": "bb"
+    },
+    "mica_IMt1": {
+      "library": "usgs",
+      "record_name": "Illite_IMt-1.a",
+      "sensor": "NIC4",
+      "quality": "bb"
+    },
+    "eco_muscov1": {
+      "library": "eco",
+      "sample_id": "muscov_1",
+      "record_name": "Muscovite KAl2(Si3Al)O10(OH,F)2",
+      "grain": "coarse",
+      "wrange": "tir"
+    },
+    "eco_muscov2": {
+      "library": "eco",
+      "sample_id": "muscov_2",
+      "record_name": "Muscovite KAl2(Si3Al)O10(OH,F)2",
+      "grain": "coarse",
+      "wrange": "tir"
+    },
+    "rel_SR071": {
+      "library": "relab",
+      "spec_id": "c1sr71",
+      "record_name": "WAR-5474",
+      "geometry": "Bidirectional",
+      "subdir": "bdr3"
+    },
+    "chl_GDS159": {
+      "library": "usgs",
+      "record_name": "Clinochlore_GDS159",
+      "sensor": "NIC4",
+      "quality": "bb"
+    },
+    "pool_SMR13": {
+      "library": "usgs",
+      "selection": "all_reliable_sensor_mean",
+      "name_contains": "SMR-13",
+      "sensors": [
+        "NIC4",
+        "ASDNG"
+      ],
+      "expected_count": 5
+    },
+    "chl_SMR13_AA": {
+      "library": "usgs",
+      "record_name": "Chlorite_SMR-13.a_104-150um",
+      "sensor": "NIC4",
+      "quality": "aa"
+    },
+    "pool_GDS158": {
+      "library": "usgs",
+      "selection": "all_reliable_sensor_mean",
+      "name_contains": "GDS158",
+      "sensors": [
+        "NIC4",
+        "ASDNG"
+      ],
+      "expected_count": 2
+    },
+    "chl_GDS158_BB": {
+      "library": "usgs",
+      "record_name": "Clinochlore_GDS158_Flagstaff",
+      "sensor": "NIC4",
+      "quality": "bb"
+    },
+    "pool_SCCA1": {
+      "library": "usgs",
+      "selection": "all_reliable_sensor_mean",
+      "name_contains": "SC-CCa-1",
+      "sensors": [
+        "NIC4",
+        "ASDNG"
+      ],
+      "expected_count": 3
+    },
+    "chl_SCCA1_B": {
+      "library": "usgs",
+      "record_name": "Clinochlore_Fe_SC-CCa-1.b",
+      "sensor": "NIC4",
+      "quality": "aa"
+    },
+    "chl_SCCA1_A": {
+      "library": "usgs",
+      "record_name": "Clinochlore_Fe_SC-CCa-1.a",
+      "sensor": "NIC4",
+      "quality": "aa"
+    },
+    "pool_GDS157": {
+      "library": "usgs",
+      "selection": "all_reliable_sensor_mean",
+      "name_contains": "GDS157",
+      "sensors": [
+        "NIC4",
+        "ASDNG"
+      ],
+      "expected_count": 2
+    },
+    "chl_GDS157_AA": {
+      "library": "usgs",
+      "record_name": "Clinochlore_Fe_GDS157",
+      "sensor": "NIC4",
+      "quality": "aa"
+    },
+    "chl_SMR15_A": {
+      "library": "usgs",
+      "record_name": "Thuringite_SMR-15.a_115um",
+      "sensor": "NIC4",
+      "quality": "bc"
+    },
+    "eco_ps12c": {
+      "library": "eco",
+      "sample_id": "ps-12c",
+      "record_name": "Chlorite (Mg,Al)_6(Si,Al)_4O_10(OH)_8",
+      "grain": "coarse",
+      "wrange": "tir"
+    },
+    "eco_ps12e": {
+      "library": "eco",
+      "sample_id": "ps-12e",
+      "record_name": "Chlorite",
+      "grain": "coarse",
+      "wrange": "tir"
+    },
+    "eco_ps12a": {
+      "library": "eco",
+      "sample_id": "ps-12a",
+      "record_name": "Clinochlore (Chlorite) (Mg,Al)_6(Si,Al)_4O_10(OH)_8",
+      "grain": "coarse",
+      "wrange": "tir"
+    },
+    "eco_ps12f": {
+      "library": "eco",
+      "sample_id": "ps-12f",
+      "record_name": "Chlorite",
+      "grain": "coarse",
+      "wrange": "tir"
+    },
+    "eco_clino2": {
+      "library": "eco",
+      "sample_id": "clinochl_2",
+      "record_name": "Clinochlore (Fe+2,Mg)5Al(Si3Al)O10(OH)8",
+      "grain": "coarse",
+      "wrange": "tir"
+    },
+    "rel_BUR1340": {
+      "library": "relab",
+      "spec_id": "c1sr59",
+      "record_name": "BUR-1340",
+      "geometry": "Bidirectional",
+      "subdir": "bdr3"
+    },
+    "rel_WAR1924": {
+      "library": "relab",
+      "spec_id": "c1sr68",
+      "record_name": "WAR-1924",
+      "geometry": "Bidirectional",
+      "subdir": "bdr3"
+    },
+    "rel_CLI101": {
+      "library": "relab",
+      "spec_id": "c1ea14",
+      "record_name": "Clinochore- CLI101",
+      "geometry": "Bidirectional",
+      "subdir": "bdr3"
+    }
+  },
+  "datasets": {
+    "white_cross_n12": {
+      "defaults": {
+        "protocol": "white2200_cr",
+        "role": "train",
+        "required_oxides": [
+          "SiO2",
+          "Al2O3",
+          "MgO",
+          "K2O"
+        ]
+      },
+      "records": [
+        {
+          "ref": "mica_GDS108",
+          "sample": "GDS108",
+          "specimen_key": "GDS108",
+          "fe_mode": "split",
+          "iron_reporting": "split"
+        },
+        {
+          "ref": "mica_GDS111",
+          "sample": "GDS111",
+          "specimen_key": "GDS111",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "mica_GDS113",
+          "sample": "GDS113",
+          "specimen_key": "GDS113",
+          "fe_mode": "split",
+          "iron_reporting": "split"
+        },
+        {
+          "ref": "mica_GDS114",
+          "sample": "GDS114",
+          "specimen_key": "GDS114",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "mica_GDS116",
+          "sample": "GDS116",
+          "specimen_key": "GDS116",
+          "fe_mode": "split",
+          "iron_reporting": "split"
+        },
+        {
+          "ref": "mica_GDS117",
+          "sample": "GDS117",
+          "specimen_key": "GDS117",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "mica_GDS118",
+          "sample": "GDS118",
+          "specimen_key": "GDS118",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "mica_GDS119",
+          "sample": "GDS119",
+          "specimen_key": "GDS119",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "mica_GDS120",
+          "sample": "GDS120",
+          "specimen_key": "GDS120",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "eco_muscov1",
+          "sample": "muscov_1",
+          "specimen_key": "muscov_1",
+          "fe_mode": "fe2",
+          "iron_reporting": "FeO_total"
+        },
+        {
+          "ref": "eco_muscov2",
+          "sample": "muscov_2",
+          "specimen_key": "muscov_2",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "rel_SR071",
+          "sample": "SR-JFM-071",
+          "specimen_key": "SR-JFM-071",
+          "fe_mode": "fe2",
+          "iron_reporting": "FeO_total"
+        }
+      ],
+      "scope": {
+        "family": "dioctahedral white mica only",
+        "FeCel_percent_max_for_interpolation": 32,
+        "approximate_position_uncertainty_nm": 2.5,
+        "excluded": "biotite/phlogopite/annite; illites remain separate blind cases",
+        "Fe_valence": "total iron convention, not independently measured for total-iron reports"
+      },
+      "archived_models": {
+        "shared_3EM_n12": {
+          "coefficients_Cel_FeCel_intercept": [
+            0.6926150376,
+            0.652752549,
+            2193.0056272464
+          ],
+          "R2": 0.8799497738,
+          "RMSE_nm": 2.2812568306,
+          "LOOCV_nm": 3.2810300659
+        },
+        "univariate_FeCel_n12": {
+          "coefficients_FeCel_intercept": [
+            0.729969458,
+            2192.7666558582
+          ],
+          "R2": 0.8621043746,
+          "RMSE_nm": 2.4449384774
+        }
+      }
+    },
+    "white_structure_n14": {
+      "defaults": {
+        "protocol": "white2200_cr",
+        "role": "train",
+        "required_oxides": [
+          "SiO2",
+          "Al2O3",
+          "MgO",
+          "K2O"
+        ]
+      },
+      "records": [
+        {
+          "ref": "mica_GDS108",
+          "sample": "GDS108",
+          "specimen_key": "GDS108",
+          "fe_mode": "split",
+          "iron_reporting": "split"
+        },
+        {
+          "ref": "mica_GDS111",
+          "sample": "GDS111",
+          "specimen_key": "GDS111",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "mica_GDS113",
+          "sample": "GDS113",
+          "specimen_key": "GDS113",
+          "fe_mode": "split",
+          "iron_reporting": "split"
+        },
+        {
+          "ref": "mica_GDS4",
+          "sample": "GDS4",
+          "specimen_key": "GDS4",
+          "fe_mode": "split",
+          "iron_reporting": "split",
+          "role": "blind_illite"
+        },
+        {
+          "ref": "mica_GDS114",
+          "sample": "GDS114",
+          "specimen_key": "GDS114",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "mica_GDS116",
+          "sample": "GDS116",
+          "specimen_key": "GDS116",
+          "fe_mode": "split",
+          "iron_reporting": "split"
+        },
+        {
+          "ref": "mica_GDS117",
+          "sample": "GDS117",
+          "specimen_key": "GDS117",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "mica_GDS118",
+          "sample": "GDS118",
+          "specimen_key": "GDS118",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "mica_GDS119",
+          "sample": "GDS119",
+          "specimen_key": "GDS119",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "mica_GDS120",
+          "sample": "GDS120",
+          "specimen_key": "GDS120",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "mica_IMt1",
+          "sample": "IMt-1",
+          "specimen_key": "IMt-1",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total",
+          "role": "blind_illite"
+        },
+        {
+          "ref": "eco_muscov1",
+          "sample": "muscov_1",
+          "specimen_key": "muscov_1",
+          "fe_mode": "fe2",
+          "iron_reporting": "FeO_total"
+        },
+        {
+          "ref": "eco_muscov2",
+          "sample": "muscov_2",
+          "specimen_key": "muscov_2",
+          "fe_mode": "fe3",
+          "iron_reporting": "Fe2O3_total",
+          "other_loi_water_addition": 0.75
+        },
+        {
+          "ref": "rel_SR071",
+          "sample": "SR-JFM-071",
+          "specimen_key": "SR-JFM-071",
+          "fe_mode": "fe2",
+          "iron_reporting": "FeO_total"
+        }
+      ],
+      "scope": {
+        "family": "dioctahedral white mica only",
+        "FeCel_percent_max_for_interpolation": 32,
+        "approximate_position_uncertainty_nm": 2.5,
+        "excluded": "biotite/phlogopite/annite; illites remain separate blind cases",
+        "Fe_valence": "total iron convention, not independently measured for total-iron reports"
+      },
+      "archived_models": {
+        "P3": {
+          "coefficients_xAl_xFe_xMg": [
+            2189.3944352,
+            2303.4762923,
+            2279.6698034
+          ],
+          "R2": 0.9046635203,
+          "RMSE_nm": 2.0293572776,
+          "LOO_nm": 2.732476395
+        },
+        "T1": {
+          "coefficients_const_xFe_xMg_xAltet": [
+            2209.1618733,
+            93.1260384,
+            92.7168034,
+            -77.9709061
+          ],
+          "R2": 0.9302283247,
+          "RMSE_nm": 1.7360751997,
+          "LOO_nm": 2.7999102004
+        }
+      }
+    },
+    "chlorite_cross_n12": {
+      "defaults": {
+        "protocol": "chlorite2250_cr",
+        "role": "train",
+        "required_oxides": [
+          "SiO2",
+          "Al2O3",
+          "MgO"
+        ]
+      },
+      "records": [
+        {
+          "ref": "chl_GDS159",
+          "sample": "GDS159",
+          "specimen_key": "GDS159",
+          "iron_reporting": "Fe2O3_total",
+          "chemistry": {
+            "source_record": {
+              "ref": "chl_GDS159"
+            }
+          }
+        },
+        {
+          "ref": "pool_SMR13",
+          "sample": "SMR-13",
+          "specimen_key": "SMR-13",
+          "iron_reporting": "Fe2O3_total",
+          "chemistry": {
+            "source_record": {
+              "ref": "chl_SMR13_AA"
+            }
+          }
+        },
+        {
+          "ref": "pool_GDS158",
+          "sample": "GDS158",
+          "specimen_key": "GDS158",
+          "iron_reporting": "Fe2O3_total",
+          "chemistry": {
+            "source_record": {
+              "ref": "chl_GDS158_BB"
+            }
+          }
+        },
+        {
+          "ref": "pool_SCCA1",
+          "sample": "SC-CCa-1",
+          "specimen_key": "CCa-1",
+          "iron_reporting": "Fe2O3_total",
+          "chemistry": {
+            "source_record": {
+              "ref": "chl_SCCA1_B"
+            }
+          },
+          "corrected_chemistry": {
+            "library": "eco",
+            "source_record": {
+              "ref": "eco_clino2"
+            }
+          }
+        },
+        {
+          "ref": "pool_GDS157",
+          "sample": "GDS157",
+          "specimen_key": "GDS157",
+          "iron_reporting": "Fe2O3_total",
+          "chemistry": {
+            "source_record": {
+              "ref": "chl_GDS157_AA"
+            }
+          }
+        },
+        {
+          "ref": "eco_ps12c",
+          "sample": "ps-12c",
+          "specimen_key": "ps-12c",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "eco_ps12e",
+          "sample": "ps-12e",
+          "specimen_key": "ps-12e",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "eco_ps12a",
+          "sample": "ps-12a",
+          "specimen_key": "ps-12a",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "eco_ps12f",
+          "sample": "ps-12f",
+          "specimen_key": "ps-12f",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "eco_clino2",
+          "sample": "clinochl_2",
+          "specimen_key": "CCa-1",
+          "iron_reporting": "Fe2O3_total",
+          "drop_in_corrected_unique": true
+        },
+        {
+          "ref": "rel_BUR1340",
+          "sample": "BUR-1340",
+          "specimen_key": "BUR-1340",
+          "iron_reporting": "FeO_total"
+        },
+        {
+          "ref": "rel_WAR1924",
+          "sample": "WAR-1924",
+          "specimen_key": "WAR-1924",
+          "iron_reporting": "FeO_total"
+        }
+      ],
+      "scope": {
+        "status": "legacy_shared_model_and_candidate_correction",
+        "precision_domain": {
+          "Daph_percent_max": 51,
+          "Ames_percent_max": 28
+        },
+        "known_issue": "SC-CCa-1 and clinochl_2 are the same specimen; legacy USGS chemistry is column-shifted"
+      },
+      "archived_models": {
+        "archived_3EM_n12": {
+          "coefficients_Daph_Ames_intercept": [
+            0.1444266036,
+            0.1037584302,
+            2244.7232451078
+          ],
+          "R2": 0.8750152212,
+          "RMSE_nm": 1.3754546204,
+          "LOOCV_nm": 1.9691133006
+        }
+      }
+    },
+    "chlorite_chl13": {
+      "defaults": {
+        "protocol": "chlorite2250_cr",
+        "role": "train",
+        "required_oxides": [
+          "SiO2",
+          "Al2O3",
+          "MgO"
+        ]
+      },
+      "records": [
+        {
+          "ref": "chl_GDS159",
+          "sample": "GDS159",
+          "specimen_key": "GDS159",
+          "fe_mode": "fe2",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "chl_SMR13_AA",
+          "sample": "SMR-13",
+          "specimen_key": "SMR-13",
+          "fe_mode": "fe2",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "chl_SMR15_A",
+          "sample": "SMR-15",
+          "specimen_key": "SMR-15",
+          "fe_mode": "fe2",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "chl_GDS157_AA",
+          "sample": "GDS157",
+          "specimen_key": "GDS157",
+          "fe_mode": "fe2",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "chl_GDS158_BB",
+          "sample": "GDS158",
+          "specimen_key": "GDS158",
+          "fe_mode": "fe2",
+          "iron_reporting": "Fe2O3_total"
+        },
+        {
+          "ref": "chl_SCCA1_A",
+          "sample": "CCa-1",
+          "specimen_key": "CCa-1",
+          "fe_mode": "fe2",
+          "iron_reporting": "Fe2O3_total",
+          "chemistry": {
+            "library": "eco",
+            "source_record": {
+              "ref": "eco_clino2"
+            }
+          }
+        },
+        {
+          "ref": "eco_ps12a",
+          "sample": "ps-12a",
+          "specimen_key": "ps-12a",
+          "fe_mode": "fe2",
+          "iron_reporting": "any_total_iron"
+        },
+        {
+          "ref": "eco_ps12c",
+          "sample": "ps-12c",
+          "specimen_key": "ps-12c",
+          "fe_mode": "fe2",
+          "iron_reporting": "any_total_iron"
+        },
+        {
+          "ref": "eco_ps12e",
+          "sample": "ps-12e",
+          "specimen_key": "ps-12e",
+          "fe_mode": "fe2",
+          "iron_reporting": "any_total_iron"
+        },
+        {
+          "ref": "eco_ps12f",
+          "sample": "ps-12f",
+          "specimen_key": "ps-12f",
+          "fe_mode": "fe2",
+          "iron_reporting": "any_total_iron"
+        },
+        {
+          "ref": "rel_CLI101",
+          "sample": "CLI101",
+          "specimen_key": "CLI101",
+          "fe_mode": "split",
+          "iron_reporting": "split"
+        },
+        {
+          "ref": "rel_BUR1340",
+          "sample": "BUR-1340",
+          "specimen_key": "BUR-1340",
+          "fe_mode": "fe2",
+          "iron_reporting": "FeO_total"
+        },
+        {
+          "ref": "rel_WAR1924",
+          "sample": "WAR-1924",
+          "specimen_key": "WAR-1924",
+          "fe_mode": "fe2",
+          "iron_reporting": "FeO_total"
+        }
+      ],
+      "scope": {
+        "status": "later_corrected_chl13_candidate",
+        "M1_protocol": "chlorite2250_cr",
+        "M2_protocol": "chlorite2350_cr",
+        "same_preparation_same_grain_required": true,
+        "documented_application": "quantitative use only inside reviewed QC/composition/prep domain; single-band inversion still requires independent priors"
+      },
+      "archived_models": {
+        "M1_pos2250": {
+          "coefficients_xAl_xFe_xMg": [
+            2218.7470038,
+            2279.6378429,
+            2249.7037931
+          ],
+          "R2": 0.9728514024,
+          "RMSE_nm": 0.731360947,
+          "LOO_nm": 0.9962904173
+        },
+        "M2_pos2350": {
+          "coefficients_xAl_xFe_xMg": [
+            2270.2041389,
+            2404.3652235,
+            2339.94883
+          ],
+          "R2": 0.9747602047,
+          "RMSE_nm": 1.5122206234,
+          "LOO_nm": 2.3973131477
+        }
+      }
+    }
+  },
+  "canonical_table_hashes": {
+    "mica14": "616c20ce4146b5141fb5dc60f0ba6048d5325fe8688bb44caae77a71edbdb7ae",
+    "chl18": "06ca9e3ca3d86a840cea02f04025477db5b760a101472843373d11f09be2cab2",
+    "chl13_features": "da3cc70729f5a9cf4d3b8b912939e079e3e85d95fe8565ab9d0b893d16506d72"
+  }
+}

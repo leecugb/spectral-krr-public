@@ -1,0 +1,372 @@
+{
+  "schema": "spectral-model-audit/1.0",
+  "audit_version": "2026-12-21.audit-v1",
+  "input_manifest_sha256": "b4f65c09efdc5a5ae887ca081e59d347411851c2de92a61aaa8b820c0e738852",
+  "models": {
+    "shared_3EM_n12": {
+      "model_id": "white_cross_3EM_n12",
+      "n": 12,
+      "rank": 3,
+      "state": "identified",
+      "coefficients": [
+        0.6926150376288802,
+        0.6527525490335785,
+        2193.0056272464176
+      ],
+      "R2": 0.879949773808153,
+      "RMSE_nm": 2.2812568306256567,
+      "LOO_nm": 3.281030065886094,
+      "condition_number": 37.884352651075815,
+      "bootstrap_accepted": 4999,
+      "bootstrap_rejected_rank": 1,
+      "leave_specimen_out_state": "identified",
+      "leave_specimen_out_RMSE_nm": 3.281030065886094,
+      "leave_library_out_state": "not_identifiable",
+      "leave_library_out_RMSE_nm": null,
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false
+    },
+    "univariate_FeCel_n12": {
+      "model_id": "white_cross_FeCel_n12",
+      "n": 12,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.7299694580285182,
+        2192.7666558582364
+      ],
+      "R2": 0.8621043745600104,
+      "RMSE_nm": 2.44493847737882,
+      "LOO_nm": 3.188794415015842,
+      "condition_number": 37.349317718150914,
+      "bootstrap_accepted": 5000,
+      "bootstrap_rejected_rank": 0,
+      "leave_specimen_out_state": "identified",
+      "leave_specimen_out_RMSE_nm": 3.188794415015842,
+      "leave_library_out_state": "identified",
+      "leave_library_out_RMSE_nm": 3.9540570299882987,
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false
+    },
+    "P3": {
+      "model_id": "white_structure_P3",
+      "n": 12,
+      "rank": 3,
+      "state": "identified",
+      "coefficients": [
+        2189.387645833699,
+        2303.7649105869586,
+        2279.1584151882776
+      ],
+      "R2": 0.9040021680774128,
+      "RMSE_nm": 2.0399682269724932,
+      "LOO_nm": 2.747629735334253,
+      "condition_number": 56.51573747558691,
+      "bootstrap_accepted": 5000,
+      "bootstrap_rejected_rank": 0,
+      "leave_specimen_out_state": "identified",
+      "leave_specimen_out_RMSE_nm": 2.747629735334253,
+      "leave_library_out_state": "not_identifiable",
+      "leave_library_out_RMSE_nm": null,
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false
+    },
+    "F4ni": {
+      "model_id": "white_structure_F4ni",
+      "n": 12,
+      "rank": 4,
+      "state": "identified",
+      "coefficients": [
+        2209.095020668187,
+        2302.5744668764805,
+        2301.323996081258,
+        -77.73382672201876
+      ],
+      "R2": 0.9293266680715311,
+      "RMSE_nm": 1.7503321673429928,
+      "LOO_nm": 2.8237163110815966,
+      "condition_number": 75.29379272962875,
+      "bootstrap_accepted": 5000,
+      "bootstrap_rejected_rank": 0,
+      "leave_specimen_out_state": "identified",
+      "leave_specimen_out_RMSE_nm": 2.8237163110815966,
+      "leave_library_out_state": "not_identifiable",
+      "leave_library_out_RMSE_nm": null,
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false
+    },
+    "T1": {
+      "model_id": "white_structure_T1",
+      "n": 12,
+      "rank": 4,
+      "state": "identified",
+      "coefficients": [
+        2209.095020668186,
+        93.47944620829344,
+        92.22897541307738,
+        -77.73382672201161
+      ],
+      "R2": 0.9293266680715299,
+      "RMSE_nm": 1.7503321673430083,
+      "LOO_nm": 2.8237163110812613,
+      "condition_number": 82.18203868023089,
+      "bootstrap_accepted": 5000,
+      "bootstrap_rejected_rank": 0,
+      "leave_specimen_out_state": "identified",
+      "leave_specimen_out_RMSE_nm": 2.8237163110812618,
+      "leave_library_out_state": "not_identifiable",
+      "leave_library_out_RMSE_nm": null,
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false
+    },
+    "FULL_rank_deficient_control": {
+      "model_id": "white_structure_FULL_rank_deficient_control",
+      "n": 12,
+      "rank": 4,
+      "state": "not_identifiable",
+      "coefficients": null,
+      "R2": null,
+      "RMSE_nm": null,
+      "LOO_nm": null,
+      "condition_number": null,
+      "bootstrap_accepted": 0,
+      "bootstrap_rejected_rank": 0,
+      "leave_specimen_out_state": "not_identifiable",
+      "leave_specimen_out_RMSE_nm": null,
+      "leave_library_out_state": "not_identifiable",
+      "leave_library_out_RMSE_nm": null,
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false
+    },
+    "archived_3EM_n12": {
+      "model_id": "chlorite_cross_archived_n12",
+      "n": 12,
+      "rank": 3,
+      "state": "identified",
+      "coefficients": [
+        0.14442660362729723,
+        0.10375843018858401,
+        2244.723245107843
+      ],
+      "R2": 0.875015221231978,
+      "RMSE_nm": 1.3754546203933475,
+      "LOO_nm": 1.9691133005889805,
+      "condition_number": 65.71731369907462,
+      "bootstrap_accepted": 10000,
+      "bootstrap_rejected_rank": 0,
+      "leave_specimen_out_state": "identified",
+      "leave_specimen_out_RMSE_nm": 1.827509932544432,
+      "leave_library_out_state": "identified",
+      "leave_library_out_RMSE_nm": 2.2067469335451286,
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false
+    },
+    "corrected_unique_n11_candidate": {
+      "model_id": "chlorite_cross_corrected_unique_n11_candidate",
+      "n": 11,
+      "rank": 3,
+      "state": "identified",
+      "coefficients": [
+        0.19867790902945368,
+        0.021355087281974206,
+        2244.704623512782
+      ],
+      "R2": 0.9531919197959925,
+      "RMSE_nm": 0.8742619152033986,
+      "LOO_nm": 1.2419881284324616,
+      "condition_number": 62.7464479083494,
+      "bootstrap_accepted": 10000,
+      "bootstrap_rejected_rank": 0,
+      "leave_specimen_out_state": "identified",
+      "leave_specimen_out_RMSE_nm": 1.2419881284324616,
+      "leave_library_out_state": "identified",
+      "leave_library_out_RMSE_nm": 1.3519568346169355,
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false
+    },
+    "M1_pos2250": {
+      "model_id": "chl13_M1_pos2250",
+      "n": 13,
+      "rank": 3,
+      "state": "identified",
+      "coefficients": [
+        2220.2793170801456,
+        2279.0968205086224,
+        2249.3687259157005
+      ],
+      "R2": 0.9745177864970987,
+      "RMSE_nm": 0.708499723903608,
+      "LOO_nm": 0.9322681460123606,
+      "condition_number": 24.187700778166388,
+      "bootstrap_accepted": 5000,
+      "bootstrap_rejected_rank": 0,
+      "leave_specimen_out_state": "identified",
+      "leave_specimen_out_RMSE_nm": 0.9322681460123607,
+      "leave_library_out_state": "identified",
+      "leave_library_out_RMSE_nm": 0.930683808486935,
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false
+    },
+    "M2_pos2350": {
+      "model_id": "chl13_M2_pos2350",
+      "n": 13,
+      "rank": 3,
+      "state": "identified",
+      "coefficients": [
+        2271.7921903676483,
+        2403.8066111131093,
+        2339.5998150309015
+      ],
+      "R2": 0.977521789239535,
+      "RMSE_nm": 1.4271466733331446,
+      "LOO_nm": 2.277773921265802,
+      "condition_number": 24.187700778166388,
+      "bootstrap_accepted": 5000,
+      "bootstrap_rejected_rank": 0,
+      "leave_specimen_out_state": "identified",
+      "leave_specimen_out_RMSE_nm": 2.2777739212658017,
+      "leave_library_out_state": "identified",
+      "leave_library_out_RMSE_nm": 2.8167296820511796,
+      "scientific_status": "candidate_not_promoted",
+      "writeback_eligible": false
+    }
+  },
+  "archive_comparisons": {
+    "shared_3EM_n12": {
+      "archived_coefficients": [
+        0.6926150376,
+        0.652752549,
+        2193.0056272464
+      ],
+      "rebuilt_coefficients": [
+        0.6926150376288802,
+        0.6527525490335785,
+        2193.0056272464176
+      ],
+      "max_abs_coefficient_difference": 3.3578473335182935e-11,
+      "archived_LOO_nm": 3.2810300659,
+      "rebuilt_LOO_nm": 3.281030065886094,
+      "archived_R2": 0.8799497738,
+      "rebuilt_R2": 0.879949773808153
+    },
+    "univariate_FeCel_n12": {
+      "archived_coefficients": [
+        0.729969458,
+        2192.7666558582
+      ],
+      "rebuilt_coefficients": [
+        0.7299694580285182,
+        2192.7666558582364
+      ],
+      "max_abs_coefficient_difference": 3.637978807091713e-11,
+      "archived_LOO_nm": null,
+      "rebuilt_LOO_nm": 3.188794415015842,
+      "archived_R2": 0.8621043746,
+      "rebuilt_R2": 0.8621043745600104
+    },
+    "P3": {
+      "archived_coefficients": [
+        2189.3944352,
+        2303.4762923,
+        2279.6698034
+      ],
+      "rebuilt_coefficients": [
+        2189.387645833699,
+        2303.7649105869586,
+        2279.1584151882776
+      ],
+      "max_abs_coefficient_difference": 0.511388211722533,
+      "archived_LOO_nm": 2.732476395,
+      "rebuilt_LOO_nm": 2.747629735334253,
+      "archived_R2": 0.9046635203,
+      "rebuilt_R2": 0.9040021680774128
+    },
+    "T1": {
+      "archived_coefficients": [
+        2209.1618733,
+        93.1260384,
+        92.7168034,
+        -77.9709061
+      ],
+      "rebuilt_coefficients": [
+        2209.095020668186,
+        93.47944620829344,
+        92.22897541307738,
+        -77.73382672201161
+      ],
+      "max_abs_coefficient_difference": 0.48782798692262475,
+      "archived_LOO_nm": 2.7999102004,
+      "rebuilt_LOO_nm": 2.8237163110812613,
+      "archived_R2": 0.9302283247,
+      "rebuilt_R2": 0.9293266680715299
+    },
+    "archived_3EM_n12": {
+      "archived_coefficients": [
+        0.1444266036,
+        0.1037584302,
+        2244.7232451078
+      ],
+      "rebuilt_coefficients": [
+        0.14442660362729723,
+        0.10375843018858401,
+        2244.723245107843
+      ],
+      "max_abs_coefficient_difference": 4.320099833421409e-11,
+      "archived_LOO_nm": 1.9691133006,
+      "rebuilt_LOO_nm": 1.9691133005889805,
+      "archived_R2": 0.8750152212,
+      "rebuilt_R2": 0.875015221231978
+    },
+    "M1_pos2250": {
+      "archived_coefficients": [
+        2218.7470038,
+        2279.6378429,
+        2249.7037931
+      ],
+      "rebuilt_coefficients": [
+        2220.2793170801456,
+        2279.0968205086224,
+        2249.3687259157005
+      ],
+      "max_abs_coefficient_difference": 1.5323132801454449,
+      "archived_LOO_nm": 0.9962904173,
+      "rebuilt_LOO_nm": 0.9322681460123606,
+      "archived_R2": 0.9728514024,
+      "rebuilt_R2": 0.9745177864970987
+    },
+    "M2_pos2350": {
+      "archived_coefficients": [
+        2270.2041389,
+        2404.3652235,
+        2339.94883
+      ],
+      "rebuilt_coefficients": [
+        2271.7921903676483,
+        2403.8066111131093,
+        2339.5998150309015
+      ],
+      "max_abs_coefficient_difference": 1.5880514676482562,
+      "archived_LOO_nm": 2.3973131477,
+      "rebuilt_LOO_nm": 2.277773921265802,
+      "archived_R2": 0.9747602047,
+      "rebuilt_R2": 0.977521789239535
+    }
+  },
+  "canonical_checks": {
+    "white_structure_max_position_difference_nm": 0.26061614940772415,
+    "white_structure_max_formula_difference": 4.94215949807808e-05,
+    "chl13_max_position_difference_nm": 0.0047741019884597335,
+    "chl13_max_composition_difference": 4.917124285686025e-05
+  },
+  "protected_library_sha256": {
+    "sample_parse_library.json": "0d4e8cfa711390b6a2ccaa63136f4ef4eb2c9d1dead2f64435f83ff7d402c270",
+    "expert_adjudications.json": "94badba0cbdff4f999b74f6343242a5ae0683a12817bcdb9cf478072d5533eb4"
+  },
+  "external_cache_states_unchanged": true,
+  "scientific_status": "candidate_not_promoted",
+  "independent_external_validation": false,
+  "expert_promotion_completed": false,
+  "writeback_eligible": false,
+  "main_library_modified": false,
+  "boundary": "真实三库重算与验证轨迹是候选证据；原始、修正和后续模型不自动替换，也不构成独立外部泛化证明。"
+}

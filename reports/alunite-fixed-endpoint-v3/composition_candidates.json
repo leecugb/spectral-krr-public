@@ -1,0 +1,794 @@
+[
+  {
+    "model_id": "fixed_endpoint_Na_label_vs_OH_1.47_raw_center_nm",
+    "band_key": "OH_1.47",
+    "parameter": "raw_center_nm",
+    "response": "Na_label_fraction",
+    "n": 4,
+    "entries": [
+      "RES-2",
+      "RES10",
+      "RES12",
+      "RES-3"
+    ],
+    "fit": {
+      "n_samples": 4,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.05238732187089606,
+        -77.41403935882573
+      ],
+      "predictions": [
+        -0.00613864579027279,
+        0.5585055107569161,
+        0.8353255110146591,
+        0.9523076240186157
+      ],
+      "residuals": [
+        0.00613864579027279,
+        0.0014944892430839296,
+        -0.0553255110146591,
+        0.047692375981384316
+      ],
+      "rmse": 0.03665853026929413,
+      "r2": 0.9902813390598101,
+      "condition_number": 313842.0631445503
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.06991128716932446,
+      "complete_folds": 4,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.05480629824931782
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.0019960631681477103
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": -0.08704533385542956
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.09468763146641379
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4936,
+      "rejected_rank": 64,
+      "lower": [
+        0.04163431399778007,
+        -146.37805544378054
+      ],
+      "upper": [
+        0.09852113725462143,
+        -61.407920870368244
+      ],
+      "median": [
+        0.05344694502715773,
+        -78.98214515057045
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "label_not_independent_chemical_measurement": true,
+    "independent_external_validation": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false
+  },
+  {
+    "model_id": "fixed_endpoint_Na_label_vs_OH_1.47_CR_center_nm",
+    "band_key": "OH_1.47",
+    "parameter": "CR_center_nm",
+    "response": "Na_label_fraction",
+    "n": 4,
+    "entries": [
+      "RES-2",
+      "RES10",
+      "RES12",
+      "RES-3"
+    ],
+    "fit": {
+      "n_samples": 4,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.05245205852161168,
+        -77.51087382010066
+      ],
+      "predictions": [
+        -0.006433080071971631,
+        0.5593396832204434,
+        0.834092738293549,
+        0.953000658558139
+      ],
+      "residuals": [
+        0.006433080071971631,
+        0.0006603167795566911,
+        -0.05409273829354899,
+        0.04699934144186102
+      ],
+      "rmse": 0.035974932138660036,
+      "r2": 0.9906404213170769,
+      "condition_number": 314176.52671704534
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.06941942104408437,
+      "complete_folds": 4,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.0576430558030836
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.0008818353350341646
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": -0.08495005217066987
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.09346771203313153
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4936,
+      "rejected_rank": 64,
+      "lower": [
+        0.041999361469098336,
+        -144.171594515268
+      ],
+      "upper": [
+        0.09704528385558604,
+        -61.9523056999692
+      ],
+      "median": [
+        0.053490781584123175,
+        -79.04779285380894
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "label_not_independent_chemical_measurement": true,
+    "independent_external_validation": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false
+  },
+  {
+    "model_id": "fixed_endpoint_Na_label_vs_OH_1.47_CR_depth",
+    "band_key": "OH_1.47",
+    "parameter": "CR_depth",
+    "response": "Na_label_fraction",
+    "n": 4,
+    "entries": [
+      "RES-2",
+      "RES10",
+      "RES12",
+      "RES-3"
+    ],
+    "fit": {
+      "n_samples": 4,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        -2.5045376361278784,
+        1.0729408293802403
+      ],
+      "predictions": [
+        0.4312782140399115,
+        0.716214981799403,
+        0.7122218325968197,
+        0.4802849715638653
+      ],
+      "residuals": [
+        -0.4312782140399115,
+        -0.15621498179940296,
+        0.06777816740318032,
+        0.5197150284361347
+      ],
+      "rmse": 0.34824618059748674,
+      "r2": 0.12294050044666516,
+      "condition_number": 19.940163131795575
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.7148154906531614,
+      "complete_folds": 4,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": -1.0715357317033465
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.3144440601424735
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.13238599290165243
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.8827540995761012
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4936,
+      "rejected_rank": 64,
+      "lower": [
+        -51.10596502744959,
+        -19.09358229464927
+      ],
+      "upper": [
+        137.98589834601546,
+        13.093349728895959
+      ],
+      "median": [
+        -2.5045376361278797,
+        1.0729408293802403
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "label_not_independent_chemical_measurement": true,
+    "independent_external_validation": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false
+  },
+  {
+    "model_id": "fixed_endpoint_Na_label_vs_alunite_1.77_raw_center_nm",
+    "band_key": "alunite_1.77",
+    "parameter": "raw_center_nm",
+    "response": "Na_label_fraction",
+    "n": 4,
+    "entries": [
+      "RES-2",
+      "RES10",
+      "RES12",
+      "RES-3"
+    ],
+    "fit": {
+      "n_samples": 4,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.15484300579298757,
+        -273.0675676839322
+      ],
+      "predictions": [
+        0.5918389778412916,
+        0.48161677049171203,
+        0.4816167704916552,
+        0.7849274811754299
+      ],
+      "residuals": [
+        -0.5918389778412916,
+        0.07838322950828802,
+        0.29838322950834484,
+        0.21507251882457012
+      ],
+      "rmse": 0.3506087728386686,
+      "r2": 0.11099973537199692,
+      "condition_number": 3903686.0666573895
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 1.1870094188142666,
+      "complete_folds": 4,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": -0.7899210154609477
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.13610333400504038
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.5181076692303168
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 2.1737135405351182
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4690,
+      "rejected_rank": 310,
+      "lower": [
+        -1.0957641606234207,
+        -1417.274472256956
+      ],
+      "upper": [
+        0.8019276296581701,
+        1936.581949580197
+      ],
+      "median": [
+        0.15484300579310617,
+        -273.0675676841418
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "label_not_independent_chemical_measurement": true,
+    "independent_external_validation": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false
+  },
+  {
+    "model_id": "fixed_endpoint_Na_label_vs_alunite_1.77_CR_center_nm",
+    "band_key": "alunite_1.77",
+    "parameter": "CR_center_nm",
+    "response": "Na_label_fraction",
+    "n": 4,
+    "entries": [
+      "RES-2",
+      "RES10",
+      "RES12",
+      "RES-3"
+    ],
+    "fit": {
+      "n_samples": 4,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.2991410060720495,
+        -528.1433098291288
+      ],
+      "predictions": [
+        0.5375747528596548,
+        0.37669836236329957,
+        0.5188289785537563,
+        0.9068979062236622
+      ],
+      "residuals": [
+        -0.5375747528596548,
+        0.1833016376367005,
+        0.2611710214462437,
+        0.09310209377633782
+      ],
+      "rmse": 0.3160159836073278,
+      "r2": 0.2777718177884152,
+      "condition_number": 4768408.50409666
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.7644308357185073,
+      "complete_folds": 4,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": -0.7310357035906918
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.39202093398836046
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.3619833640571233
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 1.2321900997515058
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4936,
+      "rejected_rank": 64,
+      "lower": [
+        -12.447071053382647,
+        -1431.4858945788073
+      ],
+      "upper": [
+        0.8099708977010384,
+        21998.082514211546
+      ],
+      "median": [
+        0.24825001114369177,
+        -438.04619326659815
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "label_not_independent_chemical_measurement": true,
+    "independent_external_validation": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false
+  },
+  {
+    "model_id": "fixed_endpoint_Na_label_vs_alunite_1.77_CR_depth",
+    "band_key": "alunite_1.77",
+    "parameter": "CR_depth",
+    "response": "Na_label_fraction",
+    "n": 4,
+    "entries": [
+      "RES-2",
+      "RES10",
+      "RES12",
+      "RES-3"
+    ],
+    "fit": {
+      "n_samples": 4,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        17.81149984710057,
+        -1.2187796641947444
+      ],
+      "predictions": [
+        0.2882839321893196,
+        0.5413551899075966,
+        0.43877842123411237,
+        1.0715824566689693
+      ],
+      "residuals": [
+        -0.2882839321893196,
+        0.018644810092403485,
+        0.34122157876588766,
+        -0.07158245666896934
+      ],
+      "rmse": 0.22639096074057802,
+      "r2": 0.6293410442593241,
+      "condition_number": 60.998357857494106
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.6390694289897934,
+      "complete_folds": 4,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": -0.5799610800450322
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": 0.025042469018299318
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.49554622479751664
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": -1.0252272429782376
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4936,
+      "rejected_rank": 64,
+      "lower": [
+        -38.20094956232572,
+        -7.81098107074005
+      ],
+      "upper": [
+        92.31547260580027,
+        4.335023067212416
+      ],
+      "median": [
+        17.811499847100574,
+        -1.2187796641947444
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "label_not_independent_chemical_measurement": true,
+    "independent_external_validation": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false
+  },
+  {
+    "model_id": "fixed_endpoint_Na_label_vs_alunite_2.32_raw_center_nm",
+    "band_key": "alunite_2.32",
+    "parameter": "raw_center_nm",
+    "response": "Na_label_fraction",
+    "n": 4,
+    "entries": [
+      "RES-2",
+      "RES10",
+      "RES12",
+      "RES-3"
+    ],
+    "fit": {
+      "n_samples": 4,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.21423488125888746,
+        -497.1257963408801
+      ],
+      "predictions": [
+        -0.02439845203502955,
+        0.6403483567291346,
+        0.7736035231409915,
+        0.9504465721639122
+      ],
+      "residuals": [
+        0.02439845203502955,
+        -0.08034835672913454,
+        0.006396476859008571,
+        0.04955342783608785
+      ],
+      "rmse": 0.04885591063856065,
+      "r2": 0.9827380220262302,
+      "condition_number": 3136704.056145607
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.19677617835007802,
+      "complete_folds": 4,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.3653617416026691
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.10794228712296894
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.009343954991918535
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.09826193766195956
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4936,
+      "rejected_rank": 64,
+      "lower": [
+        0.1804770356521416,
+        -821.2359181792364
+      ],
+      "upper": [
+        0.3536949083934206,
+        -418.7711458672314
+      ],
+      "median": [
+        0.21610253744622648,
+        -501.43710250263535
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "label_not_independent_chemical_measurement": true,
+    "independent_external_validation": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false
+  },
+  {
+    "model_id": "fixed_endpoint_Na_label_vs_alunite_2.32_CR_center_nm",
+    "band_key": "alunite_2.32",
+    "parameter": "CR_center_nm",
+    "response": "Na_label_fraction",
+    "n": 4,
+    "entries": [
+      "RES-2",
+      "RES10",
+      "RES12",
+      "RES-3"
+    ],
+    "fit": {
+      "n_samples": 4,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        0.23498825492445274,
+        -545.2404810779198
+      ],
+      "predictions": [
+        -0.02610724235773887,
+        0.6458501472253602,
+        0.7795486759608821,
+        0.9407084191717558
+      ],
+      "residuals": [
+        0.02610724235773887,
+        -0.08585014722536011,
+        0.0004513240391179618,
+        0.05929158082824415
+      ],
+      "rmse": 0.05377622879266037,
+      "r2": 0.9790860040993632,
+      "condition_number": 3445715.99900924
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.23102503761529955,
+      "complete_folds": 4,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": 0.4323881096711375
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.11552002397803784
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.0006636071466619153
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.11482803804511832
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4936,
+      "rejected_rank": 64,
+      "lower": [
+        0.19583596340728757,
+        -897.6921648171581
+      ],
+      "upper": [
+        0.38667154060950243,
+        -454.37412264674674
+      ],
+      "median": [
+        0.23736560288776676,
+        -550.7328430648902
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "label_not_independent_chemical_measurement": true,
+    "independent_external_validation": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false
+  },
+  {
+    "model_id": "fixed_endpoint_Na_label_vs_alunite_2.32_CR_depth",
+    "band_key": "alunite_2.32",
+    "parameter": "CR_depth",
+    "response": "Na_label_fraction",
+    "n": 4,
+    "entries": [
+      "RES-2",
+      "RES10",
+      "RES12",
+      "RES-3"
+    ],
+    "fit": {
+      "n_samples": 4,
+      "n_parameters": 2,
+      "rank": 2,
+      "state": "identified",
+      "coefficients": [
+        35.81210154485389,
+        -5.252874578131047
+      ],
+      "predictions": [
+        0.2883292166789806,
+        0.6657365013103878,
+        0.3873696466748582,
+        0.9985646353357698
+      ],
+      "residuals": [
+        -0.2883292166789806,
+        -0.1057365013103877,
+        0.39263035332514185,
+        0.001435364664230221
+      ],
+      "rmse": 0.249236132775738,
+      "r2": 0.5507600804121836,
+      "condition_number": 133.2194006776632
+    },
+    "loo": {
+      "state": "identified",
+      "rmse": 0.45025182412444203,
+      "complete_folds": 4,
+      "folds": [
+        {
+          "left_out": 0,
+          "state": "identified",
+          "residual": -0.6253397351863363
+        },
+        {
+          "left_out": 1,
+          "state": "identified",
+          "residual": -0.14512244720180556
+        },
+        {
+          "left_out": 2,
+          "state": "identified",
+          "residual": 0.6314574818648386
+        },
+        {
+          "left_out": 3,
+          "state": "identified",
+          "residual": 0.007613147950018551
+        }
+      ]
+    },
+    "bootstrap": {
+      "state": "identified",
+      "accepted": 4936,
+      "rejected_rank": 64,
+      "lower": [
+        -28.3031625664755,
+        -43.64014736337163
+      ],
+      "upper": [
+        282.0407706847448,
+        5.237620254688615
+      ],
+      "median": [
+        35.829377558946895,
+        -5.252874578131055
+      ],
+      "seed": 20261221,
+      "requested_replicates": 5000
+    },
+    "label_not_independent_chemical_measurement": true,
+    "independent_external_validation": false,
+    "scientific_status": "candidate_not_promoted",
+    "writeback_eligible": false
+  }
+]

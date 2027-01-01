@@ -1,0 +1,524 @@
+[
+  {
+    "endmember": "Na",
+    "band_key": "OH_1.47",
+    "parameter": "raw_center_nm",
+    "entries": [
+      "GDS95",
+      "RES-4",
+      "RES-3"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      300.0,
+      450.0
+    ],
+    "values": [
+      1493.8507251323836,
+      1496.05448024735,
+      1495.9029052099916
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "nonmonotonic",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "Na",
+    "band_key": "OH_1.47",
+    "parameter": "CR_center_nm",
+    "entries": [
+      "GDS95",
+      "RES-4",
+      "RES-3"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      300.0,
+      450.0
+    ],
+    "values": [
+      1493.860965329397,
+      1496.061970276978,
+      1495.916017220364
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "nonmonotonic",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "Na",
+    "band_key": "OH_1.47",
+    "parameter": "CR_depth",
+    "entries": [
+      "GDS95",
+      "RES-4",
+      "RES-3"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      300.0,
+      450.0
+    ],
+    "values": [
+      0.05545677179101505,
+      0.16158635693014523,
+      0.23663284163405351
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "increasing",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "Na",
+    "band_key": "alunite_1.77",
+    "parameter": "raw_center_nm",
+    "entries": [
+      "GDS95",
+      "RES-4",
+      "RES-3"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      300.0,
+      450.0
+    ],
+    "values": [
+      1766.3553851831339,
+      1766.4104464023567,
+      1768.5816273240398
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "increasing",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "Na",
+    "band_key": "alunite_1.77",
+    "parameter": "CR_center_nm",
+    "entries": [
+      "GDS95",
+      "RES-4",
+      "RES-3"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      300.0,
+      450.0
+    ],
+    "values": [
+      1761.9761428914662,
+      1766.396649013959,
+      1768.5646467603585
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "increasing",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "Na",
+    "band_key": "alunite_1.77",
+    "parameter": "CR_depth",
+    "entries": [
+      "GDS95",
+      "RES-4",
+      "RES-3"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      300.0,
+      450.0
+    ],
+    "values": [
+      0.07713234604783958,
+      0.08562491658608651,
+      0.12858895323385966
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "increasing",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "Na",
+    "band_key": "alunite_2.32",
+    "parameter": "raw_center_nm",
+    "entries": [
+      "GDS95",
+      "RES-4",
+      "RES-3"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      300.0,
+      450.0
+    ],
+    "values": [
+      null,
+      2325.25455,
+      2324.907316615517
+    ],
+    "qualified_flags": [
+      false,
+      true,
+      true
+    ],
+    "qualified_count": 2,
+    "observed_direction": "unresolved_missing_parameter",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "Na",
+    "band_key": "alunite_2.32",
+    "parameter": "CR_center_nm",
+    "entries": [
+      "GDS95",
+      "RES-4",
+      "RES-3"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      300.0,
+      450.0
+    ],
+    "values": [
+      2328.4153436952615,
+      2324.0717774538475,
+      2324.2914403219233
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "nonmonotonic",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "Na",
+    "band_key": "alunite_2.32",
+    "parameter": "CR_depth",
+    "entries": [
+      "GDS95",
+      "RES-4",
+      "RES-3"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      300.0,
+      450.0
+    ],
+    "values": [
+      0.047863881612568715,
+      0.12860177433652586,
+      0.17456219947430407
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "increasing",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "K",
+    "band_key": "OH_1.47",
+    "parameter": "raw_center_nm",
+    "entries": [
+      "GDS97",
+      "GDS96",
+      "RES-2"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      250.0,
+      450.0
+    ],
+    "values": [
+      1479.1921458797237,
+      1477.3373692037312,
+      1477.607519311646
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "nonmonotonic",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "K",
+    "band_key": "OH_1.47",
+    "parameter": "CR_center_nm",
+    "entries": [
+      "GDS97",
+      "GDS96",
+      "RES-2"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      250.0,
+      450.0
+    ],
+    "values": [
+      1479.224460917508,
+      1477.3645118691195,
+      1477.624385477545
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "nonmonotonic",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "K",
+    "band_key": "OH_1.47",
+    "parameter": "CR_depth",
+    "entries": [
+      "GDS97",
+      "GDS96",
+      "RES-2"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      250.0,
+      450.0
+    ],
+    "values": [
+      0.05905016355616455,
+      0.22496599749541946,
+      0.25620002913286877
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "increasing",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "K",
+    "band_key": "alunite_1.77",
+    "parameter": "raw_center_nm",
+    "entries": [
+      "GDS97",
+      "GDS96",
+      "RES-2"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      250.0,
+      450.0
+    ],
+    "values": [
+      1765.1566618405575,
+      1766.522526245344,
+      1767.3346320054893
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "increasing",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "K",
+    "band_key": "alunite_1.77",
+    "parameter": "CR_center_nm",
+    "entries": [
+      "GDS97",
+      "GDS96",
+      "RES-2"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      250.0,
+      450.0
+    ],
+    "values": [
+      1765.1380400746937,
+      1766.4659404721026,
+      1767.3300345010314
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "increasing",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "K",
+    "band_key": "alunite_1.77",
+    "parameter": "CR_depth",
+    "entries": [
+      "GDS97",
+      "GDS96",
+      "RES-2"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      250.0,
+      450.0
+    ],
+    "values": [
+      0.054807377864727,
+      0.08860937283040249,
+      0.08461182995936134
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "nonmonotonic",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "K",
+    "band_key": "alunite_2.32",
+    "parameter": "raw_center_nm",
+    "entries": [
+      "GDS97",
+      "GDS96",
+      "RES-2"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      250.0,
+      450.0
+    ],
+    "values": [
+      null,
+      2320.593431774961,
+      2320.3569603968167
+    ],
+    "qualified_flags": [
+      false,
+      true,
+      true
+    ],
+    "qualified_count": 2,
+    "observed_direction": "unresolved_missing_parameter",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "K",
+    "band_key": "alunite_2.32",
+    "parameter": "CR_center_nm",
+    "entries": [
+      "GDS97",
+      "GDS96",
+      "RES-2"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      250.0,
+      450.0
+    ],
+    "values": [
+      2320.973763873599,
+      2320.4103997234815,
+      2320.1771254943997
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "decreasing",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  },
+  {
+    "endmember": "K",
+    "band_key": "alunite_2.32",
+    "parameter": "CR_depth",
+    "entries": [
+      "GDS97",
+      "GDS96",
+      "RES-2"
+    ],
+    "temperature_labels_C": [
+      150.0,
+      250.0,
+      450.0
+    ],
+    "values": [
+      0.0421170929407757,
+      0.13847428783626714,
+      0.15472992524244322
+    ],
+    "qualified_flags": [
+      true,
+      true,
+      true
+    ],
+    "qualified_count": 3,
+    "observed_direction": "increasing",
+    "absolute_temperature_prediction": false,
+    "independent_temperature_validation": false
+  }
+]

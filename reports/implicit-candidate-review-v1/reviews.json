@@ -1,0 +1,1457 @@
+[
+ {
+  "candidate_id": "IRC_bb87999c389f7416",
+  "source_text": "The spectrum has absorptions characteristic of chlorite and muscovite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_291b3c6f3542a0da",
+  "source_text": "Band at 2.1957 microns is from Al-rich muscovite while those at 2.2609 and 2.3447 microns are due to chlorite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_fd775bb9c157b4e4",
+  "source_text": "Spectrum has absorptions characteristic of all mixture phases to varying degrees.",
+  "effective_disposition_after_correction": "likely_false_positive"
+ },
+ {
+  "candidate_id": "IRC_58631f21dd338aae",
+  "source_text": "Spectrum has absorptions characteristic of all mixture phases to varying degrees.",
+  "effective_disposition_after_correction": "likely_false_positive"
+ },
+ {
+  "candidate_id": "IRC_f942a64fbe278dff",
+  "source_text": "The spectrum has absorptions characteristic of a number of minerals.",
+  "effective_disposition_after_correction": "likely_false_positive"
+ },
+ {
+  "candidate_id": "IRC_3f84fcde877cbcf3",
+  "source_text": "A weak absorption at 2.257 microns may indicate the presence of jarosite, perhaps under the goethite coating.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_ba695e4e24aa1224",
+  "source_text": "The spectrum has absorptions characteristic of muscovite with the 1st OH overtone at 1.4108 microns and Al-OH combination band at 2.2040 microns, plus iron-oxide absorption bands at 0.5 and 0.8 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_593d1681355250bf",
+  "source_text": "Spectral absorptions are weak with the strongest 1.917 microns due to adsorbed or structural water in hydrated phases.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_45e7f1ef09858631",
+  "source_text": "The 6% band at 2.2094 microns is mostly due to montmorillonite with contributions from muscovite.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_857e0b47c46836f4",
+  "source_text": "A weak calcite band may be indicated by a 1.5% absorption at 2.347 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_96928f0f936463ea",
+  "source_text": "Spectrum has absorptions characteristic of muscovite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_5de2f91fb961a47d",
+  "source_text": "The spectrum has absorptions characteristic of muscovite with the 1st OH overtone at 1.4120 microns and Al-OH combination band at 2.2070 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_b9839d1397bd7595",
+  "source_text": "Bands in the electronic region (0.35- 1.35 microns) indicate that the sample is probably coated with goethite.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_09a25fde912e8e43",
+  "source_text": "Bands at 2.2596 and 2.3461 microns are due to chlorite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_0deecb406203b3fe",
+  "source_text": "Spectrum has absorptions characteristic of both pyrophyllite and muscovite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_70895e64bc4d62b4",
+  "source_text": "The electronic region (.35-1.35 microns) is dominated by the spectral features of jarosite while the 1.4 and 2 micron regions have bands attributable to all jarosite, gypsum, and illite.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_8a285bb22f4ebab0",
+  "source_text": "The spectrum has band characteristic of Al-rich illite or muscovite.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_992d38c4bc47990f",
+  "source_text": "Strong iron (Fe+2) absorption features at 0.7 and 1.0, minor OH absorption at 1.4, strong water absorption at 1.9, and strong chlorite features at 2.3 microns, suggest a Mg - rich chlorite with broad Fe+2 absorptions.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_00a43b8c3dbbe01c",
+  "source_text": "Spectrum is that of goethite and chlorite with possibly a trace of muscovite as indicated by the weak absorption at 2.2045 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_a090a7ad07028cd7",
+  "source_text": "Spectra have absorptions characteristic of chlorite Because these are intimate mixtures the dark component dominates spectrally.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_66a5b3e44ca8f806",
+  "source_text": "Chlorite spectral features dominate the entire spectra with the presence of calcite indicated only by a slightly deeper 2.3418 micron band relative to the 2.2532 micron band in the calcite rich mixtures.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_11c561fc2732c9cc",
+  "source_text": "Spectra have absorptions characteristic of chlorite Because these are intimate mixtures the dark component dominates spectrally.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_9f1dca3f4ff8556a",
+  "source_text": "Chlorite spectral features dominate the entire spectra with the presence of epidote indicated only by a slightly deeper 2.3407 micron band in the epidote rich mixture and a weak epidote absorption at 1.54 microns.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_209d98560c9d118f",
+  "source_text": "Spectra have absorptions characteristic of chlorite, epidote, and calcite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_e90d1300245991e0",
+  "source_text": "The presence of a strong H 2 O combination band near 2 microns suggest the presence of a water-bearing phase.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_e53d245466ac9aa5",
+  "source_text": "The narrowness of the 2.18 micron absorption suggests that this sample has considerably more beidellite if montmorillonite is even present.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_42771a4f847370e1",
+  "source_text": "The band at 1.9056 microns is due to H2O.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_f85ccaaf03708423",
+  "source_text": "Bands at 2.0158 and 2.1114 microns are due to Buddingtonite, while the band at 2.2063 microns is due to montmorillonite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_d5db6df3938846ea",
+  "source_text": "Spectrum has absorptions characteristic of calcite and montmorillonite absorptions.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_4fb3062c46338e08",
+  "source_text": "The upturn in the UV may be real or an artifact; additional UV measurements will be needed to confirm if the absorption is real.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_751ac85fcd849e3e",
+  "source_text": "The longer wavelength shoulder at 2.3480 microns is probably related to trace levels of calcite indicated by the x-ray diffraction analysis.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_9b9b820983b97335",
+  "source_text": "Spectra have absorptions characteristic of epidote at 0.4154, 0.4575, 0.4811, 1.0544, and 1.5421 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_f41d8d67905a2871",
+  "source_text": "The large absorption at 2.338 microns is mostly due to epidote with some contribution from a superimposed calcite absorption.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_aee83c4b63d13e70",
+  "source_text": "Spectrum resembles that of pure calcite with its high reflectance and characteristic absorption features.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_9ee848cba7ec61a3",
+  "source_text": "Spectrum has absorptions characteristic of calcite and kaolinite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_61b4c7c696ef24cd",
+  "source_text": "There are absorptions (f-f orbital electronic transitions) in the 0.7 to 1.0 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_d1027922baef9835",
+  "source_text": "The Fe-absorptions are more saturated than in sample ML99-12C because of the coarser fiber size of this sample.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_39e5a8cf8a61d565",
+  "source_text": "There is no spectral evidence of the magnetite which probably just lowers the overall reflectance of the sample.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_a38612da481188c5",
+  "source_text": "There is no spectral evidence of the magnetite which probably just lowers the overall reflectance of the sample.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_01b70ae463f0432e",
+  "source_text": "The spectrum has absorptions characteristic of poorly crystalline kaolinite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_95b2a03aba6109aa",
+  "source_text": "The spectrum has absorptions characteristic of well crystallized kaolinite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_f368b225b19cd7e4",
+  "source_text": "The spectrum has absorptions characteristic of halloysite with a band at 2.2 microns with a weak shorter wavelength shoulder.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_d73230210e57b3d7",
+  "source_text": "The presence of trace amounts of alunite are indicated by the weak band at 1.477 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_5c6ae52456711d3c",
+  "source_text": "Spectrum has a 2.17 micron doublet that strongly resembles that of dickite but may be wider because of the presence of alunite.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_5a18d7b762ce4146",
+  "source_text": "The spectral absorptions are characteristic of dickite with strong doublets in the 1.4 and 2.2 micron region.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_1f02fc33fd231529",
+  "source_text": "Spectrum has absorption characteristic of both mineral phases.",
+  "effective_disposition_after_correction": "likely_false_positive"
+ },
+ {
+  "candidate_id": "IRC_5d345fcd51b42bfe",
+  "source_text": "A weak absorption near 2500 cm -1 may be evidence for magnesite. G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_2fcdb75252ebe8d8",
+  "source_text": "Weak ferric and ferrous ion bands are displayed by this sample near 0.7 and 1.0 µm respectively, which may be original, or due to the presence of a small amount of unaltered amphibole.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_1624ac5ca111b2dc",
+  "source_text": "As in the case of some amphiboles and pyroxenes, this sample displays a peak near 0.5 µm in the visible due to the combined effect of the ferric ion band in the near-infrared and the fall-off in the blue.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_811ddd992b96a8a4",
+  "source_text": "The minor minerals identified with XRD may slightly influence the actinolite spectrum.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_fe1ef97b32920d00",
+  "source_text": "Any changes due to added amphibole are difficult to detect without resorting to doing band ratios (e.g., 1.41/1.42 micron band depth).",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_b4c64e2b36a44a97",
+  "source_text": "The spectrum has characteristic absorptions from pyroxene at 1.0391 microns with very weak absorptions from hydrated phases (clays?) at 2.2057 and 2.3113 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_52f94ba328fbe3b8",
+  "source_text": "These bands are due to a surprising small amount of clay mineral deposited in microfractures in the spodumene.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_6e8582d1d2d3ae55",
+  "source_text": "In addition there are weak but sharp 2.72- and 2.73-µ absorptions likely indicating the presence of a hydrated alteration phase(s). G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_8ad0346dfed89ab7",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of serpentine, talc, or amphibole (see SEM/EDS summary below) probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_6bdc6d3af11468e7",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_ab6715018ddf8d84",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_7a9f36a31426ad33",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at relatively low levels (i.e., less than a few weight percent).",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_468bd573e2d2e6a2",
+  "source_text": "The spectral parameters plot in the Mixtures field (Figs. GDS450.spectrum.2 and 3) indicating the presence of limited amounts of vermiculite from some other source that was not sampled by the microprobe analysis.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_ab5ff50407af9e1d",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at trace levels (",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_f7d7d102ef6bba0e",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_f8441d014014f024",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_4539b02fc1940881",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_56db18f35c9f928f",
+  "source_text": "The spectral parameters plot in the Mixtures field (Figs. GDS631.spectrum.2 and 3) indicating the presence of limited amounts of vermiculite from some other source(s) that was sampled by the microprobe analysis.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_090457893b97ee2c",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at relatively low levels (i.e., less than a few weight percent).",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_2b4e4b74de540218",
+  "source_text": "The spectral parameters plot in the Mixtures field (Figs. GDS650.spectrum.2 and 3) indicating the presence of vermiculite from two sources.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_cc437d35a11e1037",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_35fad73d9abe23ad",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_262d3b8e15e6be8f",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_9b391f103ca4fbc6",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_aca93b200b741b7e",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_34ee869850aab415",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_dd326c1ede9a8b51",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_84aa3d0834318d5d",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_8ac814231497dc25",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_04e5fe96a9843a0f",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at trace levels.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_a5408fe26698af1c",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_62c4cbd05069bd8e",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at trace levels.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_7671c2dc97e2e0d3",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_953e87c88ce49ad7",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_17dbc1838879c47e",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_d61e7333625d35f9",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at trace levels.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_619b38f036a6b4a0",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at trace levels.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_49409abdc1bff4e7",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_85207819854f5cc9",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_e3870d8d3ba5fd57",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_3ae9aecbdae795c2",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at trace levels.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_1d108c02a10be3f3",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at trace levels.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_f25792bcf5e402d3",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at trace levels.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_ea53d5d2b3b9ed89",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at trace levels.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_fbdcc2039909cbc1",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_e206a238777c9e26",
+  "source_text": "The 1.40/1.42 micron band depth ratio indicates the presence of amphibole, talc, or serpentine probably at the few weight percent level.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_2956c9dbd726a33e",
+  "source_text": "Weak sharp absorptions in the 2.7 micron region indicate the presence of a hydroxyl-bearing phase(s). G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_15257ee7c1212099",
+  "source_text": "Strong sharp OH absorption near 2.73 microns may be from a hydroxyl component in the garnet -- it does not match the wavelength position of talc.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_c21bb4416563bbe5",
+  "source_text": "Spectrum has very strong saturated doublet at 0.9858 and 1.3450 microns probably related to Fe in the dolomite.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_601880fe2a831057",
+  "source_text": "Strong absorption at 2.3191 microns is due to C-O related and slightly shorter than wavelengths of non-ferroan dolomite (e.g. 2.321 microns).",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_ceafd5952b9223ec",
+  "source_text": "Weak absorptions due to jarosite at 0.437, 0.6, 0.9, and 2.26 µm indicate some remaining contamination, but the spectrum shows beautiful ammonium bands in the 2-2.2 µm region. G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_109b4b2f90a4ac01",
+  "source_text": "The spectrum of this sample has absorptions characteristic of stoichiometric K-jarosite, however, the presence of an OH 2 absorption at 1.93 microns and weak shoulder at 1.97 microns, likely due to minor H 3 O in its alkali site, indicates deficient Fe 3+ with charge compensating protonated OH and a hydronium component respectively.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_ae4655fe1b0cb024",
+  "source_text": "Spectrum has absorptions characteristic of jarosite with a narrow 0.4367 micron band and broader 0.9129 micron band.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_a2b97f7930a949ca",
+  "source_text": "There is a vibrational absorption also characteristic of jarosite at 2.2687 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_fa0588118fb0bd60",
+  "source_text": "Spectrum has Fe-related absorptions characteristic of jarosite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_6d2511cd558b276b",
+  "source_text": "Spectrum has Fe-related absorptions characteristic of hematite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_ce83acd69d317be5",
+  "source_text": "Spectrum has absorptions characteristic of hematite with a broad Fe absorption at 0.884 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_6b29bde84861f7b4",
+  "source_text": "Spectral absorptions at 0.501, 0.666, and 0.9538 microns are all characteristic of goethite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_e09e89949fc6f58c",
+  "source_text": "None of the goethite Fe-absorptions are saturated probably because of the fine grained nature of the goethite coating.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_dd1b4a2e85055e75",
+  "source_text": "Bands around 1.4 and 2.2 microns are due to underlying muscovite in the host rock.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_8f49e2d9f029e630",
+  "source_text": "Spectral absorptions at 0.501, 0.666, and 0.954 microns are all characteristic of goethite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_49148eaa5b9e3964",
+  "source_text": "Bands around 1.4 and 2.2 microns are probably due to underlying muscovite in the host rock.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_08811f7f56642361",
+  "source_text": "A weak absorption at 2.65 microns may indicate the presence of jarosite but evidence of jarosite is lacking in the 1 micron region.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_6713c62d9f06a0db",
+  "source_text": "The spectrum has absorptions characteristic of goethite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_478fe10deba098b9",
+  "source_text": "Spectrum has characteristic goethite absorptions at 0.5000, 0.670, and 0.9574 microns but much weaker than in endmember sample.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_dc1d76a68f9d3d4a",
+  "source_text": "Spectrum has Fe-related absorptions characteristic of goethite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_b0d1292c672b7156",
+  "source_text": "The absorption at 1.395 microns may indicate the presence of trace kaolinite. G. Swayze.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_66a2d6c50e184c88",
+  "source_text": "In this case because of the two alunite phase there are four OH stretch bands.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_acf43b85bfe6909c",
+  "source_text": "There is also a band at 1.767 microns characteristic of alunite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_ec2eb23ab57ad209",
+  "source_text": "The main alunite absorption complex near 2.17 microns may be due to a SO3-O...H-O stretch/bend combination band.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_426898ab8b05eb33",
+  "source_text": "This band and the others vary in position as a function of Na and K content and the depth of the bands may vary as a function of formation temperature (Swayze, 1997).",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_83158fe03c312000",
+  "source_text": "In this case because of the two alunite phase there are four OH stretch bands.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_27ce295ae9d0c451",
+  "source_text": "Kaolinite contaminants may form a band on the short wavelength side of the alunite bands.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_08b5598bdf59c9fb",
+  "source_text": "There is also a band at 1.769 microns characteristic of alunite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_af1c972cddec4e09",
+  "source_text": "The main alunite absorption complex near 2.17 microns may be due to a SO3-O...H-O stretch/bend combination band.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_83f575af0c5570e2",
+  "source_text": "This band and the others vary in position as a function of Na and K content and the depth of the bands may vary as a function of formation temperature (Swayze, 1997).",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_b15b3a47858cb7c4",
+  "source_text": "In this case because of the two alunite phase there are four OH stretch bands.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_f0656dc49d7331a2",
+  "source_text": "There is also a band at 1.768 microns characteristic of alunite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_d9ab4df28b62a7af",
+  "source_text": "The main alunite absorption complex near 2.17 microns may be due to a SO3-O...H-O stretch/bend combination band.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_c005fa827796e2be",
+  "source_text": "This band and the others vary in position as a function of Na and K content and the depth of the bands may vary as a function of formation temperature (Swayze, 1997).",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_476c23894e63464d",
+  "source_text": "The spectrum has absorptions characteristic of alunite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_1a22c064dd9a4ec7",
+  "source_text": "The intense absorption features may indicate that the alunite formed at relatively high temperatures if the sample is deficient in Al.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_5ee3a561f4bd3662",
+  "source_text": "The spectrum has absorptions characteristic of alunite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_bf31cf4d8617c342",
+  "source_text": "The relatively less intense absorption features may indicate that this alunite formed at intermediate temperatures (less than that of alunite CU91-217G1).",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_396ee81beaa1177e",
+  "source_text": "Spectrum has absorptions characteristic of chalcedony with a strong OH fist overtone band at 1.4211 microns, a structual water band at 1.9193 microns, and a Si-OH combination band at 2.2164 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_060c226514cf130a",
+  "source_text": "The 1.4211 micron band lacks a shoulder on the long wavelength side of the absorption indicating that this sample does not contain detectable amounts of opal.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_a80c5166f57ad4e1",
+  "source_text": "The spectrum of HS324.1B does not have a 0.62 micron absorption, perhaps because a different portion of the sample was used for grinding to form it.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_051ac5205cb4a36d",
+  "source_text": "Its spectrum shows weak features near 0.65 µm (very broad) and near 1.0 µm, suggesting the presence of small amounts of both Fe +3 and Fe +2 .",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_aa57f7cfa967d434",
+  "source_text": "The strength of this last band suggests incipient alteration of the sample, which is not apparent in hand specimen.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_3b173b4536901cf4",
+  "source_text": "Note: the spectrum of this sample shows a significant 2.2-µm band apparently due to alteration although (see microscopic examination below) it can not be seen by visual examination. Roger N. Clark",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_c3a7eb10d26b6ad1",
+  "source_text": "There are no obvious f-f orbital electronic transition absorptions from lanthanide series rare earth elements presumably because they are swamped by the more intense Fe-related charge transfer absorption(s). (G. Swayze)",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_70f0d094d5b23eac",
+  "source_text": "Weak triplet absorptions near 0.6 microns are an artifact due to specular reflectance interaction with order separating filters. G. Swayze.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_274e6233bfec35e1",
+  "source_text": "Due to the 3% ethanol, which would have absorptions in the measured spectral region, the spectral putity is assigned a c.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_9577ceb3786d9272",
+  "source_text": "Sample has a number of sharp spectral absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.7 micron range presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, and others).",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_737db7d22b7791b4",
+  "source_text": "The ancylite spectrum shows a very weak 2.16 micron band and in the 2.34 micron region of the spectrum has an uncharacteristic doublet that could be influenced by REE absorptions.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_7b28e0b1973bce92",
+  "source_text": "The presence of numerous shoulders on these bands may indicate the presence of additional lanthanide series elements.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_2c5d559aecc9f001",
+  "source_text": "Thus, the REE f-f bands observed in the spectra are due to ancylite. (G. Swayze and T. Hoefen)",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_551f08964baa02cd",
+  "source_text": "Sample has a number of sharp relatively weak spectral absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.0 micron range presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_06199a40075dace3",
+  "source_text": "Sample has a number of sharp spectral absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.3 micron range presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_360ef8a8936b386f",
+  "source_text": "Sample has a number of sharp spectral absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.3 micron range presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_7e4309cd34e509d3",
+  "source_text": "Sample has a number of sharp relatively weak spectral absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.0 micron range presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_6a24072de9fc6083",
+  "source_text": "The absorption at 2.20 microns is probably due to trace amounts of kaolinite or another clay or mica.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_b8ca7503a76491de",
+  "source_text": "Bands at 1.73, 2.31, and 2.35 are probably C-H related absorptions.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_995693f8fc07d512",
+  "source_text": "A doublet absorption in the 2.2 micron region slightly resembles kaolinite and is likely due to crushed fine aggregate that coats the top of the shingle.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_67f6a6e4d860d3fe",
+  "source_text": "An absorption at 2.2152 microns resembles that of montmorillonite or muscovite and is likely due to crushed fine aggregate that coats the top of the shingle.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_5ef197c87aba68d3",
+  "source_text": "Bands at 2.3504 and 2.4581 microns may also be due to the crushed aggregate coating.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_679ece1509d3fd88",
+  "source_text": "An absorption at 2.2136 microns resembles that of montmorillonite or muscovite and is likely due to crushed fine aggregate that coats the top of the shingle.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_1a9e9ea50a96362a",
+  "source_text": "Bands at 2.3499 and 2.4591 microns may also be due to the crushed aggregate coating.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_366dadf89ab20551",
+  "source_text": "Muted absorptions at 1.7 and 2.3 microns are probably C-H related.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_5f042523e50db41a",
+  "source_text": "Strong Fe+2 (Augite) absorption feature at one micron, Anorthite and the SiO2 don't contain absorption features in these wavelengths, though they may influence total reflectance levels.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_8003bbc677403b86",
+  "source_text": "There are numerous intense sharp absorptions (f-f orbital electronic transitions) throughout the 0.35 to 2.5 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_3e6a3539dff01532",
+  "source_text": "Absorptions in the SWIR exhibit overlapping absorptions, broader bands and vibrational absorptions due to potential CO3 combination and overtone bands.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_9f726668d70ce3c5",
+  "source_text": "This makes band assignment more difficult and multiple REEs could be present in a given wavelength region. (T. Hoefen and G. Swayze)",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_7cadafe58f58546e",
+  "source_text": "Superimposed on this broad absorption that is apparently characteristic of Mn-coatings is a broad band centered at 1.28 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_d77da5410c0fbafd",
+  "source_text": "A weak band near 2.34 microns may indicate carbonate or chlorite?",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_0e36a7d2d3cabab5",
+  "source_text": "Spectrum has a broad asymmetric absorption at 0.7616 microns that may be related to a Cu electronic absorption.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_1ad0d39e0d2e32c5",
+  "source_text": "An absorption near 1.7 microns may be due to sulfate.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_ea4ba14ed7c5f35b",
+  "source_text": "A weak absorption around 2.2 microns may indicate the presence of mica or clay. G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_04bb05b4f36449ec",
+  "source_text": "An absorption at 0.88 microns may be due to hematite, used as a pigment.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_82a4e76945a749b8",
+  "source_text": "A weak absorption around 2.2 microns may indicate the presence of mica or clay. G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_4e2684131f87aad8",
+  "source_text": "An absorption at 0.88 microns suggest hematite is the main pigment.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_44917398927d93b8",
+  "source_text": "An absorption at 0.89 microns suggest hematite is the main pigment.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_9bcd9bbb20f22711",
+  "source_text": "Absorptions at 1.4 microns and between 2.2 and 2.3 microns suggest the presence of OH bearing phases. G. Swayze.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_b330ea7110125a11",
+  "source_text": "Absorptions at 1.4 microns and between 2.2 and 2.3 microns suggest the presence of OH bearing phases. G. Swayze.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_2d92a750237d09bc",
+  "source_text": "A weak absorption around 2.2 microns may indicate the presence of mica or clay. G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_c41d03121fd7af6d",
+  "source_text": "It has the slightest hint of an 0.65 micron absorption perhaps due to residual chlorophyll.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_60ad0369f302f93e",
+  "source_text": "From 1-micron onward into the near infrared region, it has absorptions attributable to water, lignin, and cellulose. G. Swayze.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_d6b822b074ee7785",
+  "source_text": "A weak absorption at 1.914 microns is probably due to adsorbed water (continuum removed positions). G. Swayze",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_207e45831f8bc5a0",
+  "source_text": "There is a weak sharp absorption centered at 1.885 microns on the short wavelength side of a much broader probably water-related absorption centered at 1.95 microns (continuum removed positions). G. Swayze",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_749436c4703b2a70",
+  "source_text": "There is a weak sharp absorption centered at 1.885 microns on the short wavelength side of a much broader probably water-related absorption centered at 1.96 microns (continuum removed positions). G. Swayze",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_451c0a912ab3628d",
+  "source_text": "From about 1.1 micron into the near infrared, there are a number of absorptions due to water, lignin, and cellulose typical of wood. G. Swayze.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_dad7e55377b72a39",
+  "source_text": "From about 1.1 micron into the near infrared, there are a number of absorptions due to water, lignin, and cellulose typical of wood. G. Swayze.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_2100918b629f1929",
+  "source_text": "Past 1.1 microns the spectrum has a number of spectral absorptions due to water, cellulose, and lignin.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_d6b49e030666284d",
+  "source_text": "A broad complex of absorptions centered at 1.74 microns is probably C-H overtone related.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_227e658d36f5a4cb",
+  "source_text": "The spectrum ramps up from the visible to 1.9 microns with an absorption at 0.68 microns suggestive of chlorophyll or other pigment.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_7531d339dbde56d4",
+  "source_text": "Past 1.9 microns the spectrum has absorptions due to water, cellulose, and lignin. G. Swayze.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_139daf40039963b2",
+  "source_text": "Past 1.9 microns the spectrum has absorptions due to water, cellulose, and lignin.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_68e4d33c7f7ed1c1",
+  "source_text": "There is no spectral evidence for a 0.68 micron absorption attributable to moss like that present in cedar shake sample GDS360. G. Swayze.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_e0217107c3b2e462",
+  "source_text": "Absorptions characteristic of water at 1.4 and presumably 1.9 microns.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_65365fcc2018ca1c",
+  "source_text": "Portions of the spectrum have been removed because they were noisy due to atmospheric absorptions.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_1318c1a9019f81b5",
+  "source_text": "Absorptions at 2.01 and 2.32 microns are characteristic of cellulose, lignin and other organic compounds.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_9c2be9b7bbd99832",
+  "source_text": "Sample has a number of sharp spectral absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.3 micron range presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, and others).",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_5c86d06444326117",
+  "source_text": "The spectrum's visible light gray color is caused by a strong absorption edge centered at 0.58 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_e21b8ad3bb4aa3cf",
+  "source_text": "The position of the 2.323 micron absorption in WTC01-8 is consistent with that of chrysotile but the band width is somewhat wider possibly indicating the presence of overlapping 2.307 and 2.343 micron absorptions from dust suppressant oil.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_47e506cfe44911c2",
+  "source_text": "The spectrum's visible light gray color is caused by a strong absorption edge centered at 0.5 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_510a7ac5ef9d1f5b",
+  "source_text": "The absorption at 1.4202 microns may be due to an OH vibration.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_c2013b6cf9399a0f",
+  "source_text": "Absorptions at 2.0243, 2.1815, 2.3078 and 2.444 microns may be broader f-f transition absorptions or OH related. G. Swayze.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_1c2e6f61294adde3",
+  "source_text": "Sample may have a trace of Neodymium contamination based on the presence of an absorption at 0.580 microns that strongly resembles one present in spectra of Neodymium.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_a3e32e5e32f078d0",
+  "source_text": "Lack of a band near 0.65 microns may indicate the sample is possibly schwertmannite or nanocrystalline goethite or both.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_f1c676432d9b9c5c",
+  "source_text": "There are a series of weak absorptions starting at 1.4 microns and occurring out to at least 2.5 microns (the upper range of the spectrometer) that may be related to OH or organic vibrations. G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_55e3e60cf73f68c5",
+  "source_text": "These absorptions may be OH related.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_547c633713f756d3",
+  "source_text": "These absorptions may be OH related.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_99c9267d74d74a0e",
+  "source_text": "Trace ammonia (0.01%) may impact some NH bands so the spectral purity is a b, though any spectral effect is likely within the noise of the data.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_64490680b12a6dbc",
+  "source_text": "Spectrum has a peak in reflectance at 0.549 microns characteristic of a copper-bearing rock.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_3c0ad7b990f1046f",
+  "source_text": "A weak wide absorption complex between 2.2 and 2.3 microns indicates trace components in addition to hematite (continuum removed positions) G. Swayze",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_2382e4cd64edf780",
+  "source_text": "The very weak band at 1.77 micron may be related to organic contaminants (continuum removed positions). G. Swayze",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_ac4222d2909ac761",
+  "source_text": "There are several moderately strong vibrational absorptions at 1.414, 1.470, 2.206, 2.265, and 2.303 microns indicating possibly trace levels of montmorillonite, jarosite, and another clay (continuum removed positions) G. Swayze",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_a66990d2cfed9a1f",
+  "source_text": "This pigment has spectral absorptions characteristic of goethite at 0.499, 0.671,and 0.963 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_994d83e9a46782c0",
+  "source_text": "Vibrational absorptions at 1.413, 1.468, and 2.206 microns may represent clay constituents, possibley montmorillonite and a smaller proportion of kaolinite as NIR active phases (continuum removed positions). G. Swayze",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_0311c99e07667124",
+  "source_text": "The ratio of these two spectra produces a hump with a maximum near 0.73 microns showing what might be expected to detect red-edge shifts in areas of trace vegetation.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_760dba39a1ab947b",
+  "source_text": "The spectrum has absorptions that are characteristic of calcite with a main C-O related absorption at 2.3391 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_8ea3e95510a72825",
+  "source_text": "The monotonic negative slope toward shorter wavelengths may be caused by organic impurities.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_46aa22e6c80f8645",
+  "source_text": "Broad absorptions at 1.54 and 2.0 microns suggest hydrogen bonded structural water most likely as a component of hydromagnesite.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_78f113f14b4adc41",
+  "source_text": "It appears mineralogically pure in hand specimen, but its spectrum displays bands other than those due to the carbonate ion at the longer wavelengths.",
+  "effective_disposition_after_correction": "likely_false_positive"
+ },
+ {
+  "candidate_id": "IRC_047c3b1e3d605286",
+  "source_text": "There are spectral artifacts between 0.58 and 0.64 microns in the spectrum of HS195.4B due to glint off the sample affecting an order sorting filter transition in the spectrometer used for measurement. G. Swayze.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_f1ba1e227172ad1e",
+  "source_text": "It is unusual in that it also exhibits a very weak band near 1.0 µm due to the ferrous ion.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_3c87cb5f3850c5b8",
+  "source_text": "But the water absorptions are combinations due to water in the pinion pine, liquid water, and ice.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_f7b0e2090cf27ddd",
+  "source_text": "Weak bands at 1.9 and 2.5 µm are due to included water, while the 2.2 µm band is due to the combination involving the AlOH bend.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_417e85990b03bb28",
+  "source_text": "Spectra have evidence for a weak 2.2 micron absorption likely due to trace montmorillonite or muscovite. G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_d81dc8f2df180fc7",
+  "source_text": "The microcline spectra shows fairly weak H 2 O features near 1.4 and 1.9 µm, and a very weak feature near 2.2 µm due to the OH stretch-AlOH bend combination.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_d3445b813dff4c0d",
+  "source_text": "Weak absorption at 0.64 microns suggest this sample has chlorophyll or other organic pigment.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_753f8058a8f051bd",
+  "source_text": "A weak to moderately strong 2.2-µm feature is present, indicating some alteration.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_83be0b1c80cb98b7",
+  "source_text": "There are also a sharp OH stretch absorptions near 3225 and 3600 cm -1 also indicative of alteration. G. Swayze.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_990b55f86954d71a",
+  "source_text": "The spectrum indicates a small amount of water, plus the fall off at 0.55 µm similar to the feature discussed for microcline's 151B and 108B, and for orthoclase 82B.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_2f4ece97786b2266",
+  "source_text": "Sample probably contains prehnite which may contribute some strong spectral features.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_93394491d0eaf9a6",
+  "source_text": "This sample displays strong narrow 4f-f transition absorptions due to the presence of Lanthanide series elements like Nd, Sm, and others.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_bb98aad637e64895",
+  "source_text": "The bands at 0.55, 0.68, 0.75, 0.81, and 0.88 µm are all due to electronic transitions in the divalent lanthanum ion.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_13c570cea4662b39",
+  "source_text": "This contention is supported by the mid-infrared spectrum of this sample which displays a very broad and intense band throughout the OH fundamental stretching region and a much weaker band at 1630cm -1 , indicating the presence of molecular water.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_cfbe4f69fd128a53",
+  "source_text": "The bands near 1.0 and 1.2 microns are surprisingly well resolved and are probably due to combinations of various hydroxyl stretching modes, together with contributions from the overtone of the water bending mode combining with the stretching mode.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_72efa1ceb58a29f1",
+  "source_text": "The three bands between 1.4 and 1.6 µm indicates that there are probably several different OH groups present in very different environments.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_1a0521b1d4b955d8",
+  "source_text": "It is possible that some contribution from these rare earth ions could be affecting the spectrum between 1 and 2 microns.\" Note: Nd 3+ and Sm 3+ are the source of the narrow absorption features, not lanthanum as described above.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_ffddee3ea7702e18",
+  "source_text": "There are numerous intense sharp absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.35 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others). (G. Swayze)",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_6471b3802d9acbb8",
+  "source_text": "There are numerous intense sharp absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.35 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others). (G. Swayze)",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_0a97a696d1071d40",
+  "source_text": "There are numerous intense sharp absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.35 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_2195737a07cd755d",
+  "source_text": "There are numerous intense sharp absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.35 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others). (G. Swayze)",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_98c750746a453689",
+  "source_text": "Weak vibrational absorptions at 1.414 and 2.026 microns may indicate trace montmorillonite (continuum removed positions). G. Swayze",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_c2a5f6a36ed41c26",
+  "source_text": "The spectrum has an absorption at 2.2907 microns characteristic of nontronite (e.g. Nontronite NG-1 has a similar band at 2.2883 microns).",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_8189a762fa412381",
+  "source_text": "A weak absorption at 2.2408 microns may be from a ferrouginous smectite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_2d3026dff30c76c3",
+  "source_text": "A sharp narrow absorption at 0.4490 microns may be from nontronite but is at a slightly shorter wavelength than a similar band in Nontronite NG-1 (e.g. at 0.4600 microns).",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_4d237b16f262ed9b",
+  "source_text": "Alternatively this narrow band may be from an Fe-sulfide mineral.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_c7c05a3811e4becc",
+  "source_text": "Presence of a 2.2 micron absorption indicates likely mica contamination.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_2c4d6afef473b3df",
+  "source_text": "There is also a 0.7 micron peak in the spectrum of sample HS143.2Bdue to stray light from a fluorescent lamp. G. Swayze.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_24e21f2baefc89f1",
+  "source_text": "Fe-staining seen in photograph of sample may contribute to downturn into UV. G. Swayze.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_4ae451e0dbbf5760",
+  "source_text": "The spectrum has absorptions characteristic of opal.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_4744d7d56d8939aa",
+  "source_text": "Broad poorly defined weak absorption near 2.2 microns may indicate limited alteration. G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_619242cdd226a57b",
+  "source_text": "A weak broad absorption near 2.2 microns may indicate incipient alteration. G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_d63083b14b1c221f",
+  "source_text": "There are at least 10 distinct absorptions of variable strength in the 2 - 2.5 micron region with the strongest absorptions at 2.2647 and 2.3056 microns probably related to organic constituents in the paint coating.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_a6974507182c45e2",
+  "source_text": "There are numerous sharp absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.3 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others). G. Swayze.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_2a2fe5d36d38409c",
+  "source_text": "It is difficult to obtain a reliable spectrum from this sample because of interference bands.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_fa917f97e2d0fdf7",
+  "source_text": "The absorption is, however, due to generalized absorption by both Fe 2+ and Fe 3+ , the latter substituting for Al.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_ae79b2821a76baf6",
+  "source_text": "However, there is still evidence for the possibility of some AlOH bending mode combination displayed by the weak features near 2.2 µm, being present although these features could be due to the more common OH-lattice combinations.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_8c30252565cfb1e4",
+  "source_text": "Absorptions near 1.7 and 2.3 microns are probably C-H related.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_7bf2784b311d35da",
+  "source_text": "The spectrum has a reflectance peak at 0.504 microns with a strong absorption at 0.625 microns probably due to the pigment.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_0940aa0bc7c00f1a",
+  "source_text": "Black pigment mutes almost all other spectral features except for a 2.31 micron absorption which is likely due to C-H.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_8125f151bf7aae35",
+  "source_text": "The spectrum has a broad peak at 0.499 microns and notable absorption doublet at 0.676 microns probably due to the light blue pigment.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_bb489abb6d2ee8ab",
+  "source_text": "The spectrum has a sharp peak at 0.462 microns probably due to the pigment in the plastic.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_b624e56408aa45a3",
+  "source_text": "Complex spectrum generally downsloping past 1.1 microns with multiple absorptions due to water, cellulose, and other wood components.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_e8a02b9ac920e1a5",
+  "source_text": "The spectrum has a reflectance peak at 0.476 microns and complex absorption doublet at 0.713 microns probably due to the light blue pigment.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_f305a8032cb6fcc1",
+  "source_text": "The absorptions at 1.7 and 2.3 microns are probably C-H related.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_931c229e3d66cbcf",
+  "source_text": "This spectrum has a strong dropoff into the visible region that may be due to a charge transfer band caused by the presence of minor Pr 4+ caused by oxidation of the sample over time.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_625601af0231cf99",
+  "source_text": "Spex standard 81.6% Pr Lot No. 05791 Reflectance spectra for reagent-grade Eu 2 O 3 , Nd 2 O 3 , Sm 2 O 3 , and Pr 2 O 3 show the intense, narrow absorption bands caused by electronic transitions in trivalent rare earth elements (White, 1967; Dieke and Crosswhite, 1963).",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_4c3d24d131bcf639",
+  "source_text": "The positions of the major bands for Nd 2 O 3 and Sm 2 O 3 are indicated in Table 2.",
+  "effective_disposition_after_correction": "likely_false_positive"
+ },
+ {
+  "candidate_id": "IRC_d8d49370964b93af",
+  "source_text": "Although White (1967) tentatively attributed similar features to water, the bands could be produced by minor amounts of CO 3 or possibly by an undocumented REE-OH vibrational overtone.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_46462d30260e9867",
+  "source_text": "This spectrum has a strong dropoff into the visible region that may be due to a charge transfer band caused by the presence of minor Pr 4+ caused by oxidation of the sample over time.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_3964f5b855795c1f",
+  "source_text": "Spectrum characteristic of pyrite with a broad Fe absorption at 1.20 microns and a sharp absorption edge in the visible.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_9af6935a60d2c3b1",
+  "source_text": "Sample has a number of sharp relatively weak spectral absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.0 micron range presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_66021b5d183e6175",
+  "source_text": "Alternatively, the 1.9 and 2.2 micron absorptions could be due to Si-OH (silanol) absorptions that may be humidity dependent.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_e23d57f7d6dc2ca6",
+  "source_text": "Because there are no bands at 1.4 µm or 1.9 µm, these features cannot be attributed to water or hydroxyl groups in the quartz.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_e27ce3711c1064e7",
+  "source_text": "A sharp weak absorption at 0.38 microns and broader weak absorption at 0.97 microns indicate the presence of trace levels of contaminants in this sample. G. Swayze.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_1d88b42e955dbeaf",
+  "source_text": "The weak absorption at 2500 cm -1 may be due to calcite.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_52c3255d0a51e846",
+  "source_text": "The presence of weak absorptions at 2.23, 2.31, and 2.39 microns suggests the presence of trace amounts of a hydroxyl-bearing contaminant.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_3874fc39b47b1f7f",
+  "source_text": "Spectral absorptions are weak with the strongest 1.908 microns due to adsorbed or structural water in hydrated phases.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_6a0ae4ad140d05bd",
+  "source_text": "The 6% band at 2.2074 microns is mostly due to montmorillonite with contributions from muscovite.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_2edba51ba0caf215",
+  "source_text": "A very weak calcite band may be indicated by a .3% absorption at 2.344 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_f367ab90468ebb7a",
+  "source_text": "This pigment has spectral absorptions characteristic of hematite at 0.507, 0.669, and 0.880 microns.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_f52c04e84154b14e",
+  "source_text": "Asbsorptions at 1.412 and 2.207 microns are probably from montmorillonite and those at 1.446, 1.492, 1.540, 2.165, and 2.268 microns are diagnostic of gypsum (continuum removed positions). G. Swayze",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_36c6964e062f80e3",
+  "source_text": "Weak sharp absorptions at 2.31 and 2.39 microns indicate the presence of hydroxyl-bearing impurities in all grain sizes. G. Swayze.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_d95b5e1178bad01b",
+  "source_text": "The NIR has four absorptions at 1.388, 1.425, 1.882, and 1.928 microns likely to be related to absorbed water and trace impurities.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_038cb310e1eeac7c",
+  "source_text": "The 2-micron region also has a very weak absorption complex composed of several sharp absorptions that may indicate contamination by organics at trace levels (continuum removed positions). G. Swayze",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_4d278b4a4ce2e9e7",
+  "source_text": "A weak vibraitonal double at 2.2 microns suggest the presence of trace kaolinite (continuum removed positions). G. Swayze",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_53d98ca171590500",
+  "source_text": "The presence of a band at 1.6237 and 2.207 may be diagnostic of starkeyite and perhaps other salts.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_1738b5ff371adf1d",
+  "source_text": "Presence of a sharp 1.4 and broad 2.26 micron absorptions suggest a hydroxyl bearing contaminant.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_749372de62be8ae4",
+  "source_text": "Also the broad electonic absorption centered at 1.38 microns may be from the sulfide inclusions.",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_e0bace148685f41d",
+  "source_text": "There are only weak spectral absorptions, apart from the absorption edge, in the electronic region of the spectra (0.35 - 1.35 microns) indicating that the dust contains only low abundances of materials with Fe absorptions or absorptions from other transition elements.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_5f355070863bb105",
+  "source_text": "The strongest spectral feature is at 1.94 microns and is due to structural and adsorbed water, with the next weaker feature at 1.45 microns (due to water and/or OH).",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_185fcc675952f81a",
+  "source_text": "Gypsum, probably from crushed wallboard, has the strongest spectral features accounting for most of the bands observed in the vibrational portion of the spectra.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_29786f362cfe8949",
+  "source_text": "In addition to those absorptions attributable to gypsum, an absorption at 1.413 microns may be due to portlandite or muscovite, both mineral components of the WTC concrete.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_a05f88f55466eea0",
+  "source_text": "Additional absorptions located at 2.307 and 2.343 microns are due to C-H stretches from organic materials.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_cf04b022245571b1",
+  "source_text": "There are only weak spectral absorptions, apart from the absorption edge, in the electronic region of the spectra (0.35 - 1.35 microns) indicating that the dust contains only low abundances of materials with Fe absorptions or absorptions from other transition elements.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ },
+ {
+  "candidate_id": "IRC_0da205cee5c97e29",
+  "source_text": "The strongest spectral feature is at 1.94 microns and is due to structural and adsorbed water, with the next weaker feature at 1.45 microns (due to water and/or OH).",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_715483d623f2adb5",
+  "source_text": "Gypsum, probably from crushed wallboard, has the strongest spectral features accounting for most of the bands observed in the vibrational portion of the spectra.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_09ee445889c3ac26",
+  "source_text": "In addition to those absorptions attributable to gypsum, an absorption at 1.413 microns may be due to portlandite or muscovite, both mineral components of the WTC concrete.",
+  "effective_disposition_after_correction": "needs_expert_disambiguation"
+ },
+ {
+  "candidate_id": "IRC_19172320dce438d5",
+  "source_text": "Additional absorptions located at 2.307 and 2.343 microns are due to C-H stretches from organic materials.",
+  "effective_disposition_after_correction": "rule_candidate"
+ },
+ {
+  "candidate_id": "IRC_c206d7bf94ab1946",
+  "source_text": "Sharp absorptions at 1.413 and 2.206 microns suggest the presence of clay with weaker absorptions at 2.305, 2.346, and 2.382 microns perhaps indicating other clay(s) or organics (continuum removed positions). G. Swayze",
+  "effective_disposition_after_correction": "feature_attribution_only"
+ },
+ {
+  "candidate_id": "IRC_37f47da3fc18f02a",
+  "source_text": "From 0.6 to 2.5 microns the spectrum slopes monotonically downward with just a few minor vibrational absorption probably due to adsorbed water and/or trace contaminants.",
+  "effective_disposition_after_correction": "measurement_or_context_constraint"
+ }
+]

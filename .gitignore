@@ -1,0 +1,4 @@
+# New files are private by default. Use git add -f -- <reviewed-path>
+# only for individual new files after checking their contents.
+# Changes to tracked project files remain visible.
+*

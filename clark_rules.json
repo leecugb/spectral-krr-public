@@ -1,0 +1,135 @@
+{
+  "schema": "clark-spectral-rules/1.0",
+  "source": "Clark R N. Spectroscopy of Rocks and Minerals, and Principles of Spectroscopy. 1999.",
+  "rules": [
+    {
+      "id": "continuum_division",
+      "title": "反射率连续统按除法去除并保留 raw/CR 双轨",
+      "source": "Clark 1999 §6.3",
+      "required_evidence": ["continuum_endpoints", "raw_band_pos", "cr_band_pos", "depth_definition"],
+      "forbidden_inference": "raw_reflectance_minimum_is_always_the_true_band_center",
+      "writeback_eligible": false
+    },
+    {
+      "id": "depth_not_abundance",
+      "title": "带深受粒度、混合和饱和影响，不是单一丰度计",
+      "source": "Clark 1999 §6.2–6.3",
+      "required_evidence": ["grain_size", "mixture_model", "saturation_state", "continuum"],
+      "forbidden_inference": "single_band_depth_directly_quantifies_mineral_abundance",
+      "writeback_eligible": false
+    },
+    {
+      "id": "coating_optical_thickness",
+      "title": "覆层光学厚度随波长变化，局部极小值不自动属于下伏物相",
+      "source": "Clark 1999 §6.1",
+      "required_evidence": ["region", "phase", "transmission_edge", "masking_state"],
+      "forbidden_inference": "coating_absorption_directly_contradicts_underlying_phase_absence",
+      "writeback_eligible": false
+    },
+    {
+      "id": "mixture_model_required",
+      "title": "面积、紧密、覆层和分子混合不可共用线性归因",
+      "source": "Clark 1999 §6.1",
+      "required_evidence": ["mixture_type", "component_dominance", "scattering_context"],
+      "forbidden_inference": "mixed_spectrum_has_linear_weight_fraction_interpretation_by_default",
+      "writeback_eligible": false
+    },
+    {
+      "id": "grain_size_nonmonotonic",
+      "title": "粒度和饱和可改变或反转深度趋势",
+      "source": "Clark 1999 §6.2–6.3",
+      "required_evidence": ["grain_size_series", "measurement_region", "band_saturation"],
+      "forbidden_inference": "band_depth_changes_monotonically_with_grain_size_or_abundance_in_all_regions",
+      "writeback_eligible": false
+    },
+    {
+      "id": "water_hydroxyl_pair",
+      "title": "1.4 µm OH 倍频与 1.9 µm 水组合带必须联合区分",
+      "source": "Clark 1999 §3.2.1",
+      "required_evidence": ["same_record_1.4um", "same_record_1.9um", "noise_floor"],
+      "forbidden_inference": "1.4um_band_alone_proves_molecular_water_or_1.9um_noise_level_proves_physical_absence",
+      "writeback_eligible": false
+    },
+    {
+      "id": "jarosite_weak_combination",
+      "title": "jarosite 约 2.27 µm 弱组合带可被掩蔽，只作候选",
+      "source": "Clark 1999 §6.5.3",
+      "required_evidence": ["band_shape", "phase_context", "masking_review", "independent_evidence"],
+      "forbidden_inference": "2.265um_band_uniquely_proves_jarosite",
+      "writeback_eligible": false
+    },
+    {
+      "id": "ratio_artifact_control",
+      "title": "标量带深比值与逐波长光谱比值分开控制",
+      "source": "Project same-record geometry protocol; Clark 1999 §6.5.2 applies to wavelength-dependent spectral ratioing, not scalar band-depth ratios",
+      "required_evidence": ["same_record_components", "component_position_compatibility", "numerator_denominator_order", "nonoverlap_continuum"],
+      "H_required_evidence": ["mechanism_review"],
+      "forbidden_inference": "ratio_feature_alone_proves_absorption_or_mineral_mechanism",
+      "writeback_eligible": false
+    },
+    {
+      "id": "measurement_preconditions",
+      "title": "光谱范围、采样、带宽和信噪比决定可检验性",
+      "source": "Clark 1999 §1.3",
+      "required_evidence": ["spectral_range", "spectral_sampling", "bandwidth", "signal_to_noise"],
+      "forbidden_inference": "underresolved_or_noisy_feature_is_a_confirmed_mineral_band",
+      "writeback_eligible": false
+    },
+    {
+      "id": "observing_condition_diagnostic_availability",
+      "title": "观测条件决定诊断窗口是否可用，不可用不等于物相不存在",
+      "source": "Clark 1999 §1.5 and §6.4",
+      "required_evidence": ["acquisition_context", "atmospheric_correction", "atmospheric_transmittance_mask"],
+      "forbidden_inference": "earth_atmosphere_blocked_1.9um_or_other_window_proves_anhydrous_or_absent_phase",
+      "writeback_eligible": false
+    },
+    {
+      "id": "wavelength_axis_calibration_guard",
+      "title": "全波长范围的带位解释必须受独立标样残差与适用范围约束",
+      "source": "Clark 1999 §8.0",
+      "required_evidence": ["independent_standard_scans", "valid_wavelength_range", "reference_measured_positions", "combined_uncertainty", "position_tolerance"],
+      "forbidden_inference": "target_sample_own_band_or_out_of_range_calibration_proves_axis_accuracy_or_composition_shift",
+      "writeback_eligible": false
+    },
+    {
+      "id": "reference_standard_artifact_guard",
+      "title": "长波弱带归因前必须定量控制白标准残余",
+      "source": "Clark 1999 §8.0",
+      "required_evidence": ["white_standard_correction", "white_standard_residual_budget"],
+      "forbidden_inference": "uncorrected_2.14um_or_longwave_residual_is_mineral_diagnostic",
+      "writeback_eligible": false
+    },
+    {
+      "id": "bandwidth_sampling_resolution_guard",
+      "title": "带宽、采样和有效分辨率约束肩带与弱形态识别",
+      "source": "Clark 1999 §1.3 Figures 1a, 1b and 2",
+      "required_evidence": ["fwhm_um", "spectral_sampling_um", "snr"],
+      "forbidden_inference": "subtle_shoulder_or_doublet_is_confirmed_without_target_specific_FWHM_sampling_and_SNR_review",
+      "writeback_eligible": false
+    },
+    {
+      "id": "band_2p3_cross_family_disambiguation",
+      "title": "2.3 µm 吸收必须联合区分金属 OH、碳酸盐和有机 C-H",
+      "source": "Clark 1999 §3.2.1, §3.2.2, §4.1 and §4.3",
+      "required_evidence": ["carbonate_companion_review", "organic_CH_companion_review", "metal_OH_companion_review", "resolution_review"],
+      "forbidden_inference": "single_2.3um_band_uniquely_identifies_OH_carbonate_or_organic_C_H",
+      "writeback_eligible": false
+    },
+    {
+      "id": "restrahlen_shape_guard",
+      "title": "MIR Reststrahlen 反射峰与普通吸收谷及 VNIR 饱和分开",
+      "source": "Clark 1999 §2.1 and §3.2, Figures 4a and 11",
+      "required_evidence": ["complex_refractive_index_resonance", "surface_and_measurement_geometry", "independent_structural_evidence"],
+      "forbidden_inference": "MIR_restrahlen_peak_is_absorption_trough_or_ordinary_VNIR_saturation_peak",
+      "writeback_eligible": false
+    },
+    {
+      "id": "raw_continuum_sanity",
+      "title": "CR 匹配还须通过规则给定的原始反射率与连续统斜率约束",
+      "source": "Clark et al. 2003 Tetracorder Table 1 and §2.5; thresholds are rule-specific, not universal",
+      "required_evidence": ["raw_continuum_endpoints", "continuum_left_reflectance", "continuum_right_reflectance", "raw_continuum_slope_per_um", "rule_specific_thresholds"],
+      "forbidden_inference": "CR_shape_match_overrides_raw_albedo_or_slope_veto",
+      "writeback_eligible": false
+    }
+  ]
+}

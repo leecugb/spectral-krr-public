@@ -1,0 +1,1077 @@
+[
+ {
+  "candidate_id": "IRC_bb87999c389f7416",
+  "source_text": "The spectrum has absorptions characteristic of chlorite and muscovite.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "S01仅概述绿泥石与白云母特征吸收，不构成独立可迁移规则。具体分相由S02承担：2.1973 µm归白云母、2.2607/2.3505 µm归绿泥石，0.35–1.35 µm铁电子吸收由绿泥石主导；初审关于53条对照未按波段过滤的表述需修正为：因S01本身无数值波长，当前53条对照均为物相名匹配的not_numeric_evaluated阳性候选，不能替代共存叠加模型。",
+  "required_next_evidence": [
+   "绿泥石与白云母独立物相证据（XRD/EMPA）",
+   "2.20–2.35 µm绿泥石—白云母共存叠加模型及端元光谱",
+   "排除2.34–2.35 µm绿帘石/碳酸盐跨族干扰"
+  ]
+ },
+ {
+  "candidate_id": "IRC_fd775bb9c157b4e4",
+  "source_text": "Spectrum has absorptions characteristic of all mixture phases to varying degrees.",
+  "second_disposition": "likely_false_positive",
+  "residual_priority": "P3",
+  "scientific_assessment": "“各混合相均有不同程度特征吸收”为无目标泛化模板句，phase_candidates与parent_candidates均为空，无参考对照，不构成可检验的隐含规则，维持likely_false_positive但不自动删除。具体带位与叠加关系由S02/S03承载（黄钾铁矾、石膏三联带、地开石—白云母2.2 µm叠加），应保留在同卡其他记录中而非归入本条模板。",
+  "required_next_evidence": [
+   "专家确认S01是否退出规则候选队列（不删除原文）",
+   "四相混合样的XRD定量与端元配比记录",
+   "2.2 µm地开石—白云母及1.4–1.5 µm石膏—黄钾铁矾叠加控制"
+  ]
+ },
+ {
+  "candidate_id": "IRC_58631f21dd338aae",
+  "source_text": "Spectrum has absorptions characteristic of all mixture phases to varying degrees.",
+  "second_disposition": "likely_false_positive",
+  "residual_priority": "P3",
+  "scientific_assessment": "与AMX23 S01完全相同的混合样泛化模板句，未指明具体物相或带位，维持likely_false_positive但不自动删除。需注意AMX24 S03的2.2092 µm白云母带与2.2664 µm黄钾铁矾弱带构成复合吸收，而AMX23为地开石—白云母叠加，两卡不能因S01同模板而混为同一混合机理。",
+  "required_next_evidence": [
+   "专家确认S01是否退出规则候选队列（不删除原文）",
+   "AMX24与AMX23配方差异的独立物相证据",
+   "2.2092 µm白云母与2.2664 µm黄钾铁矾复合带分解验证"
+  ]
+ },
+ {
+  "candidate_id": "IRC_f942a64fbe278dff",
+  "source_text": "The spectrum has absorptions characteristic of a number of minerals.",
+  "second_disposition": "likely_false_positive",
+  "residual_priority": "P3",
+  "scientific_assessment": "“多种矿物均有特征吸收”为无信息量概述句，无物相、无母体、无对照，维持likely_false_positive但不自动删除。同卡S02–S06包含关键覆层与分相信息：电子区针铁矿吸收主导并叠加在斜绿泥石之上，白云母1.4101/2.1998 µm带清晰，而2.257 µm弱带可能位于针铁矿覆层之下，解释时应复用覆层光学厚度前提而非由S01立规。",
+  "required_next_evidence": [
+   "专家确认S01是否退出规则候选队列（不删除原文）",
+   "2.257 µm弱带的连续统几何解析与黄钾铁矾独立证据",
+   "针铁矿覆层厚度/透射窗口与下伏斜绿泥石—白云母关系核验"
+  ]
+ },
+ {
+  "candidate_id": "IRC_593d1681355250bf",
+  "source_text": "Spectral absorptions are weak with the strongest 1.917 microns due to adsorbed or structural water in hydrated phases.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "1.917 µm 作为全谱最弱吸收组合中的相对最强带，归属水化相吸附水或结构水属于常规水带归属；谱内“相对最强”不等于绝对含水量高，带深也不能直接换算水化矿物含量。初审理由称 phase_candidates 与对照大量命中虚词 with，当前字段已清理该问题，不再沿用；需保留的是 1.416/1.917 µm OH—水联合约束与共存背景。",
+  "required_next_evidence": [
+   "结合 1.416 与 1.917 µm 联合区分结构水、吸附水与黏土 OH",
+   "2.2094 µm 蒙脱石/白云母共存模型及独立物相证据",
+   "统一连续统下的水分检测限定标"
+  ]
+ },
+ {
+  "candidate_id": "IRC_96928f0f936463ea",
+  "source_text": "Spectrum has absorptions characteristic of muscovite.",
+  "second_disposition": "insufficient_target_information",
+  "residual_priority": "P3",
+  "scientific_assessment": "当前卡片仅有S01一句且无任何结构化光谱特征，属于缺乏带位与形态锚点的普通物相概述，判为insufficient_target_information。样品名标注低铝白云母，Al–OH合频带位对八面体铝含量敏感，但在缺少1.41/2.20 µm带位记录时不能检验成分—带位关系；47条对照均因目标句无数值波长而未做数值比对。",
+  "required_next_evidence": [
+   "补录1.41 µm OH倍频与2.20 µm附近Al–OH合频带的带位与连续统几何",
+   "低铝白云母的XRD/EMPA独立成分证据",
+   "跨仪器带位校准记录"
+  ]
+ },
+ {
+  "candidate_id": "IRC_0deecb406203b3fe",
+  "source_text": "Spectrum has absorptions characteristic of both pyrophyllite and muscovite.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "S01本身为叶蜡石+白云母双相常规归属，但完整语境存在两处需优先消歧的问题：S02指出两者在1.4与2.2 µm重叠，单带深度不能线性归因；S03明确指出0.954 µm弱吸收“未知是伪影还是真实吸收”，属于未决的测量/样品竞争解释。因此由feature_attribution_only上调为competing_explanations_unresolved。",
+  "required_next_evidence": [
+   "0.954 µm弱带在不同测量几何/重复扫描下的信噪比与伪影排查",
+   "叶蜡石与白云母端元光谱及1.4/2.2 µm重叠分解",
+   "独立XRD物相证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_992d38c4bc47990f",
+  "source_text": "Strong iron (Fe+2) absorption features at 0.7 and 1.0, minor OH absorption at 1.4, strong water absorption at 1.9, and strong chlorite features at 2.3 microns, suggest a Mg - rich chlorite with broad Fe+2 absorptions.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "0.7/1.0 µm Fe2+ 带、1.4/1.9 µm OH/水带与 2.3 µm 绿泥石带共同指向富镁绿泥石，可直接复用既有 water_hydroxyl_pair 与 mixture_model_required，无需另立新规则。S02 指出 2.3 µm 带受黑云母吸收改造，且原文“强”2.3 µm 特征在当前连续统下 CR 深度仅 0.044，说明直观强弱、CR 带深与矿物含量不可混用。",
+  "required_next_evidence": [
+   "补齐 0.7/1.0/1.4/1.9 µm 母体几何并核验 1.4/1.9 µm 联合约束",
+   "黑云母—绿泥石 2.3 µm 重叠分离与端元光谱",
+   "独立 XRD/EMPA 矿物学与镁含量证据",
+   "统一连续统下的带深—丰度区分"
+  ]
+ },
+ {
+  "candidate_id": "IRC_209d98560c9d118f",
+  "source_text": "Spectra have absorptions characteristic of chlorite, epidote, and calcite.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "S01为三相吸收的常规罗列，维持feature_attribution_only。但同卡S02/S04揭示了紧密混合物中暗色组分主导、2–2.5 µm绿泥石与绿帘石主导而方解石2.34 µm证据很弱的非线性现象；这与P2已识别的epidote_calcite_2p34_superposition实验族直接相关，需以三相受控配比验证，而非由S01泛化为“2.34 µm带弱即方解石不存在”。",
+  "required_next_evidence": [
+   "绿泥石/绿帘石/方解石三元紧密混合配比系列",
+   "扣除绿泥石与绿帘石端元后的2.34 µm方解石残余贡献检验",
+   "三相独立XRD证据与连续统敏感性"
+  ]
+ },
+ {
+  "candidate_id": "IRC_e90d1300245991e0",
+  "source_text": "The presence of a strong H 2 O combination band near 2 microns suggest the presence of a water-bearing phase.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "2.0 µm 附近强 H2O 合频带指示含水相，可复用 water_hydroxyl_pair 核查 1.4 µm OH 伴生，并结合 S02 的“b”纯度评级按多带一致性理解；2.0 µm 水带并非某一含水矿物的唯一指纹，0.143 的 CR 深度也不能单独反演含水矿物丰度或温度。",
+  "required_next_evidence": [
+   "补提取 1.4 µm 特征并复用 water_hydroxyl_pair 联合核验",
+   "核对 F005 语义 2.341 µm 与数值 2.325 µm 的不一致",
+   "独立绿泥石含水状态与 XRD 纯度证据",
+   "2.0 µm 水带信噪比与检测限定标"
+  ]
+ },
+ {
+  "candidate_id": "IRC_d5db6df3938846ea",
+  "source_text": "Spectrum has absorptions characteristic of calcite and montmorillonite absorptions.",
+  "second_disposition": "insufficient_target_information",
+  "residual_priority": "P3",
+  "scientific_assessment": "S01为80%方解石+20%蒙脱石混合样的常规双相归属，且当前卡片无任何结构化特征或带位锚点，判为insufficient_target_information。S02虽指出两相吸收“重叠很少”，提示该样品可作为近似独立端元叠加的对照，但在补充2.21 µm蒙脱石与2.34 µm方解石带位前无法形成可检验目标。",
+  "required_next_evidence": [
+   "补录2.34 µm方解石与2.21 µm蒙脱石带位及独立连续统深度",
+   "80:20配比的称重/制备记录与XRD核验",
+   "检验“低重叠”假设的端元线性叠加残差"
+  ]
+ },
+ {
+  "candidate_id": "IRC_aee83c4b63d13e70",
+  "source_text": "Spectrum resembles that of pure calcite with its high reflectance and characteristic absorption features.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "纯方解石高反射率与特征吸收的常规描述，不构成新规则。初审理由中“phase_candidates误含with、147条对照未过滤”的生成器批评已过时：当前phase_candidates仅含calcite，对照为18条not_numeric_evaluated。需注意75–150 µm粒度段会影响反射率与带深，跨粒度比较不能简单外推。",
+  "required_next_evidence": [
+   "与纯方解石端元光谱的定量相似度核验",
+   "75–150 µm与其他粒径段的反射率/带深对比",
+   "碳酸盐2.34 µm与2.3 µm跨族干扰排除"
+  ]
+ },
+ {
+  "candidate_id": "IRC_9ee848cba7ec61a3",
+  "source_text": "Spectrum has absorptions characteristic of calcite and kaolinite.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "S01为70%方解石+30%差结晶高岭石的常规双相归属；S02明确2.3389 µm方解石带主导并部分掩盖2.2068 µm高岭石双峰，属于混合物主导/掩蔽语境而非新通用规则。当前母体挂在F004（1.415 µm高岭石双峰），未直接连接S02的2.2/2.34 µm主导关系。",
+  "required_next_evidence": [
+   "方解石—高岭石70:30二元混合端元叠加检验",
+   "2.2 µm高岭石双峰被方解石宽翼掩蔽的分离度评估",
+   "独立XRD物相证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_01b70ae463f0432e",
+  "source_text": "The spectrum has absorptions characteristic of poorly crystalline kaolinite.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "S01将光谱归为“差结晶高岭石”，但S02 XRD仅检出高岭石、蒙脱石和伊利石，S03进一步指出这些组分的组合光谱会模拟差结晶高岭石（pxl kaolinite）。因此“差结晶度”这一物相结构判断与“多相叠加模拟”存在直接竞争解释，由feature_attribution_only上调为competing_explanations_unresolved。",
+  "required_next_evidence": [
+   "蒙脱石—伊利石—高岭石受控混合实验检验“模拟差结晶高岭石”假说",
+   "高分辨率XRD（含Hinckley结晶度指数）与2.2 µm双峰分离度对照",
+   "补录1.4/2.2 µm高岭石带形几何"
+  ]
+ },
+ {
+  "candidate_id": "IRC_95b2a03aba6109aa",
+  "source_text": "The spectrum has absorptions characteristic of well crystallized kaolinite.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P3",
+  "scientific_assessment": "S01称具良好结晶高岭石特征，但S02/S03涉及否定与未检出：石英和长石在0.35–2.5 µm本无诊断吸收带，其“无吸收”不能作为物理不存在证据；明矾石“无踪迹”也只能表述为当前检测限下未检出。直接适用negative_evidence与观测窗口可用性规则；高岭石结晶度仍需带形与XRD独立支撑。",
+  "required_next_evidence": [
+   "2.16/2.21 µm高岭石双峰分离度与带形几何",
+   "XRD独立验证良好结晶高岭石及明矾石检出限",
+   "石英/长石在无诊断窗口下的非检出说明"
+  ]
+ },
+ {
+  "candidate_id": "IRC_5a18d7b762ce4146",
+  "source_text": "The spectral absorptions are characteristic of dickite with strong doublets in the 1.4 and 2.2 micron region.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "1.4 与 2.2 µm 区强双峰是地开石等二八面体高岭石族矿物的常规诊断归属，属于带位/带形识别而非带深—机理定量规则；条目名含“+ others”，双峰清晰并不排除少量共存相或粒度和连续统对深度的影响。",
+  "required_next_evidence": [
+   "1.4 µm（约 1.38/1.41/1.42 µm）与 2.2 µm（约 2.16/2.21 µm）双峰分离核验",
+   "高岭石/地开石同几何端元对照与 XRD 独立物相证据",
+   "连续统端点与强带饱和状态核查"
+  ]
+ },
+ {
+  "candidate_id": "IRC_1f02fc33fd231529",
+  "source_text": "Spectrum has absorption characteristic of both mineral phases.",
+  "second_disposition": "likely_false_positive",
+  "residual_priority": "P3",
+  "scientific_assessment": "“两种矿物相均有特征吸收”为混合样泛化模板句，phase_candidates与parent_candidates均为空，无参考对照，维持likely_false_positive但不自动删除。S02已提供可检验的具体关系：1.4 µm区重叠，而2.2 µm区叶蜡石2.167 µm与钙蒙脱石2.217 µm分离。",
+  "required_next_evidence": [
+   "专家确认S01是否退出规则候选队列（不删除原文）",
+   "叶蜡石—钙蒙脱石50:50端元光谱与1.4 µm重叠模型",
+   "独立XRD配比核验"
+  ]
+ },
+ {
+  "candidate_id": "IRC_811ddd992b96a8a4",
+  "source_text": "The minor minerals identified with XRD may slightly influence the actinolite spectrum.",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P3",
+  "scientific_assessment": "S04为“XRD微量矿物可能轻微影响阳起石光谱”的笼统保留声明，应作为测量与语境前提而非带级规则。结合S01阳起石覆层于方解石/白云石基底之上，任何弱带或带位微偏都需先排除碳酸盐基底与微量共生矿物贡献。初审所称139条跨材料伪对照源于旧版with误分词，当前对照已为0条，不予沿用。",
+  "required_next_evidence": [
+   "XRD完整微量矿物清单及其含量",
+   "碳酸盐基底（2.34 µm附近）与阳起石覆层的分离实验",
+   "排除绿泥石/绿帘石2.3–2.4 µm跨族重叠"
+  ]
+ },
+ {
+  "candidate_id": "IRC_b4c64e2b36a44a97",
+  "source_text": "The spectrum has characteristic absorptions from pyroxene at 1.0391 microns with very weak absorptions from hydrated phases (clays?) at 2.2057 and 2.3113 microns.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "2.2057 与 2.3113 µm 极弱带被原文以“(clays?)”试探性归因于水化相，2.2 µm 可对应 Al-OH 黏土/云母，而 2.3113 µm 落入 Fe-Mg-OH、碳酸盐与有机 C-H 跨族敏感区，单带不能确证黏土或蚀变；0.014 深度与未解析的 2.3113 µm 特征也不能用来排除蚀变或反演低含量。",
+  "required_next_evidence": [
+   "按 band_2p3_cross_family_disambiguation 区分 2.31 µm 金属 OH/碳酸盐/C-H",
+   "F003 合格几何、1.4/1.9 µm 水—羟基伴生核查与 2.2/2.31 µm 信噪比",
+   "排除沙漠漆覆层影响并补独立蚀变矿物 XRD/薄片证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_6e8582d1d2d3ae55",
+  "source_text": "In addition there are weak but sharp 2.72- and 2.73-µ absorptions likely indicating the presence of a hydrated alteration phase(s). G. Swayze.",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P1",
+  "scientific_assessment": "橄榄石中 2.72/2.73 µm 弱锐带指向含水蚀变相（如蛇纹石族或滑石类 OH）具有矿物学合理性，但两条带端点宽度仅 0.011–0.012 µm，已逼近常规光谱采样间隔与有效分辨率极限，必须先按 bandwidth_sampling_resolution_guard 排除亚采样尖峰、噪声或仪器伪影，不能将极窄弱带直接确认为蚀变矿物。",
+  "required_next_evidence": [
+   "核验仪器 FWHM、采样间隔与 0.011–0.012 µm 窄带的带宽/采样分辨率前提",
+   "纯蛇纹石/滑石/高岭石等 2.72–2.73 µm 端元同几何对照",
+   "2.72/2.73 µm 信噪比与窗口敏感性检验",
+   "独立蚀变矿物 XRD/薄片证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_2956c9dbd726a33e",
+  "source_text": "Weak sharp absorptions in the 2.7 micron region indicate the presence of a hydroxyl-bearing phase(s). G. Swayze.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "2.7 µm 区四条弱锐带既可能来自锰铝榴石自身结构 OH（参照 Uvarovite 2.73 µm 石榴石羟基案例），也可能是滑石、云母或黏土等含水蚀变相，单凭“含羟基相”无法唯一确定载体；四个子带独立几何均未解析，不能由弱锐形态反演羟基含量或蚀变程度。",
+  "required_next_evidence": [
+   "解析 F002–F005 四条子带的独立深度、宽度与信噪比",
+   "钙铝榴石/锰铝榴石结构 OH 与滑石/蚀变 OH 同分辨率对照",
+   "独立晶体结构或 XRD/EPMA 证据区分原生 OH 与蚀变相"
+  ]
+ },
+ {
+  "candidate_id": "IRC_601880fe2a831057",
+  "source_text": "Strong absorption at 2.3191 microns is due to C-O related and slightly shorter than wavelengths of non-ferroan dolomite (e.g. 2.321 microns).",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "2.3191 µm 强带归属 C-O 振动，核心信息是与非铁白云石约 2.321 µm 的短波偏移（约 1.9 nm），本质为带位辅助的含铁矿石归属而非带深规则；该微小偏移需先排除波长轴校准误差，且强带深度受饱和、粒度与连续统控制，不能线性反演铁含量或结晶温度。",
+  "required_next_evidence": [
+   "按 instrument_band_position_calibration 核验约 1.9 nm 偏移是否超出波长轴不确定度",
+   "同仪器非铁与含铁白云石端元对照及独立 Fe 含量证据",
+   "2.3191 µm 强带饱和状态与连续统敏感性核查"
+  ]
+ },
+ {
+  "candidate_id": "IRC_6713c62d9f06a0db",
+  "source_text": "The spectrum has absorptions characteristic of goethite.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "S01为针铁矿片岩的常规物相归属；S02的0.977 µm宽Fe带与S03的高岭石1.4/2.2 µm双峰为具体诊断依据。0.88–0.98 µm区针铁矿与赤铁矿/其他三价铁相存在重叠可能，但当前未主张单一颜料或温度关系，维持feature_attribution_only。",
+  "required_next_evidence": [
+   "针铁矿独立XRD/显微证据及赤铁矿排除",
+   "高岭石双峰结晶度与针铁矿覆层/混合关系",
+   "0.9–1.0 µm宽带连续统端点敏感性"
+  ]
+ },
+ {
+  "candidate_id": "IRC_476c23894e63464d",
+  "source_text": "The spectrum has absorptions characteristic of alunite.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P3",
+  "scientific_assessment": "S01为明矾石常规归属；S02据吸收强且样品贫Al推测相对高温形成（样品名带问号）。直接适用既有alunite_na_k_position_temperature_depth规则：带深对结晶温度仅为或然性指示，受含量、粒度和覆层混淆；天然K-明矾石不能直接套用合成Na/K端元系列的定量温度关系。",
+  "required_next_evidence": [
+   "独立地质测温（如流体包裹体）或Al含量/结晶度证据",
+   "同仪器同粒度下的带深与端元控制",
+   "排除合成明矾石温度系列向天然样品的直接外推"
+  ]
+ },
+ {
+  "candidate_id": "IRC_5ee3a561f4bd3662",
+  "source_text": "The spectrum has absorptions characteristic of alunite.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P3",
+  "scientific_assessment": "S01为明矾石常规归属；S02以吸收相对较弱推测中温形成（低于CU91-217G1，样品名带问号）。与上一条同属天然明矾石带深—温度或然推断，复用alunite_na_k_position_temperature_depth规则，不能由“较弱带深”单独确立形成温度或含量关系。",
+  "required_next_evidence": [
+   "补录2.17/2.32 µm明矾石伴生带与独立连续统几何",
+   "独立温度/成分证据",
+   "与CU91-217G1同条件对比的粒度与含量控制"
+  ]
+ },
+ {
+  "candidate_id": "IRC_396ee81beaa1177e",
+  "source_text": "Spectrum has absorptions characteristic of chalcedony with a strong OH fist overtone band at 1.4211 microns, a structual water band at 1.9193 microns, and a Si-OH combination band at 2.2164 microns.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.4211 µm OH 倍频、1.9193 µm 结构水与 2.2164 µm Si-OH 合频属玉髓常规归属，可复用 water_hydroxyl_pair 联合核验；S02 所称 1.4211 µm 长波侧无肩、未见可检出蛋白石，直接适用既有 chalcedony_opal_overlap_shoulder 与 negative_evidence：无可见肩带表示低于可靠检出限，不等于蛋白石物理不存在。",
+  "required_next_evidence": [
+   "核验 1.4211 µm 长波侧肩部的噪声下限、窗口敏感性与蛋白石检测限",
+   "纯玉髓与玉髓+蛋白石混合端元对照",
+   "1.4/1.9 µm 水—羟基联合约束与独立矿物学证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_051ac5205cb4a36d",
+  "source_text": "Its spectrum shows weak features near 0.65 µm (very broad) and near 1.0 µm, suggesting the presence of small amounts of both Fe +3 and Fe +2 .",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P1",
+  "scientific_assessment": "0.65 µm 极宽带与 1.0 µm 弱带推测少量 Fe3+/Fe2+ 前，必须先处理样品非均质性前提：S01 指出 HS324.1B 缺少 0.62 µm 吸收可能源于研磨取样部位不同，而当前 0.65/1.0 µm 特征尚未提取几何；未过噪声门的弱带既不能确证特定价态微量铁，也不能反演铁含量或排除蚀变背景。",
+  "required_next_evidence": [
+   "补提取 0.65/1.0 µm 弱带几何、信噪比与噪声下限",
+   "核对 S01 的 0.62 µm 未检出与 S02 的 0.65 µm 弱带是否源于同一样品不同研磨部位",
+   "结合 S03–S05 的 2.2 µm 蚀变带区分铁电子跃迁与蚀变贡献",
+   "铁含量独立化学证据与检测限定标"
+  ]
+ },
+ {
+  "candidate_id": "IRC_aa57f7cfa967d434",
+  "source_text": "The strength of this last band suggests incipient alteration of the sample, which is not apparent in hand specimen.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P1",
+  "scientific_assessment": "S04“最后一条带”经S03/S05回指可明确为约2.2 µm Al–OH合频带，被解释为手标本不可见的初期蚀变。但钠长石中出现2.2 µm带存在绢云母/伊利石/高岭石蚀变、流体包裹体水或长石结构OH等竞争解释；且当前卡片仅结构化了0.62 µm未检出特征，缺失2.2 µm带的几何记录，需优先补齐并裁定。",
+  "required_next_evidence": [
+   "补录约2.2 µm及1.4/1.9 µm带的带位、深度与独立连续统几何",
+   "显微薄片/SEM与XRD鉴定蚀变矿物（绢云母/黏土）",
+   "区分蚀变矿物OH、吸附水与长石结构OH的联合证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_7b28e0b1973bce92",
+  "source_text": "The presence of numerous shoulders on these bands may indicate the presence of additional lanthanide series elements.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "弱肩不等于额外镧系元素存在或不存在。S06 的“these bands”指代不明：就近指代 S05 的 2.16/2.34 µm 碳酸盐—REE 影响双带，也可回溯 S02/S03 的 Nd/Pr/Sm f-f 带；众多弱肩既可来自额外镧系元素，也可来自钕三重带/镨钐多重峰固有结构或碳酸盐—REE 重叠。当前无母体与对照，应复用 resolution_limited_identifiability、water_rare_earth_competition 与 bandwidth_sampling_resolution_guard，不能仅凭推测性弱肩新建规则。",
+  "required_next_evidence": [
+   "结合上下文消解“these bands”指代（S02/S03 稀土 f-f 带还是 S05 的 2.16/2.34 µm 双带），并补挂对应母体 F004/F005/F006 或 F009/F010",
+   "合并 2.16 µm 与 2.34 µm 重复特征，核查弱肩相对仪器 FWHM、采样间隔与信噪比的可分辨性",
+   "以纯钕/镨/钐氧化物、纯碳酸盐及碳酸盐—稀土受控混合光谱检验多重峰与弱肩的竞争解释",
+   "获取 SEM/EDS 以外的独立稀土配分或物相证据，区分额外镧系元素与固有谱带结构"
+  ]
+ },
+ {
+  "candidate_id": "IRC_551f08964baa02cd",
+  "source_text": "Sample has a number of sharp relatively weak spectral absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.0 micron range presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "0.35–1.0 µm 弱锐 f-f 带结合 S02 与氧化钕吸收相似的描述，归属 Nd/Sm 等镧系元素属于常规稀土电子跃迁识别；f-f 带较弱不等于无稀土，也不能在缺少受控掺杂系列时将表观强度直接换算为稀土比例。与 WS420、WS427 同文模板应合并去重。",
+  "required_next_evidence": [
+   "解析 F001–F003 几何并与 WS420/WS427 同族合并确认",
+   "同分辨率氧化钕标准多带对照",
+   "0.872 µm 弱带信噪比与独立 REE 成分证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_7e4309cd34e509d3",
+  "source_text": "Sample has a number of sharp relatively weak spectral absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.0 micron range presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "与 Chlorapatite WS423 同文的 0.35–1.0 µm 弱锐 f-f 带归属 Nd/Sm 等稀土，S02 的氧化钕对比提供定性支持；弱 f-f 带不等于稀土不存在，单谱强度差异也不能直接解释为可变稀土比例。",
+  "required_next_evidence": [
+   "解析 F001/F002/F003/F005 几何并与 WS423/WS427 合并确认",
+   "同几何氧化钕端元对照与 0.802 µm 窄带分辨率核查",
+   "独立 REE 成分证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_5ef197c87aba68d3",
+  "source_text": "Bands at 2.3504 and 2.4581 microns may also be due to the crushed aggregate coating.",
+  "second_disposition": "controlled_experiment_candidate",
+  "residual_priority": "P2",
+  "scientific_assessment": "S06的2.2152 µm骨料覆层归属在P2中已判为蒙脱石/白云母二义未决；S07进一步将2.3504/2.4581 µm推测为顶部细骨料覆层。2.35–2.46 µm存在碳酸盐、Mg–OH、硫酸盐与有机C–H跨族竞争，且“也可能”语气不确定，具有去除/保留骨料覆层的受控实验价值，与GDS366 S07及GDS368同族处理。",
+  "required_next_evidence": [
+   "解析F008 2.3504 µm带几何",
+   "压碎细骨料XRD/SEM独立矿物学鉴定",
+   "有/无骨料覆层或屋面背面与正面的同几何对比",
+   "排除碳酸盐/Mg–OH/沥青C–H跨族干扰"
+  ]
+ },
+ {
+  "candidate_id": "IRC_1a9e9ea50a96362a",
+  "source_text": "Bands at 2.3499 and 2.4591 microns may also be due to the crushed aggregate coating.",
+  "second_disposition": "controlled_experiment_candidate",
+  "residual_priority": "P2",
+  "scientific_assessment": "与GDS367 S07平行：2.3499/2.4591 µm被推测为细骨料覆层贡献，需通过覆层分离受控实验与跨族排除验证，不能仅凭同族重复文本确认为通用规律。",
+  "required_next_evidence": [
+   "解析F009 2.4591 µm带几何",
+   "细骨料独立XRD/SEM证据",
+   "与GDS367同条件的覆层去除/厚度控制实验",
+   "2.35/2.46 µm碳酸盐与Mg–OH竞争解释排除"
+  ]
+ },
+ {
+  "candidate_id": "IRC_5f042523e50db41a",
+  "source_text": "Strong Fe+2 (Augite) absorption feature at one micron, Anorthite and the SiO2 don't contain absorption features in these wavelengths, though they may influence total reflectance levels.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "1.0 µm 强 Fe2+ 带归属单斜辉石并指出斜长石与 SiO2 影响整体反射率背景，属于常规物相与连续统描述；斜长石/SiO2 在可见—近红外无诊断吸收不等于其物理缺失，0.100 的 CR 深度也不能单独定量辉石含量。S02 的极低光谱强度提示需关注测量信噪比。",
+  "required_next_evidence": [
+   "核查 S02 低光谱强度下的 1.0 µm 信噪比与噪声下限",
+   "辉石—斜长石混合模型与独立矿物学证据",
+   "1.0 µm 带饱和/连续统状态核查"
+  ]
+ },
+ {
+  "candidate_id": "IRC_8003bbc677403b86",
+  "source_text": "There are numerous intense sharp absorptions (f-f orbital electronic transitions) throughout the 0.35 to 2.5 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "0.35–2.5 µm 强锐 f-f 带归属镧系稀土应复用既有 water_rare_earth_competition 与多带诊断链，而非仅凭强度描述立规；同卡 S05/S06 已指出 SWIR 区 CO3 合频/倍频重叠使归属复杂化，强带与宽区指纹均不能直接换算单一稀土元素比例。",
+  "required_next_evidence": [
+   "解析 F001/F002 区域几何并定位具体 Nd/Sm 子带",
+   "复用 water_rare_earth_competition 区分 SWIR 区 CO3 振动与 REE f-f 带",
+   "同分辨率稀土氧化物标准对照与独立成分证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_9f726668d70ce3c5",
+  "source_text": "This makes band assignment more difficult and multiple REEs could be present in a given wavelength region. (T. Hoefen and G. Swayze)",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "该句不是单样带位观测，而是稀土碳酸盐中尖锐 f-f 多重峰相互重叠、并在 SWIR 与 CO3 合频/倍频带叠加的跨样本可识别性约束；XRD 已排除石英和重晶石对 0.35–2.1 µm 的贡献。现有 resolution_limited_identifiability 与 water_rare_earth_competition 已覆盖此类多解性，应作为通用守卫批量套用，不新建带位规则。",
+  "required_next_evidence": [
+   "从原始光谱提取 WS320 离散 f-f 带位、FWHM 与信噪比，并区分 0.35–2.1 µm 电子区与 SWIR 碳酸根振动区",
+   "建立纯 Nd/Sm/Pr 等单稀土端元谱库，评估多稀土共存时的重叠可分辨边界",
+   "在 1.4/1.9 µm 区域联合执行 water_rare_earth_competition，避免将电子带直接归为水或羟基"
+  ]
+ },
+ {
+  "candidate_id": "IRC_7cadafe58f58546e",
+  "source_text": "Superimposed on this broad absorption that is apparently characteristic of Mn-coatings is a broad band centered at 1.28 microns.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.28 µm 宽带（width=0.971 µm）叠加在紫外至 2.3 µm 单调上升的锰涂层背景上，relation_predicates 已标出 coating_masking_scope；低反照率锰涂层会压暗整体光谱并掩蔽基底矿物带，不能将 CR 带深直接解释为单一载体丰度，也不足以确立 1.28 µm 为锰涂层诊断带。应套用 coating_optical_thickness、mixture_model_required 与 raw_continuum_sanity。",
+  "required_next_evidence": [
+   "将 F001 的母体关系修正为锰涂层连续统背景 F002，并量化连续统斜率对 CR 带深的影响",
+   "获取涂层光学厚度、未涂层尾矿对照及涂层—基底受控混合系列",
+   "通过 XRD/SEM-EDS 独立确认 1.28 µm 宽带载体（铁锰电子跃迁、黏土或硫酸盐/水合作用）"
+  ]
+ },
+ {
+  "candidate_id": "IRC_d77da5410c0fbafd",
+  "source_text": "A weak band near 2.34 microns may indicate carbonate or chlorite?",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P1",
+  "scientific_assessment": "原文以问号明确并列 2.34 µm 弱带可能指示碳酸盐或绿泥石，构成典型的 2.3 µm 跨族多解性；样品从紫外至 2.3 µm 单调上升并叠加 Mn 包壳宽吸收，陡峭连续统会显著改变弱带表观深度，0.042 的 CR 深度既不能裁决物相，也不能反演碳酸盐/绿泥石含量。",
+  "required_next_evidence": [
+   "按 band_2p3_cross_family_disambiguation 核查 2.25–2.35 µm 绿泥石双带与 2.16/2.33–2.35 µm 碳酸盐伴生带",
+   "解析 Mn 包壳连续统与 2.34 µm 弱带窗口/端点敏感性",
+   "XRD 或薄片独立鉴别碳酸盐与绿泥石"
+  ]
+ },
+ {
+  "candidate_id": "IRC_ea4ba14ed7c5f35b",
+  "source_text": "A weak absorption around 2.2 microns may indicate the presence of mica or clay. G. Swayze.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "砖样 2.2 µm 弱带在云母与黏土之间多解，且未排除砖坯长石自身蚀变或高岭石族矿物；当前 2.2 µm 母体几何未解析，也无 1.4/1.9 µm 伴生带约束，不能将弱带直接确认为某一矿物或反演其低含量。与 GDS349、GDS355 同文模板应合并复核。",
+  "required_next_evidence": [
+   "解析 F002 几何、信噪比与连续统敏感性",
+   "补查 1.4/1.9 µm 区分云母、蒙脱石与高岭石族",
+   "砖样独立矿物学证据与 GDS349/GDS355 同族对比"
+  ]
+ },
+ {
+  "candidate_id": "IRC_04bb05b4f36449ec",
+  "source_text": "An absorption at 0.88 microns may be due to hematite, used as a pigment.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "0.88 µm带“可能”源于赤铁矿颜料，属尝试性单带颜料归属；S01的0.59 µm红边支持三价铁着色，但0.88 µm单带不能唯一排除针铁矿/含铁黏土或赤铁矿—针铁矿混合。与GDS350/GDS353合并为建材铁红颜料族，维持feature_attribution_only。",
+  "required_next_evidence": [
+   "砖体铁氧化物颜料的XRD/XRF独立证据",
+   "0.85–0.95 µm赤铁矿与针铁矿混合比例控制",
+   "排除薄膜窄化效应对砖体宽带对比的误导"
+  ]
+ },
+ {
+  "candidate_id": "IRC_82a4e76945a749b8",
+  "source_text": "A weak absorption around 2.2 microns may indicate the presence of mica or clay. G. Swayze.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "与 GDS347 同文的 2.2 µm 弱带在云母/黏土间多解，且当前 CR 深度仅 0.013（1.3%），在强赤铁矿颜料边缘与可见光吸收背景下易受噪声和连续统端点影响；0.013 深度既不能确证微量云母/黏土，也不能排除其存在。",
+  "required_next_evidence": [
+   "2.2 µm 0.013 深度带的噪声下限、信噪比与端点敏感性",
+   "补查 1.4 µm OH 倍频以区分云母、蒙脱石与高岭石",
+   "与 GDS347/GDS355 同族对比及独立矿物学证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_4e2684131f87aad8",
+  "source_text": "An absorption at 0.88 microns suggest hematite is the main pigment.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "0.88 µm带指示赤铁矿为主要颜料，属常规单带建材颜料归属，与GDS349/GDS353同族；深红色还受铁氧化物含量、粒度及烧成气氛影响，不能由0.88 µm带深单独推断“主要颜料”的定量比例。",
+  "required_next_evidence": [
+   "砖体XRF/XRD铁相定量",
+   "赤铁矿—针铁矿端元混合光谱",
+   "与GDS349/GDS353统一连续统与粒度条件对比"
+  ]
+ },
+ {
+  "candidate_id": "IRC_44917398927d93b8",
+  "source_text": "An absorption at 0.89 microns suggest hematite is the main pigment.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "0.89 µm带指示赤铁矿为主要颜料，与GDS349/GDS350为同一建材铁红颜料模板族，宜合并专家确认；S03的1.4与2.2–2.3 µm OH相吸收已在P2按既有规则复核。",
+  "required_next_evidence": [
+   "砖体铁相独立矿物学/化学证据",
+   "0.89 µm带连续统与粒度敏感性",
+   "与GDS349/GDS350合并去重为单一颜料归属记录"
+  ]
+ },
+ {
+  "candidate_id": "IRC_2d92a750237d09bc",
+  "source_text": "A weak absorption around 2.2 microns may indicate the presence of mica or clay. G. Swayze.",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P1",
+  "scientific_assessment": "2.2 µm 特征当前 CR 深度仅 0.003（0.3%）、端点宽度仅 0.048 µm，且位于 0.8–2.3 µm 单调下降的低反射深灰砖光谱上，已逼近常规弱带检测限；在通过噪声下限、窗口敏感性与有效分辨率审查前，不能将其归因于云母/黏土，也不能将 0.003 深度换算为任何含量。",
+  "required_next_evidence": [
+   "2.2 µm 处实测噪声底、信噪比与检测限定标",
+   "连续统端点与弱带提取窗口敏感性检验",
+   "排除残余大气吸收或仪器伪影后，再核查 1.4 µm 黏土/云母伴生带"
+  ]
+ },
+ {
+  "candidate_id": "IRC_c41d03121fd7af6d",
+  "source_text": "It has the slightest hint of an 0.65 micron absorption perhaps due to residual chlorophyll.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "0.65 µm吸收仅为“最微弱迹象”，且几何未决；残留叶绿素与麻布棕色染料/颜料及其他植物源电子吸收构成竞争解释。两条对照（雪松木瓦0.68 µm与红藻0.679 µm叶绿素带）均为阳性候选且偏移约0.03 µm，不能单独证明麻布中的叶绿素。",
+  "required_next_evidence": [
+   "0.65 µm弱带的信噪比、连续统端点与重复测量可识别性",
+   "麻布染料/颜料成分与未染色黄麻纤维对照",
+   "与新鲜/干燥植物叶绿素红区吸收边联合核验"
+  ]
+ },
+ {
+  "candidate_id": "IRC_60ad0369f302f93e",
+  "source_text": "From 1-micron onward into the near infrared region, it has absorptions attributable to water, lignin, and cellulose. G. Swayze.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P3",
+  "scientific_assessment": "1 µm以降水、木质素和纤维素吸收的概述属于生物质NIR带族，直接复用superposition_region_plywood与混合物叠加前提，不另立通用规则。与雪松木瓦不同，本卡缺少1.4–2.4 µm离散带几何，黄麻韧皮纤维与木材在木质素/纤维素比例上的差异需单独核验。",
+  "required_next_evidence": [
+   "补录1.45/1.9/2.1–2.4 µm纤维素与木质素离散带几何",
+   "区分水、纤维素、木质素与麻布染色的贡献",
+   "与木材端元及黄麻纯纤维光谱对比"
+  ]
+ },
+ {
+  "candidate_id": "IRC_d6b822b074ee7785",
+  "source_text": "A weak absorption at 1.914 microns is probably due to adsorbed water (continuum removed positions). G. Swayze",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.914 µm 弱带归属吸附水属于常规水带解释，但当前母体几何未解析且未提取 1.4 µm OH 倍频伴生带；颜料整体向近红外单调上升的连续统会影响弱带表观深度，弱带不等于不存在，也不能单独反演含水量。",
+  "required_next_evidence": [
+   "解析 F004 几何并核查 1.914 µm 信噪比与连续统端点",
+   "补查 1.4 µm OH 倍频并复用 water_hydroxyl_pair",
+   "受控干燥/控湿对照区分吸附水与结构水"
+  ]
+ },
+ {
+  "candidate_id": "IRC_451c0a912ab3628d",
+  "source_text": "From about 1.1 micron into the near infrared, there are a number of absorptions due to water, lignin, and cellulose typical of wood. G. Swayze.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P3",
+  "scientific_assessment": "新鲜雪松瓦1.1 µm以降水、木质素、纤维素吸收概述，与GDS358 S02文本完全相同，应并入木材/生物质NIR叠加带族统一确认，复用superposition_region_plywood规则，不作为独立新规则。",
+  "required_next_evidence": [
+   "解析F002区域几何并补录1.45/1.9/2.1 µm离散带",
+   "与Plywood GDS365及GDS358的同条件端元对比",
+   "水分含量与纤维素/木质素相对贡献约束"
+  ]
+ },
+ {
+  "candidate_id": "IRC_dad7e55377b72a39",
+  "source_text": "From about 1.1 micron into the near infrared, there are a number of absorptions due to water, lignin, and cellulose typical of wood. G. Swayze.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P3",
+  "scientific_assessment": "轻微风化雪松瓦1.1 µm以后水/木质素/纤维素吸收概述，与GDS357 S02为同一文本模板，适用既有木材NIR区域叠加规则；风化引起的表面氧化与含水量变化需与新鲜样区分。",
+  "required_next_evidence": [
+   "解析F002区域几何并补录离散带",
+   "新鲜与轻微风化表面的含水量/氧化程度对照",
+   "同族批量确认而非重复立规"
+  ]
+ },
+ {
+  "candidate_id": "IRC_2100918b629f1929",
+  "source_text": "Past 1.1 microns the spectrum has a number of spectral absorptions due to water, cellulose, and lignin.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "S03的水/纤维素/木质素概述有S04–S06离散带支撑，但1.74 µm C–H合频与2.1–2.38 µm区需排除有机C–H跨族重叠；S01明确测量的是风化表面，颜色与弱带变化可能混入风化/污染贡献。复用木材NIR叠加规则并保留跨族消歧前提。",
+  "required_next_evidence": [
+   "解析F003及2.3345/2.3838 µm弱带几何",
+   "区分水/纤维素/木质素与C–H合频及风化表面贡献",
+   "与同族新鲜/高风化雪松瓦对比"
+  ]
+ },
+ {
+  "candidate_id": "IRC_d6b49e030666284d",
+  "source_text": "A broad complex of absorptions centered at 1.74 microns is probably C-H overtone related.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "风化杉木瓦表面 1.74 µm 宽吸收簇暂归为 C-H 倍频合理，且与同卡 1.45、1.92、2.10、2.27 µm 等木质纤维素多带语境一致；但原文为“probably”，未拆分木质素、纤维素与半纤维素贡献，也无纯组分对照，属于单样定性归属，不支持跨样本带位规则。",
+  "required_next_evidence": [
+   "补充纯纤维素、木质素与半纤维素端元光谱，检验 1.74 µm 复合吸收的分峰归属",
+   "将 1.74 µm 区域与 2.099/2.269/2.334 µm C-H 组合频带联合约束",
+   "区分风化表面与新鲜杉木（GDS357）的带形差异，排查氧化或微生物风化产物贡献"
+  ]
+ },
+ {
+  "candidate_id": "IRC_7531d339dbde56d4",
+  "source_text": "Past 1.9 microns the spectrum has absorptions due to water, cellulose, and lignin. G. Swayze.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.9 µm以后水/纤维素/木质素吸收适用既有木材NIR叠加规则，但S04明确指出约1.0 µm的尖锐台阶是空间非均一表面（轻微覆苔）引起的仪器伪影，必须作为测量前提与>1.9 µm带族分开处理。此外F004区域与F003 upturn重复锚定1.9 µm，母体需去重。",
+  "required_next_evidence": [
+   "母体重锚定，区分1.9 µm upturn与长波吸收区",
+   "覆苔非均一表面的测量伪影评估（视场/光斑敏感性）",
+   "补录>1.9 µm离散水/纤维素/木质素带并与GDS361对比"
+  ]
+ },
+ {
+  "candidate_id": "IRC_139daf40039963b2",
+  "source_text": "Past 1.9 microns the spectrum has absorptions due to water, cellulose, and lignin.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "与GDS360 S05相同，1.9 µm以后水/纤维素/木质素吸收复用木材NIR叠加规则；S04的1.0 µm台阶为空间非均一表面仪器伪影，且S06明确报告无0.68 µm苔藓吸收证据，与GDS360形成有用的族内阴性对照。母体同样存在F004/F003重复锚定。",
+  "required_next_evidence": [
+   "母体去重并补录>1.9 µm离散带几何",
+   "空间非均一表面1.0 µm台阶伪影控制",
+   "以GDS361无0.68 µm苔藓带为对照区分木质本体与覆苔贡献"
+  ]
+ },
+ {
+  "candidate_id": "IRC_5c86d06444326117",
+  "source_text": "The spectrum's visible light gray color is caused by a strong absorption edge centered at 0.58 microns.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "P3 标签掩盖了真实的可见光吸收边行为：0.58 µm 边叠加近红外 1.1 µm 宽吸收，符合含铁火山渣/玻璃质骨料的电荷转移与 Fe2+ 跃迁背景，但原文未指明致色矿物。应套用 red_edge_hematite 的通用类型化边过渡协议（边区间、两侧平台、ΔR、最大斜率位置；此处仅借用边测量规范，并非判定赤铁矿），并以 instrument_band_position_calibration 核查其与 Concrete GDS375 0.50 µm 边的差异。",
+  "required_next_evidence": [
+   "按 red_edge_hematite 提取 0.58 µm 边的完整过渡区间、两侧平台与最大斜率位置，禁止将 Δ=0.035 当作离散带深",
+   "执行 instrument_band_position_calibration，核对与 Concrete GDS375（0.50 µm，Δ=0.100）的跨样本边位偏移",
+   "通过 XRD/岩相与铁价态分析确认火山渣骨料、玻璃相或水泥水化产物对可见边的贡献"
+  ]
+ },
+ {
+  "candidate_id": "IRC_47e506cfe44911c2",
+  "source_text": "The spectrum's visible light gray color is caused by a strong absorption edge centered at 0.5 microns.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "与 Cinder_Block GDS356 共用浅灰色—可见吸收边句式模板，但本样边心为 0.50 µm、Δ=0.100，边幅约为前者 0.58 µm 边（Δ=0.035）的近三倍，且近红外宽吸收位于 0.98 µm 而非 1.1 µm。该差异可能反映水泥/骨料铁价态与矿物组成，也可能含波长轴或测量几何因素；应复用类型化边协议与带位校准规则，不能停留于单样颜色描述。",
+  "required_next_evidence": [
+   "提取 0.50 µm 可见边的最大斜率位置、过渡区间及紫外—可见平台反射率",
+   "与 Cinder_Block GDS356 做同仪器/同几何边参数对照，排除跨仪器带位偏移",
+   "区分水泥熟料/水化产物与骨料中 Fe2+/Fe3+ 对 0.50 µm 边及 0.98 µm 宽带的贡献"
+  ]
+ },
+ {
+  "candidate_id": "IRC_f1c676432d9b9c5c",
+  "source_text": "There are a series of weak absorptions starting at 1.4 microns and occurring out to at least 2.5 microns (the upper range of the spectrometer) that may be related to OH or organic vibrations. G. Swayze.",
+  "second_disposition": "insufficient_target_information",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.4–2.5 µm 一系列弱带被笼统归为 OH 或有机振动，但当前未提取任何离散子带中心、深度或宽度，区域母体亦未解析，且光谱在仪器上限 2.5 µm 截断；缺乏可检验的具体带位与目标物相（玻璃表面羟基/吸附水 vs 树脂/颜料有机 C-H），无法开展针对性带深验证。",
+  "required_next_evidence": [
+   "提取 1.4–2.5 µm 各离散子带中心、深度、宽度与信噪比",
+   "明确树脂/黏结剂有机 C-H 与玻璃 OH/吸附水的候选归属",
+   "覆盖 2.5 µm 以上的光谱或独立成分分析"
+  ]
+ },
+ {
+  "candidate_id": "IRC_64490680b12a6dbc",
+  "source_text": "Spectrum has a peak in reflectance at 0.549 microns characteristic of a copper-bearing rock.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "仅凭0.549 µm绿色反射峰与0.7437 µm宽不对称吸收即称为“含铜岩石”特征，归属过强。样品名为“Green_Slime”，绿色峰与0.74 µm宽带既可由含铜矿物/铜盐电子吸收产生，也可与生物黏泥叶绿素、色素或工业污泥混合物竞争；无参考对照与独立矿物学证据。",
+  "required_next_evidence": [
+   "XRD/XRF或显微矿物学确认是否含铜矿物相",
+   "生物黏泥/色素与含铜无机相的分离对照",
+   "0.74 µm宽带与铜矿物（如孔雀石/硅孔雀石/铜盐）及有机色素端元对比"
+  ]
+ },
+ {
+  "candidate_id": "IRC_2382e4cd64edf780",
+  "source_text": "The very weak band at 1.77 micron may be related to organic contaminants (continuum removed positions). G. Swayze",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P1",
+  "scientific_assessment": "S02 明确全谱反射率低于 2%，在极暗磁铁矿基体中，1.77 µm 极弱带极易受杂散光、白标准残余和探测器噪声影响，必须先按 reference_standard_artifact_guard 与 raw_continuum_sanity 核查测量前提；同时 1.77 µm 位于 1.135 µm 长波不对称磁铁矿宽带尾部，弱带存在与否不能简单归为有机污染或排除有机污染。",
+  "required_next_evidence": [
+   "核查 <2% 低反射率下的暗电流、杂散光、白标准残余与 1.77 µm 噪声底",
+   "解析 F003 几何并扣除 1.135 µm 磁铁矿宽带长尾贡献",
+   "核查 1.7/2.3 µm C-H 伴生带或独立有机污染证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_78f113f14b4adc41",
+  "source_text": "It appears mineralogically pure in hand specimen, but its spectrum displays bands other than those due to the carbonate ion at the longer wavelengths.",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P1",
+  "scientific_assessment": "初审以“无波长、无候选物相”判为 likely_false_positive，与当前完整样本语境不符：S01/S02/S04 明确将长波非碳酸根吸收指向水镁石 1.54/2.0 µm 结构水，并指出 1.9 µm 水带掩蔽碳酸根弱带。当前核心障碍是 F001 记录深度仅 0.002 却对应原文“broad intense absorptions”，须先核验原始连续统与几何提取，再讨论水镁石结构水与蒙脱石等竞争解释。",
+  "required_next_evidence": [
+   "回查 HS47 原始光谱与连续统端点，核实 1.54 µm 带 depth=0.002 与原文“broad intense”的矛盾来源",
+   "清除 Black_Mn_Coat_Tailings 跨材料伪参照，补充纯水镁石与蒙脱石长波带位对照",
+   "检验 S02“蒙脱石无法解释长波位置”的判据及 1.9 µm 水带对碳酸根三弱带的掩蔽范围"
+  ]
+ },
+ {
+  "candidate_id": "IRC_f1ba1e227172ad1e",
+  "source_text": "It is unusual in that it also exhibits a very weak band near 1.0 µm due to the ferrous ion.",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P1",
+  "scientific_assessment": "磁铁矿 1.0 µm 极弱 Fe2+ 带在当前记录中无任何提取几何；同卡 S01 记录 0.58–0.64 µm 杂散光/级次分离滤光片伪影，S02 指出不透明磁铁矿反射率随粒径减小而降低，因此必须先复用 opaque_reflectance_grain_size 与测量前提规则，将反射率水平、粒度效应与弱 CR 带深分轨，不能由极弱带直接定量亚铁或粒度。",
+  "required_next_evidence": [
+   "补提取 1.0 µm 弱带几何、信噪比与检测限",
+   "核验测量几何并排除 S01 级次分离滤光片伪影的影响",
+   "同粒度系列不透明磁铁矿反射率与 CR 带深分轨对照"
+  ]
+ },
+ {
+  "candidate_id": "IRC_f7b0e2090cf27ddd",
+  "source_text": "Weak bands at 1.9 and 2.5 µm are due to included water, while the 2.2 µm band is due to the combination involving the AlOH bend.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.9/2.5 µm 弱带归包裹水而 2.2 µm 归 AlOH 合频，体现了同卡多来源区分，可复用 microcline_dual_track 与 water_hydroxyl_pair；但 S01 将同一 2.2 µm 带（depth=0.112）解释为微量高岭石族矿物，S04 则强调长石自身 AlOH 合频，两者贡献需联合区分，且包裹水弱带不能直接定量含水量或蚀变程度。",
+  "required_next_evidence": [
+   "区分 2.2 µm 带中长石 AlOH 合频与高岭石族双峰的叠加贡献",
+   "补提取 1.4 与 2.5 µm 特征并复用 water_hydroxyl_pair 核查包裹水",
+   "按 microcline_dual_track 保留 raw/CR 双轨位置与独立高岭石证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_d81dc8f2df180fc7",
+  "source_text": "The microcline spectra shows fairly weak H 2 O features near 1.4 and 1.9 µm, and a very weak feature near 2.2 µm due to the OH stretch-AlOH bend combination.",
+  "second_disposition": "source_conflict_adjudication",
+  "residual_priority": "P1",
+  "scientific_assessment": "同一 2.2 µm 弱带在 S01 被归为微量蒙脱石或白云母（P2 候选 IRC_417e85990b03bb28），在 S02 又被归为长石自身 OH 伸缩—AlOH 弯曲合频，构成样本内直接载体冲突，必须由专家结合 1.4/1.9 µm 弱水带与蚀变证据裁定，不能同时作为两条独立规则保留；0.035 深度不能反演微量相含量。",
+  "required_next_evidence": [
+   "与 P2 候选 IRC_417e85990b03bb28 联动裁定 S01 与 S02 的 2.2 µm 载体归属",
+   "补提取 1.4/1.9 µm 弱水带并核验 F001 跨句锚定",
+   "蒙脱石/白云母与长石蚀变高岭石的 1.4/2.2 µm 联合对照"
+  ]
+ },
+ {
+  "candidate_id": "IRC_d3445b813dff4c0d",
+  "source_text": "Weak absorption at 0.64 microns suggest this sample has chlorophyll or other organic pigment.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "0.64 µm 弱带在叶绿素红区吸收与其他有机色素/矿物污染之间不具唯一性，且 S02 明确指出隐生生物或矿物污染未被 X 射线检出，不能由单带确认生物成因；S03 的 3.4 µm 有机吸收可作为跨谱段佐证，但其光谱覆盖与测量方式需先核实，0.109 的 CR 深度也不能定量色素含量。",
+  "required_next_evidence": [
+   "核查 0.64 µm 是否伴生约 0.45/0.68 µm 叶绿素组合带与红边",
+   "核实 3.4 µm 中红外光谱原始记录、覆盖范围与 C-H 基频归属",
+   "独立生物/有机污染证据（如显微或拉曼）与检测限定标"
+  ]
+ },
+ {
+  "candidate_id": "IRC_990b55f86954d71a",
+  "source_text": "The spectrum indicates a small amount of water, plus the fall off at 0.55 µm similar to the feature discussed for microcline's 151B and 108B, and for orthoclase 82B.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "S03称“少量水”并将0.55 µm陡降类比微斜长石151B/108B与正长石82B，但“少量水”未指明1.4/1.9 µm或结构OH依据；S02引用的3225/3600 cm⁻¹尖锐OH伸缩振动（约3.1/2.8 µm）超出当前ASDFR 0.35–2.5 µm覆盖范围，属no_spectrum_coverage而非未检出。长石中结构OH、蚀变矿物与吸附水构成竞争解释；现有2条对照（麻布、污泥）与所引长石样品不对应。",
+  "required_next_evidence": [
+   "补录1.4/1.9 µm水—OH联合诊断或中红外3225/3600 cm⁻¹原始谱图证据",
+   "蚀变矿物（绢云母/高岭石）与长石结构OH的独立区分",
+   "检索微斜长石151B/108B与正长石82B的0.55 µm陡降原始对照"
+  ]
+ },
+ {
+  "candidate_id": "IRC_2f4ece97786b2266",
+  "source_text": "Sample probably contains prehnite which may contribute some strong spectral features.",
+  "second_disposition": "insufficient_target_information",
+  "residual_priority": "P2",
+  "scientific_assessment": "原文仅称可能含葡萄石并贡献“某些强光谱特征”，未给出任何具体波长、带位、带深或强度比较，且 S02 指出葡萄石与方柱石在 XRD 上亦难区分；当前无任何可检验的深度/强度目标，不能据文本生成弱带或强带规则。",
+  "required_next_evidence": [
+   "补充葡萄石与方柱石的具体诊断带位及实测光谱特征",
+   "纯葡萄石与纯方柱石同几何端元对照",
+   "独立矿物学证据以区分 XRD 难分的两相"
+  ]
+ },
+ {
+  "candidate_id": "IRC_93394491d0eaf9a6",
+  "source_text": "This sample displays strong narrow 4f-f transition absorptions due to the presence of Lanthanide series elements like Nd, Sm, and others.",
+  "second_disposition": "source_conflict_adjudication",
+  "residual_priority": "P1",
+  "scientific_assessment": "S01 强锐 4f-f 带归镧系元素本身属常规归属，但当前无提取母体，且同卡 S02 将 0.55/0.68/0.75/0.81/0.88 µm 带归“二价镧离子”，S08/S09 明确更正为 Nd3+/Sm3+ 而非镧；须将该源内价态冲突与 1–2 µm 水/OH 竞争一并交由专家裁定，不能自动覆盖原文或据窄带强度推断稀土含量。",
+  "required_next_evidence": [
+   "专家确认 S02 二价镧表述与 S08/S09 Nd3+/Sm3+ 更正的保留方式",
+   "提取并锚定 0.55–0.88 µm 窄带几何与分辨率前提",
+   "联动 P2 的 1–2 µm water_rare_earth_competition 核查"
+  ]
+ },
+ {
+  "candidate_id": "IRC_ffddee3ea7702e18",
+  "source_text": "There are numerous intense sharp absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.35 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others). (G. Swayze)",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "0.35–1.35 µm 强锐 f-f 带归 Nd/Sm 等镧系元素为常规稀土归属，S01 注明近似单晶测量，单晶取向与测量几何可能影响表观强度；强窄带不等于特定稀土比例，也不能与 GDS955、WS385、GDS957 的同文模板重复计为独立机理证据。",
+  "required_next_evidence": [
+   "解析 F001 区域几何并定位离散 f-f 子带",
+   "与 GDS955/WS385/GDS957 合并为一个模板族批量确认",
+   "单晶与粉末测量几何差异核查"
+  ]
+ },
+ {
+  "candidate_id": "IRC_6471b3802d9acbb8",
+  "source_text": "There are numerous intense sharp absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.35 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others). (G. Swayze)",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "与 GDS947 同文的 0.35–1.35 µm 强锐 f-f 带归镧系稀土为常规归属；区域指纹通过不等于子带深度已验证，也不能由“intense”直接推导稀土元素可变比例。",
+  "required_next_evidence": [
+   "定位具体 Nd/Sm 子带并与同族模板合并确认",
+   "单晶测量几何与分辨率核查",
+   "独立 REE 成分证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_0a97a696d1071d40",
+  "source_text": "There are numerous intense sharp absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.35 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "0.35–1.35 µm 强锐 f-f 带归镧系稀土，S02 与氧化钕对比提供常规定性支持；0.800 µm 主带 0.347 深度反映稀土电子跃迁强度，不能直接换算可变稀土比例或作为新定量规则。",
+  "required_next_evidence": [
+   "解析 F001/F002/F003/F005 几何并与同族模板合并确认",
+   "同分辨率氧化钕端元对照",
+   "独立 REE 成分证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_2195737a07cd755d",
+  "source_text": "There are numerous intense sharp absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.35 micron region presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others). (G. Swayze)",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "与 GDS947/GDS955 同文的 0.35–1.35 µm 强锐 f-f 带归镧系稀土为常规归属，晶体样品需保留单晶测量前提；不应将模板句重复作为独立规则或含量证据。",
+  "required_next_evidence": [
+   "定位离散 f-f 子带并与同族模板合并确认",
+   "单晶与粉末同几何对比",
+   "独立 REE 成分证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_24e21f2baefc89f1",
+  "source_text": "Fe-staining seen in photograph of sample may contribute to downturn into UV. G. Swayze.",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P2",
+  "scientific_assessment": "全卡仅一句且未提取任何光谱特征，所谓紫外方向下弯目前只有照片铁染色这一间接依据，尚无光谱几何可检验；紫外下弯还可能来自白标准残余或杂散光。须先确认紫外波段覆盖与信号质量并提取下弯/边特征，且即使证实铁染色边，也不能替代 chalcedony_opal_overlap_shoulder 对蛋白石 1.4 µm OH 结构的诊断约束。",
+  "required_next_evidence": [
+   "核查 TM8896 原始光谱紫外端覆盖、信噪比及白标准/杂散光校正记录",
+   "从原始谱提取紫外下弯/吸收边的斜率或过渡几何，验证照片铁染色与光谱趋势是否对应",
+   "设置去铁染色前后同一样品对照，并将紫外铁边与蛋白石 1.4 µm OH 诊断带分开评价"
+  ]
+ },
+ {
+  "candidate_id": "IRC_4ae451e0dbbf5760",
+  "source_text": "The spectrum has absorptions characteristic of opal.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "S01为蛋白石常规归属；S02/S04提供了可复用既有规则的实质内容：1.4602 µm小肩位于1.4087 µm OH倍频带长波侧，直接适用chalcedony_opal_overlap_shoulder规则，但S03指出方石英与蛋白石均可出现，不能视为蛋白石唯一诊断；S04的2.2165 µm Si–OH合频带比玉髓CU91-6A窄，带宽对比需满足分辨率与连续统前提。",
+  "required_next_evidence": [
+   "1.4602 µm肩与1.4087 µm母带的叠加几何及带位顺序核验",
+   "XRD区分蛋白石、方石英与玉髓",
+   "1.4/1.9 µm联合排除液态水干扰及与CU91-6A同分辨率带宽对比"
+  ]
+ },
+ {
+  "candidate_id": "IRC_4744d7d56d8939aa",
+  "source_text": "Broad poorly defined weak absorption near 2.2 microns may indicate limited alteration. G. Swayze.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "2.2 µm 弱宽带（当前 CR 深度 0.014）所指示的“有限蚀变”未指明具体矿物，高岭石族、绢云母/白云母或蒙脱石均可产生该带；且母体几何未解析，弱带深度不能直接定量蚀变程度或反演微量相含量。",
+  "required_next_evidence": [
+   "解析 F001 几何并核查 0.014 深度信噪比",
+   "补查 1.4 µm OH 倍频及高岭石 2.17 µm 双峰以区分蚀变矿物",
+   "独立 XRD/薄片蚀变证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_619242cdd226a57b",
+  "source_text": "A weak broad absorption near 2.2 microns may indicate incipient alteration. G. Swayze.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "2.2 µm 弱宽带指示“初始蚀变”属于常规定性归属，与 NMNH113188 深度同为 0.014；具体蚀变矿物未指明，弱带不等于未蚀变，0.014 深度也不能作为蚀变程度或矿物含量的定量指标。",
+  "required_next_evidence": [
+   "结合 1.4 µm 与 2.17 µm 伴生带明确蚀变矿物种类",
+   "核查 0.014 弱带信噪比与连续统敏感性",
+   "与 NMNH113188 对比并补独立蚀变证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_7bf2784b311d35da",
+  "source_text": "The spectrum has a reflectance peak at 0.504 microns with a strong absorption at 0.625 microns probably due to the pigment.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "0.625 µm 强吸收归属蓝绿颜料、0.504 µm 反射峰为连续统表现，属于常规塑料颜料归属而非弱带机制；0.771 的强深度接近饱和区，不能线性反演颜料浓度。初审理由提及的虚词 with 误配已不在当前字段中（phase_candidates 为空、参照为 0），不予沿用。",
+  "required_next_evidence": [
+   "核查 0.625 µm 强带饱和状态与连续统端点",
+   "鉴定具体颜料种类并排除矿物填料对 1.7/2.3 µm 的干扰",
+   "解析 F001 反射峰几何"
+  ]
+ },
+ {
+  "candidate_id": "IRC_8125f151bf7aae35",
+  "source_text": "The spectrum has a broad peak at 0.499 microns and notable absorption doublet at 0.676 microns probably due to the light blue pigment.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "0.499 µm宽峰与0.676 µm双峰被推测为浅蓝颜料所致，属未鉴定色素的普通归属，不构成可迁移规则。色素化学（如钴蓝、酞菁铜或有机染料）未明；S02/S03的1.2/1.42/1.7/2.3 µm带属聚合物本体与C–H吸收。初审“phase_candidates误含blue及金云母伪对照”已随当前修正失效（现phase_candidates为空、对照为0）。",
+  "required_next_evidence": [
+   "解析F001反射峰几何并排除镜面反光/仪器伪影",
+   "蓝色颜料的XRF/显微或端元光谱鉴定",
+   "与GDS345聚苯乙烯及GDS340塑料布可见区特征对比"
+  ]
+ },
+ {
+  "candidate_id": "IRC_bb489abb6d2ee8ab",
+  "source_text": "The spectrum has a sharp peak at 0.462 microns probably due to the pigment in the plastic.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "0.462 µm尖峰推测为塑料中颜料所致，属常规未知色素归属；与GDS344/GDS345不同，本句仅见单个蓝区尖峰而无红区双峰佐证，更需排除镜面反射峰或测量几何伪影。初审“phase_candidates误含plastic”已修正（现phase_candidates为空），对照为0条。",
+  "required_next_evidence": [
+   "解析F001尖峰几何并核验不同观测/照明几何下的稳定性",
+   "塑料布蓝色颜料独立成分证据",
+   "与GDS344/GDS345可见—近红外联合对比"
+  ]
+ },
+ {
+  "candidate_id": "IRC_e8a02b9ac920e1a5",
+  "source_text": "The spectrum has a reflectance peak at 0.476 microns and complex absorption doublet at 0.713 microns probably due to the light blue pigment.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "0.476 µm反射峰与0.713 µm复杂双峰推测为浅蓝颜料，属尝试性色素归属；与GDS344的0.499/0.676 µm组合相似但不相同，不能未经验证归为同一色素。S02的1.7/2.3 µm C–H带已在P2按既有跨族规则复核。初审“phase_candidates误含blue”已修正（现phase_candidates为空），对照为0条。",
+  "required_next_evidence": [
+   "解析F001反射峰几何",
+   "浅蓝颜料端元光谱或成分鉴定",
+   "与GDS344/GDS340同条件可见区对比及聚合物C–H带分离"
+  ]
+ },
+ {
+  "candidate_id": "IRC_931c229e3d66cbcf",
+  "source_text": "This spectrum has a strong dropoff into the visible region that may be due to a charge transfer band caused by the presence of minor Pr 4+ caused by oxidation of the sample over time.",
+  "second_disposition": "controlled_experiment_candidate",
+  "residual_priority": "P1",
+  "scientific_assessment": "初审理由仍在讨论 strong 正则误捕，当前字段已修正为 edge 并完成 ID 重绑定，应以当前字段为准。可见光区强陡降若确由微量 Pr4+ 电荷转移引起，可淹没纯 Pr3+ 的 f-f 诊断带（S02）并使试剂样光谱纯度暂评降至“c”/“b”（S05），是边行为掩蔽诊断带的典型案例，具有受控氧化/价态梯度实验价值；但 K3PrF6/K2PrF5 干扰（S04）尚无参照，且与 PR62 SPEX S01 同文，不能视为两次独立验证。",
+  "required_next_evidence": [
+   "从 GDS35 原始谱提取可见光陡降的边区间、最大斜率位置与反射率落差",
+   "设计新鲜纯 Pr2O3 与受控氧化/Pr4+ 梯度系列，定量检验 Pr4+ 电荷转移对 Pr3+ f-f 带的掩蔽阈值",
+   "核查 GDS35 与 PR62 SPEX 是否同属 S06 所述 Spex 81.6% Pr Lot 05791 标准样，合并去重",
+   "补充 K3PrF6/K2PrF5 参照谱以排除助熔剂残留竞争解释"
+  ]
+ },
+ {
+  "candidate_id": "IRC_4c3d24d131bcf639",
+  "source_text": "The positions of the major bands for Nd 2 O 3 and Sm 2 O 3 are indicated in Table 2.",
+  "second_disposition": "likely_false_positive",
+  "residual_priority": "P3",
+  "scientific_assessment": "维持初审判断：该句仅交叉引用 Table 2（S12 指向 Rowan et al., 1986）中 Nd2O3 与 Sm2O3 的主带位置，既非本 Pr2O3 样品的实测带位，也无具体波长或母体特征，属于文献表格指引触发的误提取，不构成样本级带位观测或新规则。",
+  "required_next_evidence": [
+   "在候选队列中作为表格交叉引用误报关闭，不进入带位规则提取",
+   "若后续需要 Nd2O3/Sm2O3 带位校准，应将 Rowan et al. (1986) Table 2 作为独立文献参照数据单独著录"
+  ]
+ },
+ {
+  "candidate_id": "IRC_46462d30260e9867",
+  "source_text": "This spectrum has a strong dropoff into the visible region that may be due to a charge transfer band caused by the presence of minor Pr 4+ caused by oxidation of the sample over time.",
+  "second_disposition": "controlled_experiment_candidate",
+  "residual_priority": "P1",
+  "scientific_assessment": "与 Praseodymium_Oxide GDS35 S01 完全同文（group_size=2），同样由 depth_or_intensity 修正为 edge 并重绑定 ID；可见光宽强带淹没纯 Pr3+ 应有的 f-f 吸收（S02），指向 Pr4+ 氧化电荷转移假说。两条卡片记录应合并为一个受控氧化实验族，而非两条独立证据；当前同样没有任何提取的边几何。",
+  "required_next_evidence": [
+   "核对 PR62 SPEX 原始光谱与 GDS35 的同源性（是否同一 Spex 标准批号），避免同文重复计数",
+   "提取可见吸收边过渡参数，并与新鲜未氧化 Pr2O3 端元做受控老化/氧化对照",
+   "结合其他纯镨化合物光谱（S03 指引）检验 Pr3+ f-f 带恢复条件"
+  ]
+ },
+ {
+  "candidate_id": "IRC_3964f5b855795c1f",
+  "source_text": "Spectrum characteristic of pyrite with a broad Fe absorption at 1.20 microns and a sharp absorption edge in the visible.",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "P3 单样归属标签掩盖了黄铁矿可见光锐边的类型化边问题：当前可见边根本未提取特征，母体链接却指向 1.20 µm 近红外宽 Fe 带；同时该粗粒黄铁矿在尾矿中经受近百年风化，表面铁氧/羟氧化物染层可能改变可见边与连续统。应复用 red_edge_hematite 的边过渡协议与 opaque_reflectance_grain_size 的反照率—带深分轨约束。",
+  "required_next_evidence": [
+   "从原始光谱补提可见光锐边的位置、过渡区间、最大斜率与 ΔR，并将候选母体从 1.20 µm 带改为该可见边",
+   "设置新鲜黄铁矿与风化尾矿黄铁矿对照，检验表面氧化膜对可见边和 1.20 µm 带的影响",
+   "区分粗粒度导致的整体反照率变化与 CR 带深变化，避免将反射率水平当作唯一粒度或纯度指标"
+  ]
+ },
+ {
+  "candidate_id": "IRC_9af6935a60d2c3b1",
+  "source_text": "Sample has a number of sharp relatively weak spectral absorptions (f-f orbital electronic transitions) throughout the 0.35 to 1.0 micron range presumably due to variable proportions of lanthanide series rare earth elements (i.e., Nd, Sm, and others).",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P3",
+  "scientific_assessment": "0.35–1.0 µm 弱锐 f-f 带归 Nd/Sm 等镧系元素为常规归属，S02 的氧化钕对比与四条子带几何提供了较完整的样本级支持；与 WS423、WS420 同文模板应合并确认，弱带不等于无稀土，也不能仅凭表观强度反演稀土比例。",
+  "required_next_evidence": [
+   "与 WS423/WS420 同族合并确认并解析 F001 区域几何",
+   "核查 0.032–0.054 µm 窄带有效分辨率与同几何氧化钕对照",
+   "独立 REE 成分证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_3874fc39b47b1f7f",
+  "source_text": "Spectral absorptions are weak with the strongest 1.908 microns due to adsorbed or structural water in hydrated phases.",
+  "second_disposition": "feature_attribution_only",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.908 µm 作为谱内相对最强弱带归属吸附水或结构水属于常规归属，但 S08 明确记录对 1.2/1.4/1.9/2.05 µm 附近数据点做过人工大气残余修正，1.9 µm 目标带正处于该编辑窗口内，解释其深度时必须保留此前提；谱内相对最强不等于高含水量。",
+  "required_next_evidence": [
+   "评估 S08 人工大气残余修正对 1.908 µm 带深与连续统的影响",
+   "结合 1.411 µm OH 倍频复用 water_hydroxyl_pair",
+   "与 CU93-52A 同模板记录联动核查并区分低含量弱带"
+  ]
+ },
+ {
+  "candidate_id": "IRC_749372de62be8ae4",
+  "source_text": "Also the broad electonic absorption centered at 1.38 microns may be from the sulfide inclusions.",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.38 µm 宽电子吸收暂归硫化物包裹体（原文拼写为 electonic），但同卡 S01 的 1.40 µm 锐带被归为羟基污染物，两者波长相近且可能重叠为单带、双肩或双峰；在三条相关特征全部几何未决的情况下，硫化物电子吸收与羟基污染物归属均不能确认，弱肩/重叠不等于某一相不存在。",
+  "required_next_evidence": [
+   "先解析 1.38 与 1.40 µm 特征的有效分辨率与几何，判断其为独立双峰、重叠肩还是同一吸收",
+   "通过岩相/SEM-EDS 鉴定硫化物包裹体矿种（如黄铁矿、磁黄铁矿、闪锌矿等）及羟基污染物",
+   "以纯硅灰石、硫化物与候选羟基矿物端元做混合/包裹体光谱对照"
+  ]
+ },
+ {
+  "candidate_id": "IRC_5f355070863bb105",
+  "source_text": "The strongest spectral feature is at 1.94 microns and is due to structural and adsorbed water, with the next weaker feature at 1.45 microns (due to water and/or OH).",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.94 µm 最强带与 1.45 µm 次弱带的相对深度比较发生于碎墙板石膏主导基质中，应复用 water_hydroxyl_pair、mixture_model_required 与 depth_not_abundance；石膏在 1.45 与 1.94 µm 均有诊断吸收，该深度排序反映石膏特定带强差异，不能作为通用含水量计。",
+  "required_next_evidence": [
+   "以纯墙板石膏同几何光谱验证 1.94/1.45 µm 深度比",
+   "保持石膏主相掩蔽前提并与 WTC01-28 合并复核",
+   "核查 F002 区域几何与独立矿物学证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_0da205cee5c97e29",
+  "source_text": "The strongest spectral feature is at 1.94 microns and is due to structural and adsorbed water, with the next weaker feature at 1.45 microns (due to water and/or OH).",
+  "second_disposition": "apply_existing_rule",
+  "residual_priority": "P2",
+  "scientific_assessment": "与 WTC01-2 同文，复用 water_hydroxyl_pair 与 depth_not_abundance；但本卡 1.45 µm 带深仅 0.008、宽度仅 0.036 µm（WTC01-2 为 0.021/0.190 µm），使两卡 1.94/1.45 µm 深度比相差约 4 倍，凸显弱带几何、连续统与石膏基质差异，绝不能跨样品直接比较深度比来推断含水量。",
+  "required_next_evidence": [
+   "核查 1.45 µm 0.008 深度与 0.036 µm 宽带的信噪比、端点与窗口敏感性",
+   "与 WTC01-2 在统一连续统下比较 1.94/1.45 µm 几何",
+   "以纯石膏对照确认该深度比不用于定量含水量"
+  ]
+ },
+ {
+  "candidate_id": "IRC_c206d7bf94ab1946",
+  "source_text": "Sharp absorptions at 1.413 and 2.206 microns suggest the presence of clay with weaker absorptions at 2.305, 2.346, and 2.382 microns perhaps indicating other clay(s) or organics (continuum removed positions). G. Swayze",
+  "second_disposition": "competing_explanations_unresolved",
+  "residual_priority": "P2",
+  "scientific_assessment": "1.413/2.206 µm 锐带组合支持黏土归属，而 2.305/2.346/2.382 µm 较弱带落在金属 OH、碳酸盐与有机 C-H 跨族重叠区，原文“other clay(s) or organics”尚未裁决；三条弱带几何均未解析，不能由表观强弱分层直接定量多相含量或排除竞争物相。",
+  "required_next_evidence": [
+   "解析 2.305/2.346/2.382 µm 几何并核查信噪比",
+   "按 band_2p3_cross_family_disambiguation 区分其他黏土/绿泥石、碳酸盐与有机 C-H",
+   "针铁矿基质与黏土共存模型及独立物相证据"
+  ]
+ },
+ {
+  "candidate_id": "IRC_37f47da3fc18f02a",
+  "source_text": "From 0.6 to 2.5 microns the spectrum slopes monotonically downward with just a few minor vibrational absorption probably due to adsorbed water and/or trace contaminants.",
+  "second_disposition": "measurement_precondition_first",
+  "residual_priority": "P2",
+  "scientific_assessment": "0.6–2.5 µm 单调下降是 0.39 µm ZnO 强电子吸收边（反射率由约 80% 降至约 3%）的长波连续统尾部与散射/光电导基线，不能作为矿物趋势规则。斜坡上的弱振动带深度极浅（0.006–0.018），且部分几何未决；在高反照率颜料与陡峭连续统上，须先排查白标准、杂散光、光照光电导漂移及连续统端点敏感性，再区分吸附水与痕量污染物。",
+  "required_next_evidence": [
+   "复核 0.6–2.5 µm 连续统端点与白标准/杂散光校正，并检查 ZnO 颜料光照光电导或探测器非线性对基线的影响",
+   "对深度 0.006–0.010 的 1.392/1.986 µm 弱带做信噪比与连续统去除窗口敏感性检验",
+   "补齐 1.435/1.884 µm 几何并清理原文 1.392 µm 重复带位，结合干燥/再吸湿实验区分吸附水与表面碳酸盐或有机污染物"
+  ]
+ }
+]

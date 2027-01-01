@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本地光谱事务工作台</title>
+<style>
+:root{color-scheme:light;--ink:#17202a;--muted:#58616b;--line:#d9dde3;--surface:#fff;--bg:#f5f6f8;--accent:#185fa9;--good:#176b45;--bad:#a12b2b;--running:#7b5300}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:1120px;margin:0 auto;padding:24px 16px 48px}h1{font-size:24px;margin:0 0 8px}h2{font-size:17px;margin:0 0 8px}.lead{color:var(--muted);max-width:850px}.flow{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.flow span{padding:5px 9px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}.notice{padding:12px 14px;border-left:4px solid var(--accent);background:#eaf2fa;margin:16px 0}.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.03)}.card-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.meta{color:var(--muted);font-size:12px;word-break:break-all}.status{display:inline-block;padding:2px 8px;border-radius:12px;font-weight:600;white-space:nowrap}.passed{color:var(--good);background:#e7f4ed}.failed{color:var(--bad);background:#faeaea}.running{color:var(--running);background:#fff3cf}.pending{color:var(--muted);background:#eee}button{min-height:36px;padding:6px 12px;border:1px solid #aeb6c2;border-radius:6px;background:#fff;color:var(--ink);cursor:pointer}button:hover{background:#f0f3f7}button.primary{background:var(--accent);border-color:var(--accent);color:#fff}button:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.steps{width:100%;border-collapse:collapse;margin-top:12px;font-size:12px}.steps th,.steps td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line)}.steps th{color:var(--muted)}.error{color:var(--bad);white-space:pre-wrap}.hash{font-family:ui-monospace,Consolas,monospace;font-size:11px;word-break:break-all}.links{margin-top:16px}.links a{color:var(--accent)}#refresh{float:right}small{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <button id="refresh" type="button">刷新状态</button>
+  <h1>本地光谱事务工作台</h1>
+  <p class="lead">AI 负责只读审计与证据整理；此页面只执行注册表中的事务。人工确认后，本地服务复用同一 dry-run、版本基线和 applied_at，完成 apply 与全部验收，不再重复经过 shell 分类器。</p>
+  <div class="flow" aria-label="事务流程"><span>独立 dry-run</span><span>人工输入 change_id</span><span>基线哈希预检</span><span>串行 apply</span><span>跨文件 / SVG / 浏览器验收</span></div>
+  <div class="notice">仅监听本机。注册表之外的脚本不会执行；已有 applied 报告、change_id 不符或生产基线变化都会阻止写回。</div>
+  <div id="message" role="status" aria-live="polite"></div>
+  <section id="specs" aria-label="已注册事务"></section>
+  <p class="links"><a href="/index.html">返回光谱解析卡索引</a></p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
+function statusNode(status){const span=node('span','status '+(status||'pending'),status||'not_run');return span}
+function showMessage(text,error=false){const box=$('message');box.textContent='';if(text)box.appendChild(node('div','notice'+(error?' error':''),text))}
+async function api(path,body){const response=await fetch(path,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json','X-Spectral-Writeback':'1'}:{},body:body?JSON.stringify(body):undefined});const data=await response.json();if(!response.ok)throw new Error(data.error||'请求失败');return data}
+function stepsTable(result){if(!result||!Array.isArray(result.steps))return null;const table=node('table','steps');const head=node('tr');['阶段','状态','秒'].forEach(x=>head.appendChild(node('th','',x)));table.appendChild(head);for(const step of result.steps){const row=node('tr');row.appendChild(node('td','',step.step));row.appendChild(node('td','',step.status));row.appendChild(node('td','',String(step.seconds??'')));table.appendChild(row)}return table}
+function jobSummary(job){if(!job)return null;const wrap=node('div','job');const line=node('p','meta',`run=${job.id} · mode=${job.mode}`);wrap.appendChild(line);if(job.change_id)wrap.appendChild(node('p','meta',`change_id=${job.change_id}`));if(job.dry_run_sha256)wrap.appendChild(node('p','hash',`dry-run SHA-256=${job.dry_run_sha256}`));if(job.error)wrap.appendChild(node('p','error',job.error));const table=stepsTable(job.result);if(table)wrap.appendChild(table);return wrap}
+function button(label,primary,disabled,handler){const b=node('button',primary?'primary':'',label);b.type='button';b.disabled=disabled;b.addEventListener('click',handler);return b}
+async function poll(runId){for(let i=0;i<600;i++){await new Promise(r=>setTimeout(r,2000));const job=await api('/api/transactions/run?id='+encodeURIComponent(runId));if(job.status!=='running'){await refresh();return job}}throw new Error('事务仍在运行，请稍后刷新')}
+async function startDry(spec){try{showMessage('dry-run 已启动：'+spec.title);const job=await api('/api/transactions/dry-run',{id:spec.id});await refresh();const final=await poll(job.id);showMessage(final.status==='passed'?'dry-run 已通过，可人工确认 apply。':'dry-run 未完成，请检查日志。',final.status!=='passed')}catch(e){showMessage(e.message,true)}}
+async function startApply(spec,job){const change=prompt('请输入该 dry-run 的 change_id 以确认生产写回：',job.change_id||'');if(change===null)return;try{const accepted=await api('/api/transactions/apply',{id:spec.id,change_id:change,confirmation:'APPLY '+change});showMessage('apply 已启动：'+change);await refresh();const final=await poll(accepted.id);showMessage(final.all_steps_passed?'apply 与全部验收已通过。':'apply 或验收未完成，请检查日志。',!final.all_steps_passed)}catch(e){showMessage(e.message,true)}}
+function render(specs){const root=$('specs');root.textContent='';if(!specs.length){root.appendChild(node('div','card','当前没有已注册事务。新事务须先完成独立科学审查，再加入 transaction_registry.json。'));return}for(const spec of specs){const card=node('section','card');const head=node('div','card-head');const title=node('div');title.appendChild(node('h2','',spec.title));title.appendChild(node('div','meta',`${spec.id} · ${spec.card}`));head.appendChild(title);const latest=spec.latest;head.appendChild(statusNode(latest?.status));card.appendChild(head);const summary=jobSummary(latest);if(summary)card.appendChild(summary);const actions=node('div','actions');const running=latest?.status==='running';actions.appendChild(button('生成 dry-run',false,running,()=>startDry(spec)));const canApply=latest?.mode==='dry-run'&&latest?.status==='passed';actions.appendChild(button('人工确认并执行 apply',true,!canApply,()=>startApply(spec,latest)));card.appendChild(actions);root.appendChild(card)}}
+async function refresh(){try{const specs=await api('/api/transactions');render(specs)}catch(e){showMessage(e.message,true)}}
+$('refresh').addEventListener('click',refresh);refresh();
+</script>
+</body>
+</html>

@@ -1,19 +1,19 @@
 # -*- coding: utf-8 -*-
-"""band_kb 知识库加载与查询"""
+"""Load and query the band knowledge base."""
 import json
 from pathlib import Path
 
 KB_PATH = Path(__file__).resolve().parent.parent / 'band_kb.json'
 
-# 传感器容差（nm）：1nm 级与 10nm 级两档，评分按距离线性衰减
+# Use 1 or 10 nm sensor tolerances and decrease scores linearly with distance.
 TOL_FINE = 0.003
 TOL_COARSE = 0.010
 
-# near_entries 是“实测离散带位”检索；区间端点、负诊断、饱和/平坦段等仍保留在
-# 语料层，但不作为吸收带中心参与候选评分。
+# Index discrete measured positions only. Preserve interval limits, negative evidence
+# and saturated or flat regions in the corpus outside the band-centre index.
 INDEXABLE_TYPES = {'band', 'edge', 'peak', 'downturn', 'upturn', 'inflection'}
 
-# archive 原生族 → 清单中文组（一对多双投用于复合族）
+# Map archive families to Chinese group labels. Composite families can contribute to two groups.
 GROUP_EN2CN = {
     'Mica': ['白云母 muscovite'], 'Illite': ['伊利石 illite'],
     'Chlorite': ['绿泥石 chlorite'],
@@ -41,22 +41,19 @@ class BandKB:
         self.chemistry = self.data['entry_chemistry']
         self.calibrations = self.data['calibrations']
         self.quality = self.data['quality_rules']
-        # 带位索引：波长 → entries
+        # Index entries by wavelength.
         self._index = {}
         for e in self.entries:
             if e.get('excluded') or e.get('polarity') == 'absent':
-                continue          # 剔除样本与负诊断不进入正向带位检索
+                continue          # Omit excluded samples and negative diagnoses from positive matches.
             if e.get('value_kind', 'discrete') != 'discrete':
-                continue          # 区间端点保留在语料层，不冒充离散带中心
+                continue          # Retain interval endpoints in the corpus outside the discrete band index.
             if e.get('feature_type', 'band') not in INDEXABLE_TYPES:
                 continue
             self._index.setdefault(round(e['wavelength'], 4), []).append(e)
 
     def mechanism_audit(self):
-        """惰性加载 mechanism_audit_library.json（workbench 全库机理核验逐卡记录）。
-
-        缺失时返回空列表——未建模候选提示等洞察随之降级为空，不影响主流程。
-        """
+        """Load per-card mechanism records on demand. Return an empty list when unavailable."""
         if getattr(self, '_mech_audit', None) is None:
             p = self.path.parent / 'mechanism_audit_library.json'
             self._mech_audit = (json.loads(p.read_text(encoding='utf-8'))
@@ -64,10 +61,8 @@ class BandKB:
         return self._mech_audit
 
     def library_samples(self):
-        """惰性加载 sample_parse_library.json（真值主库，与 band_kb 同 rev 同步）。
-
-        缺失时返回空列表——相似度检索通道随之降级为空结果，不影响主流程。
-        """
+        """Load the matching reference library on demand. Return an empty list when
+        unavailable."""
         if getattr(self, '_lib_samples', None) is None:
             p = self.path.parent / 'sample_parse_library.json'
             self._lib_samples = (json.loads(p.read_text(encoding='utf-8'))['samples']
@@ -75,11 +70,11 @@ class BandKB:
         return self._lib_samples
 
     def mechanism_for(self, wl):
-        """带位落入的机理规则（可能多条）"""
+        """Return all mechanism rules covering the wavelength."""
         return [m for m in self.mechanisms if m['band_min'] <= wl <= m['band_max']]
 
     def near_entries(self, wl, tol=TOL_COARSE, limit=20):
-        """带位邻近的专家条目，按距离排序"""
+        """Order nearby expert entries by distance."""
         hits = []
         for w, es in self._index.items():
             d = abs(wl - w)
@@ -93,7 +88,7 @@ class BandKB:
         return self.chemistry.get(entry)
 
     def calibration_for(self, wl):
-        """带位落入定版标定 valid 区间 → 返回模型（可能多个）"""
+        """Return calibration models whose valid ranges include the wavelength."""
         out = []
         for c in self.calibrations:
             lo, hi = c['valid']
@@ -102,7 +97,7 @@ class BandKB:
         return out
 
     def _load_full(self):
-        """USGS 全库带形索引（惰性加载；缺失时 None）"""
+        """Load the USGS shape index on demand. Return None if absent."""
         if getattr(self, '_full_loaded', False):
             return self._full_index
         self._full_loaded = True
@@ -116,12 +111,12 @@ class BandKB:
         return self._full_index
 
     def shape_matches(self, wl, width=None, asym=None, tol=TOL_COARSE):
-        """全库带形匹配 → [(score, 中文组)]（按 archive 族聚合后经 GROUP_EN2CN 映射）"""
+        """Aggregate shape scores by archive family and map them to local group labels."""
         import math
         idx = self._load_full()
         if not idx:
             return []
-        best = {}    # 英文族 → 最高分
+        best = {}    # Keep the highest score per English family name.
         for c, rows in idx.items():
             d = abs(wl - c)
             if d > tol:
@@ -143,12 +138,12 @@ class BandKB:
         return [(s, cn) for cn, s in sorted(out.items(), key=lambda x: -x[1])]
 
     def quality_hits(self, text):
-        """文本命中质量规则（黑名单等）"""
+        """Find quality rules triggered by the text."""
         return [q for q in self.quality
                 if q['id'].startswith('blacklist') and q['id'].split('_')[1] in text]
 
     def group_prior_for(self, wl):
-        """带位落入组级诊断带区间的组名列表"""
+        """List groups whose diagnostic ranges contain the wavelength."""
         out = []
         for g, bands in self.data.get('group_bands', {}).items():
             for lo, hi in bands:
@@ -158,10 +153,10 @@ class BandKB:
         return out
 
     def candidate_scores(self, wl, tol=TOL_COARSE):
-        """单带 → {条目: (总分, 距离, 条目对象)}"""
+        """Map entries to score, distance and original record for one band."""
         scores = {}
         for d, e in self.near_entries(wl, tol=tol):
-            s = max(0.0, 1.0 - d / tol)   # 距离衰减 [0,1]
+            s = max(0.0, 1.0 - d / tol)   # Distance weight in [0, 1].
             scores.setdefault(e['entry'], (0.0, 9.9, e))
             prev = scores[e['entry']]
             scores[e['entry']] = (prev[0] + s, min(prev[1], d), e)

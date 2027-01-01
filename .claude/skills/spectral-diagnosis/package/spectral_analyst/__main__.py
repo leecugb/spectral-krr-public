@@ -1,10 +1,6 @@
 # -*- coding: utf-8 -*-
-"""CLI: python -m spectral_analyst <command>
-  explain <波长µm>        单带解释（机理/候选/标定/置信度）
-  bands --mineral <名>    矿物已知诊断带清单（从专家条目检索）
-  analyze <谱文件>        全谱自动解释报告（markdown）
-  info                    知识库概况
-"""
+"""Run python -m spectral_analyst with explain <wavelength in µm>, bands --mineral <name>,
+analyze <spectrum file> or info."""
 import argparse
 import sys
 

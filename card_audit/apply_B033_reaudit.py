@@ -156,7 +156,7 @@ def main():
     if aux292["feature_type"] != "edge" or aux292_band["feature_type"] != "edge":
         raise ValueError("M009 expected edge on both auxiliary mirrors")
 
-    # Compute and independently核对 the exact 292 replacement geometry before touching any mirror.
+    # Compute and independently verify the exact 292 replacement geometry before updating any mirror.
     base = args.usgs / "ASCIIdata" / "ASCIIdata_splib07a"
     x292 = numeric_values(base / "splib07a_Wavelengths_BECK_Beckman_0.2-3.0_microns.txt")
     y292 = numeric_values(base / "ChapterV_Vegetation" / SOURCE292["record"])

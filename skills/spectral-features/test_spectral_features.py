@@ -1,12 +1,6 @@
 # -*- coding: utf-8 -*-
-"""spectral-features 回放回归（自包含，仅标准库）。
-
-用法：python test_spectral_features.py   （任意 cwd；数据在 tests/data/）
-
-基线来源：skills/spectral-features/SKILL.md 的三组回放案例，2026-12-15 用
-USGS splib07a 实测谱重新复算并固化为断言（记录与数值见 references/replay-validation.md）。
-光谱文本随包提供，不依赖外部光谱库，接收方可独立复跑。
-"""
+"""Run the self-contained spectral feature regression tests with python
+test_spectral_features.py."""
 import math
 import sys
 import unittest
@@ -91,7 +85,7 @@ class ContinuumGeometry(unittest.TestCase):
 
 
 class CobaltReplay(unittest.TestCase):
-    """252 Cobalt violet GDS803（ASDFRa AREF, 2151 点）。"""
+    """Replay card 252, Cobalt violet GDS803, ASDFRa AREF, 2151 points."""
 
     @classmethod
     def setUpClass(cls):
@@ -114,7 +108,7 @@ class CobaltReplay(unittest.TestCase):
             self.assertAlmostEqual(got, want, delta=5e-4)
 
     def test_main_intervals_do_not_overlap(self):
-        """主带以显著峰分界、互不重叠（肩带候选嵌套于主带翼部，不参与本断言）。"""
+        """Check non-overlapping main intervals, excluding shoulders nested in their flanks."""
         iv = sorted((b['endpoints'] for b in self.mains))
         for (la, ra), (lb, rb) in zip(iv, iv[1:]):
             self.assertGreaterEqual(lb, ra)
@@ -154,7 +148,7 @@ class CobaltReplay(unittest.TestCase):
 
 
 class PlywoodReplay(unittest.TestCase):
-    """364 Plywood GDS365 Fresh Pine（ASDFRa AREF）：既有诊断带覆盖。"""
+    """Check diagnostic bands on card 364, Plywood GDS365 Fresh Pine, ASDFRa AREF."""
 
     @classmethod
     def setUpClass(cls):
@@ -167,13 +161,13 @@ class PlywoodReplay(unittest.TestCase):
             self.assertLessEqual(nearest, 0.002, f'诊断带 {want} 未覆盖（最近邻差 {nearest}）')
 
     def test_feature_region_populated(self):
-        """1.748 区域带的实测区间 [1.64, 1.862] 内必须有检出带。"""
+        """Require a detection within 1.64–1.862 µm around the 1.748 µm feature."""
         inside = [c for c in self.centers if 1.64 <= c <= 1.862]
         self.assertTrue(inside)
 
 
 class MicroclineReplay(unittest.TestCase):
-    """308 Microcline HS103.3B（BECKc AREF, 480 点）：1.4135 / 1.915 锚点。"""
+    """Check the 1.4135 and 1.915 µm anchors on card 308, Microcline HS103.3B, BECKc AREF."""
 
     @classmethod
     def setUpClass(cls):
@@ -187,7 +181,7 @@ class MicroclineReplay(unittest.TestCase):
 
 
 class InputHygiene(unittest.TestCase):
-    """R1 输入校验：头行/长度不一致必须报错，而不是产出巨型伪带。"""
+    """Reject malformed headers and inconsistent lengths before feature detection."""
 
     def test_length_mismatch_raises(self):
         with self.assertRaises(ValueError):
@@ -196,9 +190,9 @@ class InputHygiene(unittest.TestCase):
     def test_out_of_range_and_duplicates_removed(self):
         x, y = af.clean([2151.0, 0.35, 0.35, 0.36, 0.005],
                         [0.5, 0.5, 0.6, 0.55, 0.7])
-        self.assertNotIn(2151.0, x)          # 轴头行数值被物理范围过滤
+        self.assertNotIn(2151.0, x)          # Physical bounds remove numeric header values from the wavelength axis.
         self.assertNotIn(0.005, x)
-        self.assertEqual(len(x), len(set(x)))  # 重复波长去重
+        self.assertEqual(len(x), len(set(x)))  # Deduplicate wavelengths.
 
     def test_header_tokens_skipped(self):
         vals = af.numeric_values(DATA / 'cobalt_violet_gds803_asdfr.txt')

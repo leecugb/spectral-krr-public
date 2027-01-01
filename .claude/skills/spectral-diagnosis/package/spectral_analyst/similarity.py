@@ -1,18 +1,6 @@
 # -*- coding: utf-8 -*-
-"""真值库样本级相似度检索（LOO-kNN 通道）。
-
-与 explain.rank_candidates 的关系：后者逐带独立打分再按组累加，偏向"带位常见的组"；
-本通道直接比较**特征组合**——查询带位集合与库中每个样本的带位集合的加权覆盖 F1。
-
-实测（rev 1103 真值库、留一法剔除自身，evaluate_knn_truth.py）：
-  top-1 命中任一真值组 39.7%、top-3 组级召回 47.6%，
-  优于 rank_candidates 的 31.1% / 38.2%（同一真值集、同一指标口径）。
-
-**防泄漏**：做库内自评时必须传 `exclude=<查询样本 entry>`，否则等于自己找自己。
-对新光谱（不在库中）无需排除。
-
-所有输出都是候选，不替代专家裁定。
-"""
+"""Compare complete samples by leave-one-out nearest-neighbour retrieval. Keep this ranking
+separate from the sum of individual band scores."""
 from __future__ import annotations
 
 from .semantic_features import modifier_scores
@@ -22,7 +10,7 @@ MOD_CANDIDATES = ('broad', 'narrow', 'strong', 'weak', 'sharp', 'symmetrical')
 
 
 def usable(f) -> bool:
-    """可作为带位证据的特征：ok、未剔除、正诊断、离散带位、可索引类型。"""
+    """Select valid, retained, discrete and positive features of an indexable type."""
     return (f.get('status') == 'ok' and not f.get('excluded')
             and f.get('polarity') != 'absent'
             and f.get('value_kind', 'discrete') == 'discrete'
@@ -30,7 +18,7 @@ def usable(f) -> bool:
 
 
 def sample_vector(features) -> list:
-    """library 样本 → [(center, weight, ftype, width, modifiers)]（真值几何 + 专家语义）。"""
+    """Represent each reference feature by centre, weight, type, width and modifiers."""
     out = []
     for f in features:
         if not usable(f):
@@ -49,17 +37,13 @@ def sample_vector(features) -> list:
 
 
 def query_modifiers(width, depth):
-    """由可计算几何生成修饰词候选（modifier_scores ≥0.7）。
-
-    新谱没有专家修饰词，用校准阈值把 宽度/深度 映射到专家语义空间；
-    证据不足的项由 _combine 自动降分，不会误报。
-    """
+    """Propose descriptors with scores of at least 0.7 using measured widths and depths."""
     scores = modifier_scores({'width': width, 'depth': depth}, list(MOD_CANDIDATES))
     return tuple(m for m, d in scores.items() if (d['score'] or 0) >= 0.7)
 
 
 def bands_vector(bands, mode='semantic') -> list:
-    """与 rank_candidates 相同的 bands 输入 → 增强向量（含生成的修饰词候选）。"""
+    """Add computed modifiers to the query bands used for candidate ranking."""
     out = []
     for b in bands:
         c = b.get('center')
@@ -76,12 +60,8 @@ def bands_vector(bands, mode='semantic') -> list:
 
 
 def coverage(q, s, tol: float, mode='semantic') -> float:
-    """q 在 s 中的加权覆盖率。
-
-    pos      ：仅带位（v0.3.0 行为）
-    geom     ：带位 × 带型一致性(×0.65 if 不同) × 宽度一致性(exp(-Δw/max))
-    semantic ：geom + 修饰词集合交集加分（1 + 0.15·Jaccard）
-    """
+    """Compute weighted coverage of the query by the sample using position, geometry or
+    semantic evidence."""
     total = sum(w for _, w, *_ in q)
     if not total or not s:
         return 0.0
@@ -110,16 +90,8 @@ def coverage(q, s, tol: float, mode='semantic') -> float:
 
 def rank_similar(bands, samples, tol: float = 0.02, exclude=None, topn: int = 5,
                  mode: str = 'semantic'):
-    """样本级相似度排序（按组聚合，取组内最佳匹配样本）。
-
-    bands   : [{'center', 'depth', 'width', 'feature_type'?, 'modifiers'?}]，
-              与 rank_candidates 同输入；未给修饰词时按可计算几何生成候选
-    samples : sample_parse_library.json 的 samples（真值主库）
-    exclude : 需要剔除的样本 entry（LOO 自评防泄漏），可为单个或集合
-    mode    : 'pos'（仅带位）/ 'geom'（带型+宽度）/ 'semantic'（geom+修饰词，默认）
-    返回 [{'group', 'score', 'best_entry', 'coverage_query', 'coverage_candidate'}]
-    score 为双向覆盖 F1 ∈ [0,1]；coverage_query 是"查询带位被覆盖"的比例（主证据）。
-    """
+    """Rank groups by the best matching sample. Use exclude_entry to leave out the query
+    record."""
     q = bands_vector(bands, mode=mode)
     if not q:
         return []
@@ -135,10 +107,10 @@ def rank_similar(bands, samples, tol: float = 0.02, exclude=None, topn: int = 5,
         v = sample_vector(s.get('features') or [])
         if not v:
             continue
-        cq = coverage(q, v, tol, mode)     # 查询带位被候选覆盖
+        cq = coverage(q, v, tol, mode)     # Measure how much of the query the candidate covers.
         if cq <= 0:
             continue
-        cs = coverage(v, q, tol, mode)     # 候选带位被查询覆盖（反泛化）
+        cs = coverage(v, q, tol, mode)     # Check reverse coverage to penalize overly broad candidates.
         f1 = 2 * cq * cs / (cq + cs) if (cq + cs) else 0.0
         for g in truth_groups:
             if f1 > best.get(g, (0.0, None, 0.0, 0.0))[0]:

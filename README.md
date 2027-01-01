@@ -62,6 +62,10 @@ After setup, launch the service and open the [card index](http://127.0.0.1:8765/
 
 You can inspect a card without saving. Back up the working copy before saving edits. Keep the cards, `sample_parse_library.json` and `parse_review_ledger.csv` together at the same revision. The snapshot records its origin in `source_revision`. Local edits start at revision 0. Stop the service with Ctrl+C.
 
+## Reproduce the evidence checks
+
+The [offline audit](reproducibility/README.md) uses nine bundled inputs and the Python standard library. Recompute endpoint peaks, compare attribution rules and export decisions by source group.
+
 ## Tests and data
 
 ```powershell

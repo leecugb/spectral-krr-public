@@ -1,14 +1,6 @@
 # -*- coding: utf-8 -*-
-"""专家诊断语义 → 可计算光谱特征向量。
-
-输入 corpus v3 的 feature_type/value_kind/role/interval/polarity/modifiers，
-输出统一 schema：status + vector + modifier_scores + semantic phrase。
-
-设计原则：
-- band 才使用 CR/全边界肩/CRAMM 端点窗；edge、趋势、峰、区间各有独立算子
-- 不把区间端点、负诊断、饱和/平坦段冒充离散吸收带
-- 任何几何不稳定都返回 status 与 reason，不伪造 NaN 数值
-"""
+"""Map expert feature types and roles to geometry. Keep interval limits, absence tests and flat
+regions distinct from discrete absorptions. Report reasons for unstable measurements."""
 from __future__ import annotations
 
 import math
@@ -67,7 +59,7 @@ def _result(entry, status, vector=None, reason='', source=None):
 
 
 def band_geometry(wl, refl, center, win=None):
-    """band：CR 全边界肩 + CRAMM 端点窗；失败时回退 compute_shoulders。"""
+    """Measure full continuum contacts and endpoint windows, falling back to shoulder geometry."""
     x, y = _finite_xy(wl, refl)
     win = win or (0.15 if center <= 3 else (0.25 if center <= 6.5 else 1.0))
     try:
@@ -94,7 +86,7 @@ def band_geometry(wl, refl, center, win=None):
             f'band boundaries do not bracket band_pos ({lo:.4f}–{hi:.4f} vs {r["band_pos"]:.4f})')
     iB = _nearest(x, r['band_pos'])
     iC = _nearest(x, center)
-    # 专家 continuum-removed 带位可能因整体趋势与原始谱极小点不同；单独保留 CR 极小点。
+    # Store the CR minimum separately because a sloping continuum can shift it relative to the raw minimum.
     from .detect import _cr
     giL, giR = _nearest(x, lo), _nearest(x, hi)
     cr = _cr(y[giL:giR + 1])
@@ -121,7 +113,7 @@ def band_geometry(wl, refl, center, win=None):
 
 
 def edge_geometry(wl, refl, center, win=None):
-    """edge：转换幅度、方向、10–90% 宽度、最大局部斜率。"""
+    """Measure amplitude, direction, 10–90% width and maximum local slope."""
     x, y = _finite_xy(wl, refl)
     win = win or max(0.16, center * 0.18)
     m = (x >= center - win) & (x <= center + win)
@@ -132,7 +124,7 @@ def edge_geometry(wl, refl, center, win=None):
     lo, hi = float(yy.min()), float(yy.max())
     if hi - lo <= 1e-9:
         raise ValueError('edge amplitude too small')
-    # 用全局高/低点定转换方向；落在 center 两侧时最稳定。
+    # Infer direction from the extrema, preferably on opposite sides of the centre.
     left_med = float(np.median(yy[:max(ic, 1)]))
     right_med = float(np.median(yy[min(ic + 1, len(yy) - 1):]))
     delta = right_med - left_med
@@ -140,7 +132,7 @@ def edge_geometry(wl, refl, center, win=None):
     lo10, hi90 = lo + 0.1 * (hi - lo), lo + 0.9 * (hi - lo)
     slopes = np.diff(yy) / np.diff(xx)
     islope = int(np.argmin(slopes) if direction == 'falling' else np.argmax(slopes))
-    # 10–90% 宽度必须取最大斜率点所在的同一段转换，不能跨窗口两端取极值。
+    # Measure the 10–90% width on the transition containing the steepest slope.
     if direction == 'falling':
         left_candidates = np.where(yy[:islope + 1] >= hi90)[0]
         right_candidates = np.where(yy[islope + 1:] <= lo10)[0]
@@ -165,7 +157,7 @@ def edge_geometry(wl, refl, center, win=None):
 
 
 def trend_geometry(wl, refl, start, direction, interval=None, win=None):
-    """downturn/upturn/flat/saturation/transmission 的趋势向量。"""
+    """Characterize a rising, falling, flat, saturated or transmitting segment."""
     x, y = _finite_xy(wl, refl)
     if interval:
         a, b = interval
@@ -196,7 +188,7 @@ def trend_geometry(wl, refl, start, direction, interval=None, win=None):
 
 
 def peak_geometry(wl, refl, center, win=None):
-    """peak：局部最大、显著度、半峰宽、对称性。"""
+    """Measure a local maximum, prominence, width at half height and symmetry."""
     x, y = _finite_xy(wl, refl)
     win = win or max(0.06, center * 0.05)
     m = (x >= center - win) & (x <= center + win)
@@ -224,7 +216,7 @@ def peak_geometry(wl, refl, center, win=None):
 
 
 def absence_geometry(wl, refl, center, interval=None):
-    """负诊断：目标区内 CR 最大下凹低于阈值，不输出正向带。"""
+    """Test whether the maximum depression stays below the absence threshold."""
     x, y = _finite_xy(wl, refl)
     if interval:
         m = (x >= min(interval)) & (x <= max(interval))
@@ -248,7 +240,7 @@ def absence_geometry(wl, refl, center, interval=None):
 
 
 def ratio_geometry(wl, refl, pair, win=0.06):
-    """ratio：双带深度比值。窄窗分别求全边界肩深度，返回双带深度与实测比值。"""
+    """Measure both narrow-window depths and their ratio."""
     x, y = _finite_xy(wl, refl)
     depths = []
     for c in pair:
@@ -267,7 +259,7 @@ def ratio_geometry(wl, refl, pair, win=0.06):
 
 
 def characterize_feature(wl, refl, entry, source=None):
-    """corpus v3 entry → 统一可计算特征向量。"""
+    """Convert a corpus feature into a typed measurement vector."""
     typ = entry.get('feature_type', 'band')
     center = float(entry['wavelength'])
     interval = entry.get('interval')
@@ -318,11 +310,8 @@ def characterize_feature(wl, refl, entry, source=None):
 
 
 def _combine(*parts):
-    """多分量证据合成：缺失分量按 0 计，总分母不变。
-
-    证据不足时得分自然降低，而不是抛 TypeError 或把缺失当满分——
-    真值库有 42 条特征缺 width，旧的 0.5*a + 0.5*b 写法会直接崩溃。
-    """
+    """Count missing components as zero with a fixed denominator to reflect incomplete
+    evidence."""
     vals = [p for p in parts if p is not None]
     if not vals:
         return None
@@ -330,7 +319,7 @@ def _combine(*parts):
 
 
 def modifier_scores(vector, modifiers):
-    """专家修饰词 ↔ 几何阈值的逐项证据。"""
+    """Compare each expert modifier with its geometric threshold."""
     out = {}
     if not vector:
         return out
@@ -387,7 +376,7 @@ def _score_near(x, target, tol):
 
 
 def semantic_phrase(entry, vector):
-    """把 entry 与计算向量合成为专家式短语。"""
+    """Combine an entry and its measurements into a descriptive phrase."""
     typ = entry.get('feature_type', 'band')
     wl = entry.get('wavelength')
     mods = entry.get('modifiers', [])
@@ -428,7 +417,7 @@ def semantic_phrase(entry, vector):
 
 
 def computed_phrase(entry, vector, scores):
-    """只保留有几何证据（score ≥ 0.5）的修饰词，形成计算语义。"""
+    """Keep descriptors with geometric support of at least 0.5."""
     mods = [m for m, s in scores.items()
             if s.get('score') is not None and s['score'] >= 0.5]
     e = dict(entry)

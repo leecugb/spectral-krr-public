@@ -1,0 +1,181 @@
+{
+  "typed_v2": {
+    "path": "reports/goethite-typed-v2-official/evaluations.json",
+    "status": "satisfied",
+    "state": "same_record_1.4_and_1.9_absorptions_qualified",
+    "scope": [
+      "muscovite"
+    ],
+    "missing": [],
+    "record_detail": {
+      "record": "splib07a_Goethite_MPCMA2-C_M-Crsgrad2_BECKb_AREF.txt",
+      "sensor": "BECK",
+      "same_record_coverage": true,
+      "components": {
+        "1.4": {
+          "status": "ok",
+          "band_pos": 1.4135,
+          "depth": 0.04585,
+          "position_compatible": true
+        },
+        "1.9": {
+          "status": "ok",
+          "band_pos": 1.905,
+          "depth": 0.0546,
+          "position_compatible": true
+        }
+      },
+      "qualified_absorption_pair": true,
+      "noise_multiplier": 3.0,
+      "center_tolerance_um": 0.02
+    }
+  },
+  "constrained_v6": {
+    "path": "reports/fingerprint-reasoning-goethite-v6/official_constrained_final/evaluations.json",
+    "status": "satisfied",
+    "state": "hydroxyl_only_candidate_1.4_with_qualified_1.9_non_detection",
+    "scope": [
+      "muscovite"
+    ],
+    "missing": [],
+    "record_detail": {
+      "record": "splib07a_Goethite_MPCMA2-C_M-Crsgrad2_BECKb_AREF.txt",
+      "sensor": "BECK",
+      "same_record_coverage": true,
+      "components": {
+        "1.4": {
+          "status": "ok",
+          "band_pos": 1.4135,
+          "depth": 0.04585,
+          "position_compatible": true,
+          "geometry_status_before_noise": "ok",
+          "depth_floor": 0.01898106312115191,
+          "qualified_non_detection": false
+        },
+        "1.9": {
+          "status": "noise_level",
+          "band_pos": 1.905,
+          "depth": 0.0546,
+          "position_compatible": true,
+          "geometry_status_before_noise": "ok",
+          "depth_floor": 0.0669816535910319,
+          "qualified_non_detection": true
+        }
+      },
+      "qualified_absorption_pair": false,
+      "water_present_supported": false,
+      "hydroxyl_only_candidate": true,
+      "interpretation": "hydroxyl_only_candidate_1.4_with_qualified_1.9_non_detection",
+      "physical_absence_proven": false,
+      "noise_multiplier": 3.0,
+      "center_tolerance_um": 0.02
+    }
+  },
+  "r1160": {
+    "path": "reports/integrated_reasoning_r1160/run/native_evaluations.json",
+    "status": "evidence_missing",
+    "state": "water_OH_pair_not_evaluable_acquisition_context_missing",
+    "scope": [
+      "muscovite"
+    ],
+    "missing": [
+      "acquisition_context"
+    ],
+    "record_detail": {
+      "record": "splib07a_Goethite_MPCMA2-C_M-Crsgrad2_BECKb_AREF.txt",
+      "sensor": "BECK",
+      "measurement": "AREF",
+      "same_record_coverage": true,
+      "components": {
+        "1.4": {
+          "contiguous_segment": {
+            "left": 0.21310002,
+            "right": 2.9760001,
+            "point_count": 479
+          },
+          "status": "ok",
+          "band_pos": 1.4135,
+          "depth": 0.04585,
+          "position_compatible": true,
+          "geometry_status_before_noise": "ok",
+          "depth_floor": 0.01898106312115191,
+          "qualified_non_detection": false
+        },
+        "1.9": {
+          "contiguous_segment": {
+            "left": 0.21310002,
+            "right": 2.9760001,
+            "point_count": 479
+          },
+          "status": "noise_level",
+          "band_pos": 1.905,
+          "depth": 0.0546,
+          "position_compatible": true,
+          "geometry_status_before_noise": "ok",
+          "depth_floor": 0.0669816535910319,
+          "qualified_non_detection": true
+        }
+      },
+      "qualified_absorption_pair": false,
+      "water_present_supported": false,
+      "hydroxyl_only_candidate": true,
+      "interpretation": "hydroxyl_only_candidate_1.4_with_qualified_1.9_non_detection",
+      "physical_absence_proven": false,
+      "noise_multiplier": 3.0,
+      "center_tolerance_um": 0.02
+    }
+  },
+  "F009_query": {
+    "卡号": "174",
+    "样本": "Goethite MPCMA2-C M-Crsgrad2",
+    "记录": "splib07a_Goethite_MPCMA2-C_M-Crsgrad2_BECKb_AREF.txt",
+    "UID": "F009",
+    "协议": "BECK/AREF/band/endpoint_windows",
+    "参考中心": "2.2650001",
+    "实测中心": "2.2650001",
+    "默认状态": "constraints_not_declared",
+    "测试条件结果": "low_dof_review_required",
+    "通过测试条件": "False"
+  },
+  "query_summary": {
+    "flat_accepted": 0,
+    "default_accepted": 0,
+    "trials": 1064,
+    "records": 316,
+    "excluded_entry_controls": 11,
+    "fixture_for_self_test_only": {
+      "fit_constraint": 0.8,
+      "depth_constraints": [
+        0.01,
+        null
+      ]
+    }
+  },
+  "entrypoint_checks": {
+    "diagnose": [
+      68,
+      32
+    ],
+    "parse": [
+      68,
+      32
+    ],
+    "empty_detector": [
+      68,
+      32
+    ],
+    "frozen_revision": 1103,
+    "skill_detected": 7,
+    "guided_detected": 12,
+    "record": "splib07a_Illite_IMt-1.a_ASDNGb_AREF.txt",
+    "same_ordered_candidates": true
+  },
+  "input_files": {
+    "reports/goethite-typed-v2-official/evaluations.json": "de3ba7dddfe7393cebfb28fbba3390bb35aa179eb8415432a2b91137d71a0ebb",
+    "reports/fingerprint-reasoning-goethite-v6/official_constrained_final/evaluations.json": "9fff2832e072d3a0ea9810117dac612873175768c1ccb8ac5c019554ff841bde",
+    "reports/integrated_reasoning_r1160/run/native_evaluations.json": "e4827fe87360375abce43629816d4909777aa4a819eada27c2a69a72fcc48a2f",
+    "reports/integrated_reasoning_r1160/query/summary.json": "cb750837585a8e9b66972295718d0db493f5dbeb8b227b39ad03bd4497e4fc9e",
+    "reports/integrated_reasoning_r1160/query/self_control.csv": "cad86ba562763ab0d7467a8c60176617007194ad46899c0571d3fefc89c5960e",
+    "reports/clay_structural_r1160/run/native_evaluations.json": "8717dc0515f2bf6902855eeb3ad787e9bd5a55225b3b352e776a50d6b1eba6bd"
+  }
+}

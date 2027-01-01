@@ -1,0 +1,516 @@
+entry,source,level
+Acetylene MTG,attribution:acetylene,1
+Acetylene MTG,attribution:aluminum,1
+Actinolite-Tremolit BR93-22C,attribution:mg_oh,2
+Actinolite-Tremolit BR93-5A,attribution:mg_oh,2
+Actinolite_Dolomite BR93-60B,attribution:actinolite,3
+Albite HS143 Plagioclase,attribution:mica,1
+Almandine WS478 Garnet,attribution:almandine,3
+Alum. 33+ Kaol. 33+ Musc. 33 AMX2,attribution:alunite,3
+Alun0.3+Musc0.4+Pyro0.3 AMX1,attribution:alunite,3
+Alun0.3+Musc0.4+Pyro0.3 AMX1,attribution:muscovite,1
+Alun0.3+Musc0.4+Pyro0.3 AMX1,attribution:pyrophyllite,1
+Alun366+.50PyroPYS1A GDS222,attribution:alunite,3
+Alun366+.50PyroPYS1A GDS222,attribution:pyrophyllite,3
+Alun_Na+Kaol+Hemat  MV00-11a,attribution:alunite,3
+Alun_Na+Kaol+Hemat  MV00-11a,attribution:hematite,1
+Alunite GDS83 Na63,attribution:alunite,2
+Alunite GDS96 K  Syn (250C),attribution:alunite,3
+Alunite RES-9 Summitv (400C),attribution:kaolinite,1
+Alunite+Dickite  MV99-6-26b,attribution:alunite,3
+Alunite+Dickite  MV99-6-26b,attribution:alunite_dickite,1
+Alunite+Dickite  MV99-6-26b,attribution:dickite,1
+Alunite+Dickite  MV99-6-26b,attribution:iron_oxide,3
+Alunite+Dickite  MV99-6-26b,model:alunite_dickite_truncated_doublet_shoulder,2
+Alunite+Pyrophyl SD1093A,attribution:alunite,3
+Alunite+Pyrophyl SD1093A,attribution:goethite,3
+Alunite+Pyrophyl SD1093A,attribution:pyrophyllite,3
+Alunite0.35K+.65Na CU91-217H,attribution:alunite,3
+Alunite0.35K+.65Na CU91-217H,attribution:alunitek,2
+Alunite0.35K+.65Na CU91-217H,attribution:alunitena,2
+Alunite0.5+Kaol_KGa-1 AMX3,attribution:alunite,3
+Alunite0.66K+.34Na CU91-217A,attribution:alunite,3
+Alunite0.73K+.27Na CU91-217D,attribution:alunite,3
+Alunite_NH4+Jarosite NMNH145596A,attribution:alunite,3
+Alunite_NH4+Jarosite NMNH145596A,attribution:alunite_nh4,3
+Alunite_NH4+Jarosite NMNH145596A,attribution:ammonium,1
+Alunite_NH4+Jarosite NMNH145596A,attribution:jarosite,3
+Ancylite_REE WS321 Darby MT,attribution:ancylite,3
+Ancylite_REE WS321 Darby MT,attribution:pr,1
+Ancylite_REE WS321 Darby MT,attribution:sm,1
+Aragonite GDS1073,attribution:calcite,2
+Aragonite GDS1073,attribution:water_related,3
+Asphalt GDS376 Blck_Road old,attribution:clay,1
+Asphalt GDS376 Blck_Road old,attribution:kaolinite,1
+Asphalt GDS376 Blck_Road old,attribution:mica,1
+Asphalt_Shingle GDS366 Tan,attribution:aggregate,1
+Asphalt_Shingle GDS367 DkGry,attribution:aggregate,2
+Asphalt_Shingle GDS368 Lgray,attribution:aggregate,2
+Asphalt_Tar GDS346 Blck_Roof,attribution:asphalt,1
+Basalt_weathered BR93-43,attribution:augite,1
+Basalt_weathered BR93-43,attribution:calcite,1
+Basalt_weathered BR93-43,attribution:montmorillonite,1
+Beidellite GDS124,attribution:beidellite,1
+Beidellite_montmor_GDS123,attribution:montmorillonite,1
+Biotite-Chlorite_Mx BR93-36A,attribution:biotite,1
+Biotite-Chlorite_Mx BR93-36A,attribution:chlorite,1
+Biotite-Chlorite_Mx BR93-36A,attribution:water,1
+Black_Mn_Coat_Tailings LV95-3,attribution:carbonate,1
+Black_Mn_Coat_Tailings LV95-3,attribution:chlorite,1
+Blue_Efflorescence_Min SU93-300,attribution:cu,1
+Blue_Efflorescence_Min SU93-300,attribution:sulfate,1
+Brick GDS347 Paving Tan,attribution:clay,1
+Brick GDS347 Paving Tan,attribution:mica,1
+Brick GDS349 Paving Red,attribution:clay,1
+Brick GDS349 Paving Red,attribution:hematite,1
+Brick GDS349 Paving Red,attribution:mica,1
+Brick GDS350 Dk Red Building,attribution:hematite,1
+Brick GDS353 Building MedRed,attribution:hematite,1
+Brick GDS353 Building MedRed,attribution:oh_bearing,3
+Brick GDS354 Building Lt Gry,attribution:oh_bearing,3
+Brick GDS355 Paving Dk Gry,attribution:clay,1
+Brick GDS355 Paving Dk Gry,attribution:mica,1
+Buddingtonite+Na-Mont CU93-260B,attribution:buddingtonite,3
+Buddingtonite+Na-Mont CU93-260B,attribution:montmorillonite,1
+Buddingtonite+Na-Mont CU93-260B,attribution:water,1
+Burlap_Fabric GDS430 Brown,attribution:chlorophyll,1
+Burnt_umber GDS811,attribution:adsorbed_water,1
+Cadmium_orange#1 (dk) GDS781,attribution:water,1
+Cadmium_red#2 GDS778,attribution:water,1
+Calcite + Epidote GDS310 - GDS311,attribution:calcite,1
+Calcite + Epidote GDS310 - GDS311,attribution:epidote,3
+Calcite GDS304 75-150um,attribution:calcite,3
+Calcite+Talc PC99-1G,attribution:carbonate,1
+Calcite+Talc PC99-1G,attribution:talc,3
+Calcite.7+Kaolwxl.3 AMX9,attribution:calcite,1
+Calcite.7+Kaolwxl.3 AMX9,attribution:kaolinite,3
+Calcite.80wt+Kaol_CM9 GDS213,attribution:calcite,1
+Calcite.80wt+Kaol_CM9 GDS213,attribution:kaolinite,3
+Calcite_REE-bearing WS319a,attribution:calcite,2
+Cardboard GDS371 Brn Corgted,attribution:cellulose,1
+Cedar_Shake GDS360 H Weamoss,attribution:cellulose,1
+Cedar_Shake GDS360 H Weamoss,attribution:chlorophyll,1
+Cedar_Shake GDS360 H Weamoss,attribution:lignin,1
+Cedar_Shake GDS360 H Weamoss,attribution:water,1
+Cement WTC01-37A,attribution:gypsum,3
+Chalcedony CU91-6A,attribution:chalcedony,1
+Chalcedony CU91-6A,attribution:si_oh,1
+Chalcedony CU91-6A,attribution:structural_water,1
+Chalcedony CU91-6A,model:chalcedony_opal_overlap_shoulder,1
+Cheatgrass ANPC1 field calib,attribution:cellulose,1
+Cheatgrass ANPC1 field calib,attribution:lignin,1
+Cheatgrass ANPC1 field calib,attribution:organic,1
+Cheatgrass ANPC1 field calib,attribution:water,1
+Chlor+Goethite CU93-4B Phyl,attribution:chlorite,3
+Chlor+Goethite CU93-4B Phyl,attribution:goethite,1
+Chlor+Goethite CU93-4B Phyl,attribution:muscovite,1
+Chlorite + Calcite  GDS315 - GDS316,attribution:calcite,1
+Chlorite + Calcite  GDS315 - GDS316,attribution:chlorite,3
+Chlorite + Epidote  GDS317 - GDS318,attribution:chlorite,3
+Chlorite + Epidote  GDS317 - GDS318,attribution:epidote,3
+"Chlorite + Epidote + Calcite GDS312 - GDS314, GDS319",attribution:calcite,1
+"Chlorite + Epidote + Calcite GDS312 - GDS314, GDS319",attribution:chlorite,3
+"Chlorite + Epidote + Calcite GDS312 - GDS314, GDS319",attribution:epidote,3
+"Chlorite + Epidote + Calcite GDS312 - GDS314, GDS319",attribution:fe_related,3
+Chlorite HS197.3B,attribution:chlorite,3
+Chlorite HS197.3B,attribution:water_bearing,1
+Chlorite Phyllite CU91-238A,attribution:chlorite,3
+Chlorite Phyllite CU91-238A,attribution:muscovite,1
+Chlorite+Muscovite CU93-65A,attribution:al_rich,1
+Chlorite+Muscovite CU93-65A,attribution:chlorite,3
+Chlorite+Muscovite CU93-65A,attribution:muscovite,1
+Chlorite+Muscovite CU93-65A,model:chlorite_fe_saturation_charge_transfer_peak,3
+Chlorite-Serpentine BR93-22B,attribution:chlorite,3
+Chlorite-Serpentine BR93-22B,attribution:serpentine,3
+Chrysotile_Gneiss ML99-12A,attribution:chrysotile,3
+Chrysotile_Gneiss ML99-12A,attribution:fe_related,1
+Chrysotile_Gneiss ML99-12A,attribution:mg_oh,1
+Chrysotile_Gneiss ML99-12C,attribution:chrysotile,3
+Chrysotile_Gneiss ML99-12C,attribution:mg_oh,1
+Coated_Steel_Girder WTC01-8,attribution:chrysotile,3
+Coated_Steel_Girder WTC01-8,attribution:dust_suppressant_oil,2
+Dickite + others CU91-219B,attribution:dickite,3
+Dolomite ML97-3 Ferroan,attribution:c_o,1
+Dolomite+Calcite+Talc PC99-1E,attribution:carbonate,1
+Dolomite+Calcite+Talc PC99-1E,attribution:talc,1
+Epidote BR93-33a,attribution:epidote,3
+Epidote GDS301 75-150um,attribution:epidote,3
+Europium_Oxide GDS33,attribution:europium,2
+Europium_Oxide GDS33,attribution:neodymium,1
+Forsterite AZ-01 ASU,attribution:olivine,1
+GadoliniumNitrateH20 12917,attribution:water,2
+Goeth+qtz.5+Jarosite.5 AMX11,attribution:jarosite,3
+Goethite GDS134,attribution:goethite,3
+Goethite GDS134,attribution:oh_bearing,1
+Goethite MPCMA2-B FineGr adj,attribution:goethite,3
+Goethite MPCMA2-B FineGr adj,attribution:muscovite,3
+Goethite MPCMA2-C M-Crsgrad2,attribution:goethite,3
+Goethite MPCMA2-C M-Crsgrad2,attribution:jarosite,1
+Goethite MPCMA2-C M-Crsgrad2,attribution:muscovite,3
+Goethite Phyllite CU91-236A,attribution:goethite,3
+Goethite Phyllite CU91-236A,attribution:kaolinite,3
+Goethite0.02+Quartz GDS240,attribution:goethite,3
+Goethite_Thin_Film WS222,attribution:fe_related,3
+Goethite_Thin_Film WS222,attribution:goethite,3
+Gyp+jar+ill BRCM1 Marysvale,attribution:gypsum,3
+Gyp+jar+ill BRCM1 Marysvale,attribution:illite,3
+Gyp+jar+ill BRCM1 Marysvale,attribution:jarosite,3
+Gyp.4+jr20+msc.2+dickite 2  AMX23,attribution:dickite,3
+Gyp.4+jr20+msc.2+dickite 2  AMX23,attribution:gypsum,3
+Gyp.4+jr20+msc.2+dickite 2  AMX23,attribution:jarosite,3
+Gyp.4+jr20+msc.2+dickite 2  AMX23,attribution:muscovite,3
+Gyps_Jaro_Musc AMX24,attribution:gypsum,3
+Gyps_Jaro_Musc AMX24,attribution:jarosite,3
+Gyps_Jaro_Musc AMX24,attribution:muscovite,1
+Halloysite + others CU91-242D,attribution:alunite,3
+Halloysite + others CU91-242D,attribution:halloysite,2
+Hematite_Coatd_Qtz BR93-25B,attribution:hematite,3
+Hematite_Coatd_Qtz BR93-25B,attribution:kaolinite,1
+Hematite_Coatd_Qtz BR93-25B,attribution:muscovite,1
+Hematite_Coatd_Qtz BR93-34C,attribution:clay,1
+Hematite_Coatd_Qtz BR93-34C,attribution:hematite,3
+Hematite_Coatd_Qtz BR93-34C,attribution:mica,1
+Hematite_Coatd_Qtzt BR93-25A,attribution:hematite,3
+Hematite_Coatd_Qtzt BR93-25A,attribution:kaolinite,1
+Hematite_Coatd_Qtzt BR93-25A,attribution:muscovite,1
+Hematite_Coatd_Qtzt BR93-25C,attribution:hematite,2
+Hematite_Coatd_Qtzt BR93-25C,attribution:kaolinite,1
+Hematite_Coatd_Qtzt BR93-25C,attribution:muscovite,1
+Hematite_Thin_Film GDS27,attribution:fe_related,3
+Hematite_Thin_Film GDS27,attribution:hematite,3
+Hematitic Alt. Tuff CU91-223,attribution:hematite,1
+Hematitic Alt. Tuff CU91-223,attribution:kaolinite,3
+Hydrated Volcanic Glass CU01-4A,attribution:cristobalite,1
+Hydrated Volcanic Glass CU01-4A,attribution:nontronite,1
+Hydrated Volcanic Glass CU01-4A,attribution:opal,1
+Hydrated Volcanic Glass CU01-4A,attribution:si_oh,1
+Illite CU00-5B Hi-Al+Quartz,attribution:illite,3
+Illite CU00-5B Hi-Al+Quartz,attribution:muscovite,3
+Illite IMt-1,attribution:illite,3
+Illite IMt-1,model:illite_imt1_fe_rich_model,3
+Iron oxide_#4820 GDS782,attribution:hematite,3
+Iron_oxide GDS810 (Mars) blk,attribution:magnetite,3
+Italian_burnt_sienna GDS812,attribution:clay,3
+Italian_burnt_sienna GDS812,attribution:hematite,3
+Italian_burnt_sienna GDS812,attribution:jarosite,3
+Italian_burnt_sienna GDS812,attribution:montmorillonite,3
+Italian_nat_sienna GDS805,attribution:clay,3
+Italian_nat_sienna GDS805,attribution:goethite,3
+Italian_nat_sienna GDS805,attribution:kaolinite,3
+Italian_nat_sienna GDS805,attribution:montmorillonite,3
+Jarosite GDS635 Na Cyprus,attribution:na_jarosite,3
+Jarosite GDS636 K Pena,attribution:k_jarosite,3
+Jarosite GDS732 K 200CSyn6hr,attribution:jarosite,3
+Jarosite GDS98 K 90C Syn,attribution:jarosite,1
+Jarosite on Alt. Rhyolite CU91-20A,attribution:jarosite,3
+Jarosite_Thin_Film GDS243,attribution:fe_related,3
+Jarosite_Thin_Film GDS243,attribution:jarosite,3
+Jarosite_on_Qtzite BR93-34A2,attribution:jarosite,3
+Jarosite_on_Qtzite BR93-34A2,attribution:muscovite,3
+K-Alunite CU91-217G1 High Temp?,attribution:alunite,3
+K-Alunite CU98-5C Intermd. Temp?,attribution:alunite,1
+Kalun+kaol+gth mv2-ar3,attribution:alunite,3
+Kalun+kaol+gth mv2-ar3,attribution:goethite,3
+Kalun+kaol+gth mv2-ar3,attribution:kaolinite,3
+Kaol+Musc_intimate CU93-5C,attribution:kaolinite,3
+Kaol+Musc_intimate CU93-5C,attribution:muscovite,2
+Kaol+Musc_intimate CU93-5C,model:kaolinite_muscovite_slope_break_superposition,3
+Kaol.5+MuscCU91-250A AMX13,attribution:kaolinite,1
+Kaol.5+MuscCU91-250A AMX13,attribution:muscovite,1
+Kaol_Wxl+0.5Musc_Ruby AMX12,attribution:kaolinite,1
+Kaol_Wxl+0.5Musc_Ruby AMX12,attribution:muscovite,1
+Kaolwxl.75+Alun_HS295 AMX14,attribution:alunite,1
+Lawn_Grass GDS91 Shifts,attribution:liquid_water,3
+Lawn_Grass GDS91 green,attribution:chlorophyll,1
+Lawn_Grass GDS91 green,attribution:liquid_water,3
+Lepidocrocite GDS80 (Syn),attribution:lepidocrocite,3
+Lepidolite NMNH105541,attribution:lepidolite,2
+Limestone CU02-11A,attribution:calcite,1
+Magnesite+Hydromagnesite HS47,attribution:hydromagnesite,1
+Magnesite+Hydromagnesite HS47,attribution:structural_water,1
+Margarite GDS106,attribution:chlorite,1
+MedHi Al-muscovite +others CU91-252D,attribution:clinochlore,1
+MedHi Al-muscovite +others CU91-252D,attribution:goethite,2
+MedHi Al-muscovite +others CU91-252D,attribution:jarosite,1
+MedHi Al-muscovite +others CU91-252D,attribution:muscovite,3
+Medlow Al-muscovite CU91-250A,attribution:iron_oxide,3
+Medlow Al-muscovite CU91-250A,attribution:muscovite,3
+Meionite WS700,attribution:analcime,1
+Microcline HS103 Feldspar,attribution:anorthite,1
+Microcline HS103 Feldspar,attribution:kaolin_group,1
+Microcline HS103 Feldspar,attribution:water,1
+Microcline HS151 Feldspar,attribution:montmorillonite,1
+Microcline HS151 Feldspar,attribution:muscovite,1
+Microcline NMNH135231,attribution:chlorophyll,1
+Microcline NMNH135231,attribution:organic,1
+Montmorill+TCE SWy saturated,attribution:organic,3
+Montmorill+Trichlor SWy 1ml,attribution:organic,3
+Montmorill+Unleaded_Gas SWy,attribution:gasoline,3
+Montmorillonite-Na + others CU93-52A,attribution:adsorbed_water,1
+Montmorillonite-Na + others CU93-52A,attribution:calcite,1
+Montmorillonite-Na + others CU93-52A,attribution:fe_absorption,1
+Montmorillonite-Na + others CU93-52A,attribution:montmorillonite,1
+Montmorillonite-Na + others CU93-52A,attribution:muscovite,1
+Montmorillonite-Na + others CU93-52A,attribution:structural_water,1
+Muscov+Jaros CU93-314 coating,attribution:jarosite,3
+Muscov+Jaros CU93-314 coating,attribution:jarosite_absorption_with_cr_minimum_at_1_5280_m_depth_0_009_endpoint_width_0_064_m,1
+Muscov+Jaros CU93-314 coating,attribution:jarosite_fe_absorptions,1
+Muscov+Jaros CU93-314 coating,attribution:muscovite,3
+Muscovite CU98-8H low-Al + quartz,attribution:goethite,3
+Muscovite CU98-8H low-Al + quartz,attribution:muscovite,3
+Muscovite GDS108,attribution:muscovite,3
+Muscovite+Chlorite CU91-253D,attribution:al_rich,1
+Muscovite+Chlorite CU91-253D,attribution:chlorite,2
+Muscovite+Chlorite CU91-253D,attribution:muscovite,1
+Nanohematite BR93-34B2,attribution:hematite,3
+Nanohematite BR93-34B2,attribution:muscovite,2
+Natural_umber GDS809 (raw),attribution:goethite,3
+Natural_umber GDS809 (raw),attribution:manganese_oxide,1
+Natural_umber GDS809 (raw),attribution:montmorillonite,3
+Nontronite + others CU00-13A,attribution:fe_sulfide,1
+Nontronite + others CU00-13A,attribution:ferrouginous_smectite,1
+Nontronite + others CU00-13A,attribution:nontronite,3
+Oil_Water_Benzene   DWH10-3,attribution:benzene,1
+Olivine KI3054 Fo66,attribution:alteration,1
+Olivine KI3054 Fo66,attribution:hydrated_alteration,2
+Opalized Tuff CU00-15E,attribution:cristobalite,1
+Opalized Tuff CU00-15E,attribution:opal,1
+Opalized Tuff CU00-15E,attribution:si_oh,1
+Painted_Aluminum GDS333 LgGr,attribution:organic,2
+Phlogopite_Sand_Mix BR93-20,attribution:chlorite,1
+Phlogopite_Sand_Mix BR93-20,attribution:phlogopite,1
+Pigeonite HS199,attribution:contaminant,3
+Pigeonite HS199,attribution:mn,1
+Pigeonite HS199,attribution:pigeonite,1
+Plastic_HDPE GDS391 Blu-Grn,attribution:pigment,1
+Plastic_Pipe GDS344 Blue,attribution:pigment,1
+Plywood GDS365 Fresh Pine,attribution:cellulose,3
+Plywood GDS365 Fresh Pine,attribution:other_wood_components,3
+Plywood GDS365 Fresh Pine,attribution:water,3
+Polystyrene GDS345 BluInsul,attribution:pigment,1
+Pyrite GDS483,attribution:pyrite,2
+Pyrite LV95-6A on Tail,attribution:pyrite,1
+Pyrophyl.50+Ca-Mont.50 AMX16,attribution:montmorillonite,3
+Pyrophyl.50+Ca-Mont.50 AMX16,attribution:pyrophyllite,3
+Pyroxene Basalt CU01-20A,attribution:hydrated,2
+Pyroxene Basalt CU01-20A,attribution:pyroxene,1
+Quartz HS32,attribution:si_oh,1
+Red_Coated_Algae_Water RCAW1,attribution:chlorophyll,1
+Renyolds_Tnl_Sludge SM93-15,attribution:water,3
+Richterite NMNH150800 HCl,attribution:richterite,3
+Roofing_Felt GDS377 Black,attribution:cellulose,2
+Sanidine+albite NMNH103200,attribution:contaminant,3
+Sepiolite SepSp-1.AcB,attribution:sepiolite,1
+Serpentine HS8,attribution:serpentine,3
+Serpentine HS8,model:serpentine_serpentinization_with_possible_carbonation,1
+Sodium_Sulfate JT1-3989,attribution:hydroxyl_bearing,2
+Spessartine NMNH14143 Garnet,attribution:hydroxyl_bearing,1
+Spessartine NMNH14143 Garnet,attribution:mica,1
+Spessartine WS481 Garnet,attribution:hydroxyl_bearing,2
+Spodumene HS210,attribution:muscovite,3
+Spodumene HS210,attribution:spodumene,1
+Stonewall Playa Dry Mud Field,attribution:adsorbed_water,1
+Stonewall Playa Dry Mud Field,attribution:calcite,1
+Stonewall Playa Dry Mud Field,attribution:montmorillonite,1
+Stonewall Playa Dry Mud Field,attribution:muscovite,1
+Stonewall Playa Dry Mud Field,attribution:structural_water,1
+Talc WS659,attribution:talc,3
+Terra_Pozzuoli GDS806,attribution:gypsum,3
+Terra_Pozzuoli GDS806,attribution:hematite,3
+Terra_Pozzuoli GDS806,attribution:montmorillonite,3
+Thenardite HS450,attribution:hydroxyl_bearing,2
+Titanium_dioxide GDS798 TiO2,attribution:water,3
+Ultramarine GDS791 sy vdark,attribution:kaolinite,1
+Uvarovite NMNH106661 Garnet,attribution:cr,2
+Uvarovite NMNH106661 Garnet,attribution:hydroxyl,1
+Uvarovite NMNH106661 Garnet,attribution:uvarovite,2
+Venetian_red GDS783,attribution:gypsum,3
+Vermiculite ALB006CH01 ex,attribution:hydrobiotite,2
+Vermiculite ALB006CH01 ex,attribution:phlogopite,1
+Vermiculite ALB006CH01 ex,attribution:vermiculite,2
+Vermiculite ALB22SC00 exp,attribution:hydrobiotite,2
+Vermiculite ALB22SC00 exp,attribution:phlogopite,1
+Vermiculite ALB22SC00 exp,attribution:vermiculite,2
+Vermiculite ALB23SC00 exp,attribution:hydrobiotite,3
+Vermiculite ALB23SC00 exp,attribution:phlogopite,3
+Vermiculite ALB23SC00 exp,attribution:vermiculite,3
+Vermiculite GDS327 expanded,attribution:hydrobiotite,3
+Vermiculite GDS327 expanded,attribution:phlogopite,3
+Vermiculite GDS327 expanded,attribution:vermiculite,3
+Vermiculite GDS332 expanded,attribution:hydrobiotite,3
+Vermiculite GDS332 expanded,attribution:phlogopite,3
+Vermiculite GDS332 expanded,attribution:vermiculite,3
+Vermiculite GDS445 expanded,attribution:hydrobiotite,3
+Vermiculite GDS445 expanded,attribution:phlogopite,3
+Vermiculite GDS445 expanded,attribution:vermiculite,3
+Vermiculite GDS450 expanded,attribution:hydrobiotite,3
+Vermiculite GDS450 expanded,attribution:phlogopite,3
+Vermiculite GDS450 expanded,attribution:vermiculite,3
+Vermiculite GDS453 expanded,attribution:hydrobiotite,3
+Vermiculite GDS453 expanded,attribution:phlogopite,3
+Vermiculite GDS453 expanded,attribution:vermiculite,3
+Vermiculite GDS455 expanded,attribution:hydrobiotite,3
+Vermiculite GDS455 expanded,attribution:phlogopite,3
+Vermiculite GDS455 expanded,attribution:vermiculite,3
+Vermiculite GDS460 expanded,attribution:hydrobiotite,3
+Vermiculite GDS460 expanded,attribution:phlogopite,3
+Vermiculite GDS460 expanded,attribution:vermiculite,3
+Vermiculite GDS626 expanded,attribution:hydrobiotite,3
+Vermiculite GDS626 expanded,attribution:phlogopite,3
+Vermiculite GDS626 expanded,attribution:vermiculite,3
+Vermiculite GDS627 expanded,attribution:hydrobiotite,2
+Vermiculite GDS627 expanded,attribution:phlogopite,1
+Vermiculite GDS627 expanded,attribution:vermiculite,2
+Vermiculite GDS628 expandOre,attribution:hydrobiotite,3
+Vermiculite GDS628 expandOre,attribution:phlogopite,3
+Vermiculite GDS628 expandOre,attribution:vermiculite,3
+Vermiculite GDS629 expanded,attribution:hydrobiotite,3
+Vermiculite GDS629 expanded,attribution:phlogopite,3
+Vermiculite GDS629 expanded,attribution:vermiculite,3
+Vermiculite GDS631 expanded,attribution:hydrobiotite,3
+Vermiculite GDS631 expanded,attribution:phlogopite,3
+Vermiculite GDS631 expanded,attribution:vermiculite,3
+Vermiculite GDS649 expanded,attribution:hydrobiotite,3
+Vermiculite GDS649 expanded,attribution:phlogopite,3
+Vermiculite GDS649 expanded,attribution:vermiculite,3
+Vermiculite GDS650 expanded,attribution:hydrobiotite,3
+Vermiculite GDS650 expanded,attribution:phlogopite,3
+Vermiculite GDS650 expanded,attribution:vermiculite,3
+Vermiculite GDS651 expanded,attribution:hydrobiotite,2
+Vermiculite GDS651 expanded,attribution:phlogopite,1
+Vermiculite GDS651 expanded,attribution:vermiculite,2
+Vermiculite GDS652 expanded,attribution:hydrobiotite,3
+Vermiculite GDS652 expanded,attribution:phlogopite,3
+Vermiculite GDS652 expanded,attribution:vermiculite,3
+Vermiculite GDS653 expanded,attribution:hydrobiotite,2
+Vermiculite GDS653 expanded,attribution:phlogopite,1
+Vermiculite GDS653 expanded,attribution:vermiculite,2
+Vermiculite GDS663 expanded,attribution:hydrobiotite,3
+Vermiculite GDS663 expanded,attribution:phlogopite,3
+Vermiculite GDS663 expanded,attribution:vermiculite,3
+Vermiculite GDS700 expanded,attribution:hydrobiotite,3
+Vermiculite GDS700 expanded,attribution:phlogopite,3
+Vermiculite GDS700 expanded,attribution:vermiculite,3
+Vermiculite GDS701 expanded,attribution:hydrobiotite,3
+Vermiculite GDS701 expanded,attribution:phlogopite,3
+Vermiculite GDS701 expanded,attribution:vermiculite,3
+Vermiculite GDS823 expanded,attribution:hydrobiotite,2
+Vermiculite GDS823 expanded,attribution:phlogopite,1
+Vermiculite GDS823 expanded,attribution:vermiculite,2
+Vermiculite GDS836 expanded,attribution:hydrobiotite,3
+Vermiculite GDS836 expanded,attribution:phlogopite,3
+Vermiculite GDS836 expanded,attribution:vermiculite,3
+Vermiculite GDS847 expanded,attribution:hydrobiotite,2
+Vermiculite GDS847 expanded,attribution:phlogopite,1
+Vermiculite GDS847 expanded,attribution:vermiculite,2
+Vermiculite GDS850 expanded,attribution:hydrobiotite,2
+Vermiculite GDS850 expanded,attribution:phlogopite,1
+Vermiculite GDS850 expanded,attribution:vermiculite,2
+Vermiculite GDS876,attribution:hydrobiotite,3
+Vermiculite GDS876,attribution:phlogopite,3
+Vermiculite GDS876,attribution:vermiculite,3
+Vermiculite GDS886 expanded,attribution:hydrobiotite,3
+Vermiculite GDS886 expanded,attribution:phlogopite,3
+Vermiculite GDS886 expanded,attribution:vermiculite,3
+Vermiculite GDS887 expanded,attribution:hydrobiotite,3
+Vermiculite GDS887 expanded,attribution:phlogopite,3
+Vermiculite GDS887 expanded,attribution:vermiculite,3
+Vermiculite GDS906 expanded,attribution:hydrobiotite,3
+Vermiculite GDS906 expanded,attribution:phlogopite,3
+Vermiculite GDS906 expanded,attribution:vermiculite,3
+Vermiculite GDS907 expanded,attribution:hydrobiotite,1
+Vermiculite GDS907 expanded,attribution:phlogopite,1
+Vermiculite GDS907 expanded,attribution:vermiculite,1
+Vermiculite GDS908 expanded,attribution:hydrobiotite,3
+Vermiculite GDS908 expanded,attribution:phlogopite,3
+Vermiculite GDS908 expanded,attribution:vermiculite,3
+Vermiculite GDS909 expanded,attribution:hydrobiotite,2
+Vermiculite GDS909 expanded,attribution:phlogopite,1
+Vermiculite GDS909 expanded,attribution:vermiculite,2
+Vermiculite GDS910 expanded,attribution:hydrobiotite,3
+Vermiculite GDS910 expanded,attribution:phlogopite,3
+Vermiculite GDS910 expanded,attribution:vermiculite,3
+Vermiculite GDS911 expanded,attribution:hydrobiotite,3
+Vermiculite GDS911 expanded,attribution:phlogopite,3
+Vermiculite GDS911 expanded,attribution:vermiculite,3
+Vermiculite GDS912 expanded,attribution:hydrobiotite,2
+Vermiculite GDS912 expanded,attribution:phlogopite,1
+Vermiculite GDS912 expanded,attribution:vermiculite,2
+Vermiculite GDS913 expanded,attribution:hydrobiotite,3
+Vermiculite GDS913 expanded,attribution:phlogopite,3
+Vermiculite GDS913 expanded,attribution:vermiculite,3
+Vermiculite GDS914 expanded,attribution:hydrobiotite,2
+Vermiculite GDS914 expanded,attribution:phlogopite,1
+Vermiculite GDS914 expanded,attribution:vermiculite,2
+Vermiculite GDS915 expanded,attribution:hydrobiotite,3
+Vermiculite GDS915 expanded,attribution:phlogopite,3
+Vermiculite GDS915 expanded,attribution:vermiculite,3
+Vermiculite GDS916 expanded,attribution:hydrobiotite,3
+Vermiculite GDS916 expanded,attribution:phlogopite,3
+Vermiculite GDS916 expanded,attribution:vermiculite,3
+Vermiculite GDS917 expanded,attribution:hydrobiotite,3
+Vermiculite GDS917 expanded,attribution:phlogopite,3
+Vermiculite GDS917 expanded,attribution:vermiculite,3
+Vermiculite GDS918 expanded,attribution:hydrobiotite,3
+Vermiculite GDS918 expanded,attribution:phlogopite,3
+Vermiculite GDS918 expanded,attribution:vermiculite,3
+Vermiculite GDS919 expanded,attribution:hydrobiotite,3
+Vermiculite GDS919 expanded,attribution:phlogopite,3
+Vermiculite GDS919 expanded,attribution:vermiculite,3
+Vermiculite GDS920 expanded,attribution:hydrobiotite,3
+Vermiculite GDS920 expanded,attribution:phlogopite,3
+Vermiculite GDS920 expanded,attribution:vermiculite,3
+Vermiculite GDS921 expanded,attribution:hydrobiotite,3
+Vermiculite GDS921 expanded,attribution:phlogopite,3
+Vermiculite GDS921 expanded,attribution:vermiculite,3
+Vermiculite GDS922 expanded,attribution:hydrobiotite,3
+Vermiculite GDS922 expanded,attribution:phlogopite,3
+Vermiculite GDS922 expanded,attribution:vermiculite,3
+Vermiculite GDS923 expanded,attribution:hydrobiotite,2
+Vermiculite GDS923 expanded,attribution:phlogopite,1
+Vermiculite GDS923 expanded,attribution:vermiculite,2
+Vermiculite GDS924 expanded,attribution:hydrobiotite,3
+Vermiculite GDS924 expanded,attribution:phlogopite,3
+Vermiculite GDS924 expanded,attribution:vermiculite,3
+Vermiculite GDS925 expanded,attribution:hydrobiotite,3
+Vermiculite GDS925 expanded,attribution:phlogopite,3
+Vermiculite GDS925 expanded,attribution:vermiculite,3
+Vermiculite Li2UI expanded,attribution:hydrobiotite,3
+Vermiculite Li2UI expanded,attribution:phlogopite,3
+Vermiculite Li2UI expanded,attribution:vermiculite,3
+Vermiculite at1UI expanded,attribution:hydrobiotite,2
+Vermiculite at1UI expanded,attribution:phlogopite,1
+Vermiculite at1UI expanded,attribution:vermiculite,2
+WTC_Dust_Debris WTC01-2,attribution:adsorbed_water,1
+WTC_Dust_Debris WTC01-2,attribution:gypsum,3
+WTC_Dust_Debris WTC01-2,attribution:muscovite,1
+WTC_Dust_Debris WTC01-2,attribution:organic,2
+WTC_Dust_Debris WTC01-2,attribution:portlandite,1
+WTC_Dust_Debris WTC01-2,attribution:structural_water,1
+WTC_Dust_Debris WTC01-2,attribution:water,1
+WTC_Dust_Debris WTC01-28,attribution:adsorbed_water,1
+WTC_Dust_Debris WTC01-28,attribution:gypsum,3
+WTC_Dust_Debris WTC01-28,attribution:muscovite,1
+WTC_Dust_Debris WTC01-28,attribution:organic,2
+WTC_Dust_Debris WTC01-28,attribution:portlandite,1
+WTC_Dust_Debris WTC01-28,attribution:structural_water,1
+WTC_Dust_Debris WTC01-28,attribution:water,1
+White_Crust LV30 starkeyite,attribution:starkeyite,3
+Wollastonite HS348,attribution:hydroxyl_bearing,3
+Wollastonite HS348,attribution:sulfide,1
+Wxl Kaolinite + others CU00-19A,attribution:illite,3
+Wxl Kaolinite + others CU00-19A,attribution:smectite,3
+Wxl Kaolinite + others CU00-19A,attribution:wxl_kaolinite,3
+Wxl Kaolinite + others CU91-200A,attribution:well_crystallized_kaolinite,3
+Yellow_ochre GDS794 Germany,attribution:clay,3
+Yellow_ochre GDS794 Germany,attribution:goethite,3
+Yellow_ochre GDS794 Germany,attribution:organics,2
+Yellow_ochre GDS794 Germany,attribution:other_clay_s,2
+Zinc_oxide GDS807 (ZnO),attribution:adsorbed_water,3
+Zinc_oxide GDS807 (ZnO),attribution:trace_contaminants,3
+Zinc_oxide GDS807 (ZnO),attribution:zno,1
+alunite.5+MuscCU91-250A AMX4,attribution:alunite,3
+alunite.5+MuscCU91-250A AMX4,attribution:muscovite,1
+basalt_fresh BR93-46B,attribution:augite,1
+pyrophyllite+muscovite JH_PYRM1,attribution:muscovite,3
+pyrophyllite+muscovite JH_PYRM1,attribution:pyrophyllite,3

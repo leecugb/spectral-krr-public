@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""全谱自动解释：检测 → 逐带解释 → 候选聚合 → 报告"""
+"""Detect bands, interpret individual observations and aggregate candidates into a spectrum
+report."""
 import numpy as np
 
 from .detect import detect_bands
@@ -10,7 +11,8 @@ from .similarity import rank_similar
 
 
 def load_spectrum(path):
-    """读两列文本谱（波长µm 反射率），支持 csv/tsv/txt；跳过注释与表头行"""
+    """Read wavelength and reflectance columns from CSV, TSV or plain text, skipping comments
+    and headers."""
     rows = []
     for line in open(path, encoding='utf-8', errors='replace'):
         line = line.strip()
@@ -28,9 +30,9 @@ def load_spectrum(path):
     if data.ndim != 2 or data.shape[1] < 2:
         raise ValueError(f'{path}: 需要两列（波长 反射率）')
     wl, refl = data[:, 0], data[:, 1]
-    if np.nanmedian(wl) > 100:          # 若给的是 nm，转 µm
+    if np.nanmedian(wl) > 100:          # Convert wavelengths from nm to µm when needed.
         wl = wl / 1000
-    if np.nanmedian(refl) > 10:         # 若给的是百分反射率，转 0-1
+    if np.nanmedian(refl) > 10:         # Convert percent reflectance to a fraction.
         refl = refl / 100
     order = np.argsort(wl)
     return wl[order], refl[order]
@@ -38,15 +40,13 @@ def load_spectrum(path):
 
 def analyze_spectrum(wl, refl, kb=None, depth_min=0.02, noise_std=None,
                      wl_min=0.30, wl_max=2.50, exclude_entry=None):
-    """全谱分析，返回结构化报告。
-
-    exclude_entry：库内自评时传入查询样本的 entry，相似度检索随之留一排除（防自匹配）。
-    """
+    """Return a structured report. Pass the query entry as exclude_entry for leave-one-out
+    retrieval."""
     kb = kb or BandKB()
     bands = detect_bands(wl, refl, depth_min=depth_min, noise_std=noise_std,
                          wl_min=wl_min, wl_max=wl_max)
     band_reports = [explain_band(b['center'], kb=kb) for b in bands]
-    # 把带参数并入解释
+    # Attach measured parameters to each interpretation.
     for b, r in zip(bands, band_reports):
         r.update({'depth': b['depth'], 'width': b['width'], 'reliable': b['reliable']})
     ranked = rank_candidates(bands, kb=kb)
@@ -63,7 +63,7 @@ def analyze_spectrum(wl, refl, kb=None, depth_min=0.02, noise_std=None,
 
 
 def format_report(rep, path=None):
-    """markdown 报告"""
+    """Format the report as Markdown."""
     L = []
     L.append(f"# 光谱分析报告{'（' + str(path) + '）' if path else ''}\n")
     L.append(f"检测到 **{rep['n_bands']}** 个吸收带（0.3–2.5 µm，CR 深度阈限）。\n")

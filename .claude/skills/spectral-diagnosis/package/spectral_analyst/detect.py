@@ -1,22 +1,19 @@
 # -*- coding: utf-8 -*-
-"""全谱多带检测：重叠滑窗 CR → 局部最小 → 深度/可靠判据 → 聚类
-
-要点（skill 规则 2/4 与 Clark §6.3 除法规则）：
-- 重叠窗口（stride = window/3）：带被某窗口截断时会在相邻窗口完整出现
-- 全谱数据边界 window/2 内的带剔除（带肩被数据范围截断，深度不可靠）
-"""
+"""Detect absorptions in overlapping continuum-removed windows, check depth and reliability,
+then cluster nearby minima."""
 import numpy as np
 
 
 def _cr(y):
-    """逐点凸包连续统（线性分段），返回 CR 谱；退化段返回原值"""
+    """Divide by the piecewise linear upper hull. Return the original values for a degenerate
+    segment."""
     x = np.arange(len(y), dtype=float)
     y = np.asarray(y, dtype=float)
     finite = np.isfinite(y)
     if finite.sum() < 3:
         return np.ones_like(y)
     pts = sorted(zip(x[finite], y[finite]))
-    # 上凸壳（Andrew 单调链）
+    # Upper convex hull using Andrew's monotone chain.
     upper = []
     for p in pts:
         while len(upper) >= 2 and _cross(upper[-2], upper[-1], p) >= 0:
@@ -32,10 +29,8 @@ def _cross(o, a, b):
 
 def detect_bands(wl, refl, window=0.150, depth_min=0.02, noise_std=None,
                  wl_min=0.30, wl_max=2.50):
-    """重叠滑窗检测吸收带。
-
-    返回 [{'center': µm, 'depth': CR深度, 'width': µm, 'reliable': bool}, ...]
-    """
+    """Return each band's centre and width in µm, continuum-removed depth and reliability
+    information."""
     wl = np.asarray(wl, float)
     refl = np.asarray(refl, float)
     ok = np.isfinite(refl) & (refl > 0) & (wl >= wl_min) & (wl <= wl_max)
@@ -65,16 +60,16 @@ def detect_bands(wl, refl, window=0.150, depth_min=0.02, noise_std=None,
         depth = 1.0 - cr[j]
         if depth < thr:
             continue
-        # 窗口边缘：该带会在相邻窗口完整出现，跳过
+        # Skip a window-edge feature that the adjacent window captures in full.
         if j == 0 or j == len(seg) - 1:
             continue
         gi = lo + j
-        # 数据边界 window/2 内：带肩被数据范围截断
+        # A shoulder within half a window of the data boundary can be truncated.
         if (wl[gi] - wl_min < window / 2) or (wl_max - wl[gi] < window / 2):
             continue
         half = np.where(cr <= cr[j] + depth / 2)[0]
         width = float(wl[lo + half[-1]] - wl[lo + half[0]]) if len(half) else np.nan
-        # 不对称度：左/右半宽比（<1 左陡右缓）
+        # Asymmetry is the left/right half-width ratio. Values below one indicate a steeper left side.
         asym = np.nan
         if len(half) and half[0] < j < half[-1]:
             lw = wl[lo + j] - wl[lo + half[0]]
@@ -82,7 +77,7 @@ def detect_bands(wl, refl, window=0.150, depth_min=0.02, noise_std=None,
             asym = float(lw / rw) if rw > 0 else np.nan
         cands.append((float(wl[gi]), float(depth), width, asym))
 
-    # 聚类：中心 0.015µm 内合并，取最深
+    # Cluster centres within 0.015 µm and retain the deepest minimum.
     cands.sort()
     merged = []
     for c, d, w, a in cands:
@@ -91,7 +86,7 @@ def detect_bands(wl, refl, window=0.150, depth_min=0.02, noise_std=None,
                 merged[-1] = (c, d, w, a)
         else:
             merged.append((c, d, w, a))
-    # 邻带抑制：中心距 < 0.04µm 视为同一带的侧翼分裂，保留最深
+    # Suppress split flanks closer than 0.04 µm by retaining the deepest minimum.
     kept = []
     for c, d, w, a in merged:
         if kept and c - kept[-1][0] < 0.04:

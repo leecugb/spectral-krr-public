@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""单带解释与候选矿物排序"""
+"""Explain single bands and rank mineral candidates."""
 from collections import defaultdict
 
 from .kb import BandKB, TOL_COARSE, TOL_FINE
@@ -8,16 +8,14 @@ NO_QUOTE = '(无原文引文：专家裁定/新建特征)'
 
 
 def _quote(e):
-    """专家原文引文。
-
-    workbench 裁定写回会产生无 quote 的特征行（专家新建/重构，rev 1103 实测 411 条），
-    展示层必须给出明确占位，而不是 KeyError 或伪造引文。
-    """
+    """Return the expert quotation when present. New or reconstructed rows may have no
+    quotation."""
     return e.get('quote') or NO_QUOTE
 
 
 def _dedup_key(e):
-    """候选去重键：同引文合并；无引文条目按 条目+uid+带位 各自独立，避免互相吞并。"""
+    """Merge identical quotations. Identify unquoted evidence by entry, feature ID and
+    position."""
     q = e.get('quote')
     if q:
         return q
@@ -25,15 +23,8 @@ def _dedup_key(e):
 
 
 def explain_band(wl, kb=None, tol=None):
-    """单带解释：机理 → 候选 → 标定 → 质量提醒 → 置信度
-
-    返回 dict:
-      mechanism: [命中机理规则]
-      candidates: [{entry, group, distance, score, quote, chemistry?}]
-      calibrations: [命中定版模型]
-      confidence: 0-100 分项
-      warnings: 质量规则提醒
-    """
+    """Return mechanism matches, candidates, calibration ranges, quality warnings and a
+    confidence score."""
     kb = kb or BandKB()
     tol = tol or TOL_COARSE
     out = {'wavelength': wl}
@@ -64,7 +55,7 @@ def explain_band(wl, kb=None, tol=None):
                 key = q['id'].split('_', 1)[1]
                 if key.lower() in txt.lower():
                     warns.append(q['rule'])
-    # 标定模型关联的黑名单（如 2250 CR 口径 → NMNH83369/SMR-14）
+    # Model exclusions include NMNH83369 and SMR-14 for the 2250 nm CR protocol.
     cal_blacklist = {
         'pos2250_cr': ['blacklist_nmnh', 'blacklist_smr14'],
         'pos2330_raw': ['blacklist_smr15'],
@@ -76,7 +67,7 @@ def explain_band(wl, kb=None, tol=None):
             warns.append(qmap[qid])
     out['warnings'] = list(dict.fromkeys(warns))
 
-    # 置信度（四项各 25 分）
+    # Four confidence components contribute up to 25 points each.
     conf = 0
     parts = []
     if mech:
@@ -97,17 +88,10 @@ def explain_band(wl, kb=None, tol=None):
 def rank_candidates(bands, kb=None, w_evidence=2.0, w_family=2.0, w_chem=0.5,
                     w_shape=0.4, shape_depth_min=0.05, group_agg='sum',
                     generic_penalty=0.15):
-    """多带共现聚合：候选矿物排序。
-
-    规则：
-    - 每带证据预算 ∝ 带深（深带更诊断），带内按条目份额归一（防同族多条目计数爆炸）
-    - 同引文去重（泛化引文列多个波长只按最强命中计一次）
-    - 条目只累计最强 2 条带的贡献（真矿物由 1-2 个诊断带定性；多带泛化匹配是物料特征）
-    - 无任何机理族命中的条目 ×generic_penalty（泛化惩罚）
-    - group_agg='sum'：同组条目分数求和（历史行为，组内样本多者占优）；
-      group_agg='max'：组内最高分 + 0.25×次高分（消除组大小偏差，多带共现语义不变）
-    返回 [{'entry', 'group', 'score', 'hits', 'chemistry?', 'quotes', ...}]
-    """
+    """Allocate each band a depth-weighted budget, normalize entry shares and count each
+    quotation once. Keep the two strongest bands per entry and penalize nonspecific matches.
+    Group aggregation uses either the sum or the best sample plus one quarter of the
+    runner-up."""
     kb = kb or BandKB()
     agg = defaultdict(lambda: {'shares': [], 'hits': [], 'quotes': [], 'family': set()})
     for b in bands:
@@ -118,10 +102,10 @@ def rank_candidates(bands, kb=None, w_evidence=2.0, w_family=2.0, w_chem=0.5,
         tol = max(TOL_COARSE, width / 4)
         fam_kws = [kw for m in kb.mechanism_for(wl) for kw in m.get('keywords', [])]
         hits = kb.near_entries(wl, tol=tol)
-        priors = kb.group_prior_for(wl)     # 组级诊断带命中
+        priors = kb.group_prior_for(wl)     # Match group diagnostic bands.
         if not hits and not priors:
             continue
-        # 同引文去重：保留最强 ev；泛化引文（≥4 波长）降权
+        # Keep the strongest match per quotation and downweight quotations with at least four wavelengths.
         best = {}
         for d, e in hits:
             ev = max(0.0, 1.0 - d / tol)
@@ -144,7 +128,7 @@ def rank_candidates(bands, kb=None, w_evidence=2.0, w_family=2.0, w_chem=0.5,
                 a['hits'].append(wl)
             a['quotes'].append(_quote(e)[:100])
             a.setdefault('group', e['group'])
-        # 全库带形匹配：深带辅助证据（组内互认：蛭石/滑石/白云母 vs 同类）
+        # Deep-band shapes provide additional within-group evidence for vermiculite, talc and white mica.
         if depth >= shape_depth_min:
             for s, g in kb.shape_matches(wl, width, b.get('asymmetry'), tol=tol):
                 a = agg[g]
@@ -156,15 +140,15 @@ def rank_candidates(bands, kb=None, w_evidence=2.0, w_family=2.0, w_chem=0.5,
                     a['quotes'].append('全库带形匹配（USGS 2457 记录索引）')
                 a.setdefault('group', g)
 
-    # 条目 → 组级聚合（同组条目分数相加，组名归一去 ' — ' 计数后缀）
+    # Strip count suffixes and sum entry scores by normalized group name.
     gagg = defaultdict(lambda: {'score': 0.0, 'hits': [], 'quotes': [], 'family': set(),
                                 'entries': []})
     for entry, a in agg.items():
         chem = kb.chemistry_for(entry)
         sh = sorted(a['shares'], reverse=True)
-        score = (sh[0] if sh else 0.0) + 0.5 * (sh[1] if len(sh) > 1 else 0.0)  # 首带全权，次带折半，防泛化条目跨带摊薄
+        score = (sh[0] if sh else 0.0) + 0.5 * (sh[1] if len(sh) > 1 else 0.0)  # Give full weight to the strongest band and half to the next.
         if not a['family']:
-            score *= generic_penalty                          # 泛化惩罚
+            score *= generic_penalty                          # Penalize nonspecific matches.
         if chem:
             score += w_chem
         g = a['group'].split(' — ')[0].strip()
@@ -179,7 +163,7 @@ def rank_candidates(bands, kb=None, w_evidence=2.0, w_family=2.0, w_chem=0.5,
     for g, a in gagg.items():
         ss = sorted(a.get('scores', []), reverse=True)
         if group_agg == 'max':
-            # 组内最强样本主导，次强样本只作 1/4 佐证：不再随组内样本数线性增长
+            # Use the best sample plus one quarter of the runner-up to limit group-size bias.
             score = (ss[0] if ss else 0.0) + 0.25 * (ss[1] if len(ss) > 1 else 0.0)
         else:
             score = sum(ss)
@@ -195,15 +179,9 @@ def rank_candidates(bands, kb=None, w_evidence=2.0, w_family=2.0, w_chem=0.5,
 
 
 def compute_shoulders(wl, refl, center, win=0.15, tol=0.005):
-    """吸收特征肩部（定版口径：全边界肩，2026-10-13）
-
-    全边界肩 = 连续统去除后带两侧 CR 回归连续统（cr ≥ 1−tol）的接触点；
-    带底 = CR 谷底。曲率类口径（拐点/曲率心）经 001 案例验证对不对称带
-    不稳定，仅作可选辅助（见 band_quote_viz 系列实验记录）。
-
-    返回 {center, depth, left, right, width, ratio}：
-      left/right 为肩波长；width = right−left；ratio = 右肩反射率/左肩反射率。
-    """
+    """Find shoulders where the continuum-removed profile returns to at least 1 minus tol.
+    Return centre, depth, shoulder wavelengths, width and right-to-left reflectance ratio.
+    Curvature points can be unstable for asymmetric profiles."""
     import numpy as np
     from .detect import _cr
     wl = np.asarray(wl, float); refl = np.asarray(refl, float)
@@ -228,17 +206,9 @@ def compute_shoulders(wl, refl, center, win=0.15, tol=0.005):
 
 
 def endpoint_windows(wl, refl, center, win=0.15, width=0.030, tol=0.005):
-    """光谱特征区间刻画（CRAMM 端点特征学习版，2026-10-16）
-
-    学习自 CRAMM rf77 参考谱 142 特征：
-    - 端点区间是连续统上的反射率平稳段（cv 中位 0.01、90分位 0.03），宽 ~30 nm
-    - 端点值 = 区间均值；带深 = 1 − 带底/两端点均值
-
-    算法：全边界肩定带范围 → 肩外滑动 width 窗取 cv 最小者为端点区间
-    → 区间均值作端点值；带底 = 全边界内反射率极小点。
-    返回 {left_window, right_window, left_val, right_val,
-          band_min, band_pos, depth, full_left, full_right}
-    """
+    """Search outward from each shoulder for a low-variation window. Use the window means as
+    endpoints and locate the raw minimum inside the full boundaries. Return both windows,
+    endpoint values, minimum position, depth and limits."""
     import numpy as np
     from .detect import _cr
     wl = np.asarray(wl, float); refl = np.asarray(refl, float)
@@ -257,7 +227,7 @@ def endpoint_windows(wl, refl, center, win=0.15, width=0.030, tol=0.005):
     nw = max(int(width / dw), 2)
 
     def best_window(anchor, side):
-        """anchor 向外侧滑窗取 cv 最小"""
+        """Slide outwards from the anchor to minimize the coefficient of variation."""
         cands = []
         if side == 'left':
             starts = range(iL - nw, iL + 1)
@@ -281,7 +251,7 @@ def endpoint_windows(wl, refl, center, win=0.15, width=0.030, tol=0.005):
     Rw = (float(ww[sRf]), float(ww[sRf + nw - 1]))
     Lv = float(yy[sL:sL + nw].mean()) if sL is not None else float(yy[iL])
     Rv = float(yy[sR:sR + nw].mean()) if sR is not None else float(yy[iR])
-    # 带底：center±0.04 局部极小（避免下降趋势将极小点推离带位）
+    # Search within 0.04 µm of the centre to limit displacement on a sloping continuum.
     local = 0.04
     lm = (ww >= center - local) & (ww <= center + local)
     if lm.any():
@@ -298,11 +268,11 @@ def endpoint_windows(wl, refl, center, win=0.15, width=0.030, tol=0.005):
     }
 
 
-# ---- 专家诊断语义建模（2026-10-16，569 个带特征统计定标） ----
-# 修饰词语义 ↔ 几何量（中位数）：broad 带宽0.253/narrow 0.164+深0.503/
-# strong 深0.476+斜率0.35/weak 深0.035/sharp 浅尖/intense 深而对称
+# Expert descriptors calibrated on 569 bands on 2026-10-16.
+# Median widths for broad and narrow bands were 0.253 and 0.164. Narrow bands had median depth 0.503.
+# Strong bands had depth 0.476 and slope 0.35. Weak bands had depth 0.035. Sharp features were shallow and pointed, intense ones deep and symmetric.
 SEMANTIC_RULES = [
-    # (语义, 判定条件, 描述短语模板)
+    # Each tuple gives a descriptor, predicate and phrase template.
     ('broad', lambda g: g['width'] >= 0.20, 'a broad absorption'),
     ('narrow', lambda g: g['width'] <= 0.17 and g['depth'] >= 0.30, 'a narrow absorption'),
     ('strong', lambda g: g['depth'] >= 0.20, 'a strong absorption'),
@@ -315,11 +285,8 @@ SEMANTIC_RULES = [
 
 
 def describe_feature(wl, refl, center, win=None):
-    """专家诊断语义描述：几何 → 英文描述短语列表（统计定标，2026-10-16）
-
-    对单条吸收带，用 endpoint_windows 提取几何，按 SEMANTIC_RULES 生成
-    修饰短语（如 ['broad', 'symmetrical']），返回几何与描述。
-    """
+    """Convert measured geometry into calibrated English descriptors using endpoint
+    measurements."""
     import numpy as np
     wl = np.asarray(wl, float); refl = np.asarray(refl, float)
     win = win or (0.25 if center > 3 else 0.15)
@@ -331,7 +298,7 @@ def describe_feature(wl, refl, center, win=None):
         'ratio': r['right_val'] / r['left_val'],
     }
     phrases = [p for name, cond, p in SEMANTIC_RULES if cond(g)]
-    # 组合规则：broad/narrow 与 strong/weak/intense/moderate 互斥各取一
+    # Select at most one width descriptor and one intensity descriptor.
     picked = []
     if any(x in phrases for x in ('a broad absorption', 'a narrow absorption', 'a sharp absorption')):
         for x in ('a broad absorption', 'a narrow absorption', 'a sharp absorption'):
@@ -353,18 +320,8 @@ def describe_feature(wl, refl, center, win=None):
 
 
 def classify_by_semantics(wl, refl, kb=None, depth_min=0.02, rules_path=None, rules=None):
-    """CRAMM 式语义判别（2026-10-16，无 NOT 逻辑）
-
-    逻辑链：detect_bands → 逐组规则逐诊断带匹配（带位容差 ±0.012）→
-    深度/带宽/肩比约束（四分位区间，超界折半）→ 引文支持度加权 →
-    top 候选 + 命中特征关联的专家语义短语。
-
-    rules_path 可用于同场评估 group_rules.json 与 group_rules_v3.json；
-    rules 可直接传内存规则（LOOCV/交叉验证使用）；
-    默认仍读 legacy group_rules.json，待 v3 盲测定版后再切换。
-
-    返回 [{group, score, n_hit, hits: [{band, rule_center, depth, quote}]}]
-    """
+    """Compare detected bands with group rules by wavelength, depth, width and shoulder ratio.
+    Combine supporting matches without inferring absence."""
     import json
     import numpy as np
     from pathlib import Path
@@ -375,7 +332,7 @@ def classify_by_semantics(wl, refl, kb=None, depth_min=0.02, rules_path=None, ru
             Path(__file__).resolve().parent.parent / 'group_rules.json'
         rules = json.loads(rules_path.read_text(encoding='utf-8'))
     bands = detect_bands(wl, refl, depth_min=depth_min)
-    # 每个输入带：带位 + 端点几何（深度/带宽/肩比）
+    # Measure position, depth, width and shoulder ratio for each input band.
     band_geo = []
     for b in bands:
         c = b['center']
@@ -394,21 +351,21 @@ def classify_by_semantics(wl, refl, kb=None, depth_min=0.02, rules_path=None, ru
             for bg in band_geo:
                 if abs(bg['center'] - f['center']) > 0.020:
                     continue
-                s = np.log1p(f['n'])          # 引文支持度权重
-                # 深度约束（CRAMM depth_constraints 对应：四分位区间内满分，超界折半）
+                s = np.log1p(f['n'])          # Weight by support from quotations.
+                # CRAMM depth constraints give full credit inside the interquartile range and half outside.
                 lo, hi = f['depth_p25'] * 0.7, f['depth_p75'] * 1.3
                 if not (lo <= bg['depth'] <= hi):
                     s *= 0.5
-                # 带宽约束（±60%）
+                # Allow a width tolerance of ±60%.
                 if bg['width'] is not None and f['width_med'] > 0:
                     if not (0.4 * f['width_med'] <= bg['width'] <= 1.6 * f['width_med']):
                         s *= 0.7
-                # 肩比约束（CRAMM ratio_min/ratio_max 对应：四分位区间，违反折减）
+                # Reduce the score when the shoulder ratio falls outside the interquartile limits.
                 if bg['ratio'] is not None and 'ratio_p25' in f:
                     rlo, rhi = f['ratio_p25'] * 0.85, f['ratio_p75'] * 1.15
                     if not (rlo <= bg['ratio'] <= rhi):
                         s *= 0.6
-                # 左端点下限（CRAMM left_min 对应：端点值不低于中位 60%）
+                # The left endpoint must reach 60% of the median endpoint value.
                 if 'left_val_med' in f and f['left_val_med'] > 0:
                     if r0 := None:
                         pass
@@ -418,7 +375,7 @@ def classify_by_semantics(wl, refl, kb=None, depth_min=0.02, rules_path=None, ru
                                  mods=f.get('mods', [])))
                 break
         if hits:
-            # 得分归一化：按组内特征数的命中率，压制泛化物料组的绝对引文数优势
+            # Normalize by the fraction of matched group features to reduce bias from large quotation counts.
             norm = score / np.sqrt(max(len(rule['features']), 1))
             results.append(dict(group=g, score=round(norm, 2), n_hit=len(hits), hits=hits))
     results.sort(key=lambda x: -x['score'])

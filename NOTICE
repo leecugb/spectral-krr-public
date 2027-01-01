@@ -33,3 +33,5 @@ ECOSTRESS/ASTER 可选分析使用 NASA JPL ECOSTRESS Spectral Library（https:/
 ## 发布副本
 
 保留原始第三方署名。本副本移除了工作区修订历史和逐条审阅人标识，使用新的本地修订序列。外部语义服务未随附，部分私有路径已改为相对路径。
+
+The reproducibility directory includes derived spectral segments, feature and attribution tables, and archived checks. See LICENSE-DATA for attribution. English comments and docstrings accompany the release.

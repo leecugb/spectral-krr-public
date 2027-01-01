@@ -62,6 +62,10 @@ $q.candidates | Where-Object { $_.entry -eq 'Illite IMt-1' -and $_.uid -eq 'F002
 
 仅查看时无需保存。保存会修改本地知识库，请提前备份。解析卡、`sample_parse_library.json` 与 `parse_review_ledger.csv` 应保持同一版本。`source_revision` 记录知识来源版本，本地修订从 0 开始。按 Ctrl+C 停止服务。
 
+## 复算证据与判定
+
+[离线复算指南](reproducibility/README.md)提供九个输入文件的说明、运行命令和预期输出。只用 Python 标准库即可重测端点峰位、比较归属规则并按来源组导出判定。
+
 ## 测试与数据来源
 
 ```powershell
